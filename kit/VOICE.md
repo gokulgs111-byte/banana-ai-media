@@ -2,15 +2,24 @@
 
 Updated 2026-12-09 by Claude for Goku.
 
-Status: PENDING USER CHOICE for Malayalam.
+Malayalam voice: CHOSEN by Goku = ElevenLabs "Sandhosh - Natural Narrative Male", voice_id 9QYngOhb1CDYGQEqW2vL, model eleven_v4.
+ElevenLabs plan: FREE as of 2026-12-09 (about 7,300 characters left that month). Goku has not upgraded yet.
 
-- Goku did not like the Malayalam edge-tts voice (ml-IN-MidhunNeural) used in the first video, and asked for a voice like the one in an
-  Instagram reel by orangen.live. That reel's audio is only labelled "Original audio", so the voice cannot be identified or heard from here.
-- Three ElevenLabs Malayalam sample voices were generated for Goku to compare: Tom Malayalam - Storytelling (J1s9urz4nDFJ0Kk5PqhV),
-  Pranav (JIvJh3EXj64IfmuvX7gI), Sandhosh - Natural Narrative (9QYngOhb1CDYGQEqW2vL). No pick yet.
-- ElevenLabs free plan has no commercial licence (needs a paid plan for a monetised channel) and only about 7,000 characters are left
-  this month, so it is NOT used by the daily task until Goku chooses a plan.
+Licence rule: ElevenLabs says audio made outside a paid plan cannot be used commercially, and that stays true even if the plan is
+upgraded later. So audio generated on the free plan must NOT be posted to the channel (it is for private previews only).
 
-Rule while the status is PENDING: do not post a Malayalam video. On a Malayalam day (odd day of month) make the English video instead
-(voice en-US-AndrewNeural), so the channel keeps posting without using the voice Goku rejected. When this file says the status is
-CHOSEN, follow the voice instructions written below this line.
+Rule for every run:
+1. Call mcp__ElevenLabs__account_get_usage (load it with ToolSearch). If `tier` is "free": do NOT post a Malayalam video.
+   On a Malayalam day (odd day of month) make the English video instead (edge-tts voice en-US-AndrewNeural), and say so in the report.
+2. If `tier` is a paid tier (starter, creator, pro, ...) and the remaining characters cover the script: make the Malayalam narration
+   with Sandhosh (below), and post it.
+
+How to make the Sandhosh narration (paid plan only):
+- Load mcp__ElevenLabs__creative_generate_speech and mcp__ElevenLabs__creative_get_flow_run_status with ToolSearch.
+- ONE call: creative_generate_speech with voice_id 9QYngOhb1CDYGQEqW2vL, model_id eleven_v4, generations_count 1 (the default is 2, which doubles the cost),
+  prompt = all script lines joined with single spaces. Never call it a second time to retry.
+- Wait about 20 s (a 35 s narration takes about 15 s), then creative_get_flow_run_status with the flow_id and session_ids it returned.
+  When all_completed is true, take media[0].url and media[0].words (59 words for a 59-word script, one entry per space-separated word).
+- `curl -o narration.mp3 "<media url>"`, save the words array as words.json, then
+  `python3 kit/voice_eleven.py . narration.mp3 words.json` (builds data/narration.wav, lines.json, words.json). It stops if the word counts differ.
+- Keep the script at 55-65 words (about 35 s, about 500 characters of Malayalam).
