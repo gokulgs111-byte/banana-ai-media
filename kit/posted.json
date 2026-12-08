@@ -1,0 +1,15 @@
+{
+  "note": "One entry per posted Short. The daily run reads this first (never repeat a topic) and appends to it last.",
+  "posts": [
+    {
+      "date": "2026-12-09",
+      "lang": "ml",
+      "format": "inside-out what-happens-if explainer",
+      "topic": "why your stomach growls",
+      "youtube": "y835946GjkI",
+      "instagram_media_id": "17995284407858169",
+      "facebook_video_id": "1156380370117585",
+      "stats": []
+    }
+  ]
+}
