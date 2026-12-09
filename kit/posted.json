@@ -9,7 +9,15 @@
       "youtube": "y835946GjkI",
       "instagram_media_id": "17995284407858169",
       "facebook_video_id": "1156380370117585",
-      "stats": []
+      "stats": [
+        {
+          "checked": "2026-12-09",
+          "youtube_views": 4,
+          "youtube_likes": 0,
+          "instagram_likes": 12,
+          "instagram_comments": 0
+        }
+      ]
     },
     {
       "date": "2026-12-09",
@@ -20,6 +28,26 @@
       "youtube": "tNAErqebVYs",
       "instagram_media_id": "18514881499101853",
       "facebook_video_id": "2426390674770880",
+      "stats": [
+        {
+          "checked": "2026-12-09",
+          "youtube_views": 583,
+          "youtube_likes": 9,
+          "youtube_comments": 0,
+          "instagram_likes": 7,
+          "instagram_comments": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "format": "legend explainer (English because ElevenLabs plan is free; edge-tts Andrew)",
+      "topic": "Geminid meteor shower comes from a rock (asteroid 3200 Phaethon), not a comet",
+      "hook": "Most meteor showers come from comets. This one comes from a rock.",
+      "youtube": "t3bQ_OVZHJI",
+      "instagram_media_id": "17924416014531733",
+      "facebook_video_id": "1149699954613847",
       "stats": []
     }
   ]

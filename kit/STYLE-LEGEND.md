@@ -36,6 +36,10 @@ Crowns: `turban rays crest band`. `belly` = warm glow on the stomach (0..1).
 Organs: `stomachL(x,y,scale,t,{fill,squeeze,hollow,rgb,glowA})`, `gutL(gut, squeeze(u))` with `K.makeGut(cx,cy,w,h)`.
 Reused from mist.js: `K.glow K.rays K.fog K.soundRings K.clock K.bowl K.cross K.glowText K.tunnel` (pass gold `'243,217,140'` instead of cyan so they match).
 Colours: `LG.G` (palette). Add new props to legend.js in the same style (flat polygons with a lit and a shaded face, gold trim, glow, no outlines).
+Space props (`import * as SP from './core/space.js'`, added 2026-12-09, worked example `kit/examples/shots-geminids-legend.js`):
+`SP.rock(x,y,r,{rot,heat,heatDir,seed})` faceted asteroid with ember side-glow · `SP.comet(x,y,ang,len,{a})` · `SP.streak(x0,y0,x1,y1,p,{tail,w,rgb})` shooting-star streak (p runs 0..1+tail)
+· `SP.earthGlobe(x,y,r,{rot})` · `SP.crescent(x,y,r,{frac,tilt})` · `SP.limb(topY)` Earth horizon arc (returns y-of-limb(x)) · `SP.stars(t,y1,a,n,seed)`.
+`LG.peaks(..., { behind: () => {...} })` draws sky objects (moon, rock, comet) after the sky and before the mountains so they set behind the peaks.
 Gotcha: `mixHex` needs 6-digit hex ('#000000', not '#000'); a bad colour string makes canvas silently keep the previous fill.
 
 ## Shot recipe

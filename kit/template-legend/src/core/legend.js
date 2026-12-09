@@ -55,12 +55,13 @@ export function fall(t, { n = 60, a = 0.5, ang = 0.28, speed = 520, len = 60, se
   ctx.restore();
 }
 /** whole backdrop: starry sky, glow, three faceted mountain ranges (parallax via sx), pale misty plain. t = time in shot */
-export function peaks(t, { mood = 'night', horizon = 1000, sx = 0, drift = 1, snowFall = 1, starsA = 1, fogA = 1, sunX = 540, sunR = 0 } = {}) {
+export function peaks(t, { mood = 'night', horizon = 1000, sx = 0, drift = 1, snowFall = 1, starsA = 1, fogA = 1, sunX = 540, sunR = 0, behind = null } = {}) {
   const m = SKIES[mood];
   const g = ctx.createLinearGradient(0, 0, 0, H); m.sky.forEach(([p, c]) => g.addColorStop(p, c)); ctx.fillStyle = g; ctx.fillRect(-300, -300, W + 600, H + 600);
   if (mood !== 'gold') stars(t, horizon - 160, starsA * (mood === 'dark' ? 0.5 : 1));
   glow(sunX, horizon - 120, 900, m.glow[0], m.glow[1]);
   if (sunR > 0) { glow(sunX, horizon - 140, sunR * 4, '255,226,160', 0.55); ctx.fillStyle = '#fff3cf'; ctx.beginPath(); ctx.arc(sunX, horizon - 140, sunR, 0, TAU); ctx.fill(); }
+  if (behind) behind(); // sky objects (moon, rock, comet) that must sit behind the mountains
   range(horizon - 20, 430, 900, m.far, 5, sx * 0.25 + t * 1.5 * drift, 0.9, 5, 440);
   fogBand(horizon - 20, t, m, 0.28 * fogA);
   range(horizon + 40, 560, 1100, m.mid, 17, sx * 0.55 + t * 3 * drift, 1, 5, 520);
