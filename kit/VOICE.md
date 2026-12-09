@@ -28,3 +28,6 @@ How to make the Sandhosh narration (paid plan only):
 - `curl -o narration.mp3 "<media url>"`, save the words array as words.json, then
   `python3 kit/voice_eleven.py . narration.mp3 words.json` (builds data/narration.wav, lines.json, words.json). It stops if the word counts differ.
 - Keep the script at 55-65 words (about 35 s, about 500 characters of Malayalam).
+
+2026-12-09 beat-chant video (Malayalam, Sandhosh, 47 words, 278 credits for 24.6 s): ElevenLabs read the chorus lines as spoken rhythm; voice_beat.py moved each chunk onto the beat.
+Free-plan audio again: private preview only until the plan is upgraded.

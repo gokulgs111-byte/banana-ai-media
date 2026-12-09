@@ -190,6 +190,83 @@ def music_punjabi():
     x = lp(x, 5200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.8 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def music_folk90():
+    """Original Punjabi-folk-style bed on a beat grid (script.json "music": "folk90", "bpm", "lead" = time of beat 0).
+    Sections follow the video: a light verse (drone, soft tumbi riff, light dhol), a 2-beat build (drum roll + riser + a dropout),
+    the chorus drop (full dhol groove, clap, shaker, louder riff), a calmer last chunk and a closing hit. D Kafi (D minor / dorian),
+    Karplus-Strong strings and synthesised drums, no samples, no tune taken from any song."""
+    bpm = float(script.get('bpm', 90)); beat = 60 / bpm; step = beat / 4; t0 = float(script.get('lead', 0.4))
+    b_build, b_drop, b_cta, b_end = 26, 28, 44, 50
+    x = np.zeros(N)
+    def put(sig, t, g=1.0):
+        i = int(t * SR)
+        if 0 <= i < N: n = min(len(sig), N - i); x[i:i + n] += sig[:n] * g
+    T_ = lambda b: t0 + b * beat
+    nt = dict(A3=220.0, C4=261.63, D4=293.66, F4=349.23, G4=392.0, A4=440.0, C5=523.25, D5=587.33, F5=698.46)
+    # tanpura-like drone, one four-string cycle per two beats-pair (about 2.7 s)
+    cyc = beat * 4
+    for k in range(int(DUR / cyc) + 2):
+        for j, f in enumerate([220.0, 293.66, 293.66, 146.83]): put(ks(f, 3.6, g=0.9985, bright=5000), T_(0) + k * cyc + j * cyc / 4, 0.16)
+    def pluck(nm, t, g, grace=False):
+        f = nt[nm]; pl = ks(f, 0.5, g=0.991, bright=7500)
+        pl = pl + 0.25 * lp(pl * np.sin(2 * np.pi * f * 2 * tt(len(pl) / SR)), 4500)
+        if grace:                                                     # tiny slide-in from the scale note below
+            lo = {'D5': 'C5', 'C5': 'A4', 'A4': 'G4', 'G4': 'F4', 'F4': 'D4'}.get(nm)
+            if lo: put(ks(nt[lo], 0.12, g=0.98, bright=6000), t - 0.05, g * 0.45)
+        put(pl, t, g)
+    verse = [[(0, 'A4'), (3, 'C5'), (6, 'A4'), (8, 'G4'), (11, 'A4'), (14, 'F4')], [(0, 'G4'), (3, 'A4'), (6, 'G4'), (8, 'F4'), (11, 'G4'), (14, 'A4')]]
+    chorus = [[(0, 'D5'), (2, 'D5'), (3, 'C5'), (4, 'A4'), (6, 'A4'), (7, 'G4'), (8, 'A4'), (10, 'C5'), (12, 'A4'), (14, 'G4'), (15, 'F4')],
+              [(0, 'G4'), (2, 'G4'), (3, 'A4'), (4, 'C5'), (6, 'C5'), (7, 'D5'), (8, 'C5'), (10, 'A4'), (12, 'G4'), (14, 'A4'), (15, 'G4')]]
+    for bar in range(0, 13):
+        b0 = bar * 4
+        for st, nm in (verse[bar % 2] if b0 < b_build else chorus[bar % 2] if b_drop <= b0 < b_end else []):
+            bb = b0 + st / 4; t = T_(bb)
+            if b0 < b_build:
+                if bb < b_build: pluck(nm, t, 0.2)
+            elif bb < b_end:
+                if b0 < b_cta: pluck(nm, t, 0.36, grace=st in (0, 8))
+                else: pluck(nm, t, 0.3)
+    # drums
+    def dagga():
+        d = 0.3; t = tt(d); f = 62 + 70 * np.exp(-t * 28)
+        return (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.002, 7) + 0.25 * lp(noise(d), 400) * env(len(t), 0.001, 14)) * 0.9
+    def tilli(): d = 0.07; return lp(bp(noise(d), 1400, 3800), 3800) * env(int(d * SR), 0.001, 12) * 0.5
+    def clap():
+        d = 0.16; body = lp(bp(noise(d), 900, 3200), 3600) * env(int(d * SR), 0.001, 9)
+        return body * 0.7
+    def tun(): d = 0.4; t = tt(d); return np.sin(2 * np.pi * 73.4 * t * (1 + 0.15 * np.exp(-t * 20))) * env(len(t), 0.002, 6) * 0.8
+    def shaker(): d = 0.05; return lp(bp(noise(d), 3500, 5200), 5200) * env(int(d * SR), 0.001, 14) * 0.3
+    def crash(): d = 1.4; return lp(hp(noise(d), 900), 5000) * env(int(d * SR), 0.002, 3.2) * 0.5
+    dag, til, clp, tn, shk = dagga(), tilli(), clap(), tun(), shaker()
+    for bar in range(0, 13):
+        b0 = bar * 4
+        if b0 < b_build - 2 and b0 + 4 <= b_build + 2:
+            for st in (0, 8): put(dag, T_(b0 + st / 4), 0.36)
+            for st in (4, 12): put(til, T_(b0 + st / 4), 0.16)
+            for st in (2, 6, 10, 14): put(til, T_(b0 + st / 4), 0.08)
+        elif b_drop <= b0 < b_end:
+            for st in (0, 3, 6, 8, 11, 14): put(dag, T_(b0 + st / 4), 0.6 if st in (0, 8) else 0.42)
+            for st in (2, 4, 5, 7, 10, 12, 13, 15): put(til, T_(b0 + st / 4), 0.26 if st % 4 else 0.32)
+            for st in (0, 8): put(tn, T_(b0 + st / 4), 0.5)
+            if b0 < b_cta:
+                for st in (4, 12): put(clp, T_(b0 + st / 4), 0.5)
+                for st in range(16): put(shk, T_(b0 + st / 4), 0.5 if st % 4 == 2 else 0.25)
+    # bars 6.5 to 7: the last verse bar (beats 24-26) keeps the light groove, then the build
+    for st in (0, 8): put(dag, T_(24 + st / 4), 0.36)
+    for st in (4, 12): put(til, T_(24 + st / 4), 0.16)
+    # build: roll (16ths then 32nds) + riser, then a dropout right before the drop
+    for k in range(4): put(til, T_(b_build + k / 4), 0.14 + 0.05 * k)
+    for k in range(8): put(til, T_(b_build + 1 + k / 8), 0.3 + 0.05 * k)
+    put(dag, T_(b_build), 0.45); put(dag, T_(b_build + 1), 0.5)
+    d = (b_drop - b_build) * beat; r = bp(noise(d), 500, 5000) * np.linspace(0, 1, int(d * SR)) ** 2 * 0.35; put(r, T_(b_build), 1.0)
+    # drop and closing hit
+    put(crash(), T_(b_drop), 0.7); put(dag, T_(b_drop), 0.8); put(tn, T_(b_drop), 0.7)
+    put(crash(), T_(b_end), 0.5); put(dag, T_(b_end), 0.7); put(tn, T_(b_end), 0.6); pluck('D5', T_(b_end), 0.4); pluck('A4', T_(b_end), 0.3)
+    mask = np.ones(N); i0 = int((T_(b_drop) - 0.14) * SR); i1 = int(T_(b_drop) * SR); mask[i0:i1] = 0        # dropout before the drop
+    mask[i0 - int(0.02 * SR):i0] = np.linspace(1, 0, int(0.02 * SR))
+    x = lp(x * mask, 5200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.2 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -206,7 +283,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_punjabi() if mus == 'punjabi' else None
+    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_punjabi() if mus == 'punjabi' else music_folk90() if mus == 'folk90' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)

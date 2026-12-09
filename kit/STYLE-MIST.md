@@ -63,3 +63,15 @@ automatically. One idea per shot, picture changes just before its line, reveals 
 ## QA (same as always, plus)
 Contact sheet every 1.5-2 s, then full-size frames of anything doubtful: silhouette readable against its backdrop, captions not
 clipped, nothing bright showing through gaps between trees, no element overlapping the captions by accident, cover text readable on a phone.
+
+## Beat videos (chant / sing-along, added 2026-12-09: Malayalam "ഒറ്റ അക്ഷരം മാറിയാൽ കറി കരിയും")
+Worked example: `kit/examples/shots-kari-kara-beat.js` (+ script.json fields below).
+- `kit/voice_beat.py <project> narration.mp3 words.json` lays ElevenLabs speech on a beat grid. script.json: `bpm`, `lead` (time of beat 0), `endBeats`,
+  per line `beats` (slot length), `pre` (silent beats before it, for a build), `anchors` ({"wordIndex": beatOffset}: that word and the ones after it land on that beat),
+  `src` (repeat another line's audio: a repeated chorus costs no extra characters). It writes data/lines.json with `bpm`, `t0` and each line's `slot`.
+- timing.js adds `BT(n)` (film time of beat n), `LS(i)/LE(i)` (slot start/end), `kick(t)` (1 on a beat, decays) and `beatNo(t)`; use `kick` to pulse glyphs, rings, camera punch.
+- `src/core/kitchen.js`: `hearth` (dark kitchen, counter top at y 1130), `kadai` (curry pot, `burn` 0..1 turns it to charcoal with embers and smoke; rim y = 1130 - 232*s puts it on the counter),
+  `shore`, `shirt` (curry drop + stain), `pairWord` (word in two colours, the key letter glowing), `glyph`, `stage` (light cones, floor glow, equaliser bars on `pulse`), `letterRain`,
+  `ammaDetails` (bun + saree on K.person), `phone`, `plume` (steam/smoke), `notEqual`.
+- mix.py music `folk90`: original D Kafi bed on the grid (verse, 2-beat build with a dropout, chorus drop, calm end, closing hit); reads `bpm` and `lead` from script.json.
+- Rule for chant videos: never copy a song. Match tempo and energy of a reference, write your own tune and words.
