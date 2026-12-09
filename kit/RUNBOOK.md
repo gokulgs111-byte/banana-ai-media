@@ -3,14 +3,14 @@
 One original ~30-45 s vertical Short per day, alternating Malayalam (odd day of month) and English (even day),
 posted to YouTube, the Banana AI Facebook Page and the banana_ai_official Instagram. Everything is code: canvas
 drawing, headless Chrome capture, edge-tts narration, numpy sound. No AI images or video.
-Look = MIST (dark cinematic, see `kit/STYLE-MIST.md`). Voice = see `kit/VOICE.md` first (it can override the language).
+Look = LEGEND (flat-vector epic illustration with faced figures, see `kit/STYLE-LEGEND.md`; project template `kit/template-legend`). The older MIST look (`kit/STYLE-MIST.md`, `kit/template-mist`) is kept only for reference and for beat/chant videos. Voice = see `kit/VOICE.md` first (it can override the language).
 
 ## 0. Environment (a fresh session may have none of it)
 - Need: node 22+, ffmpeg, /usr/bin/google-chrome (or set CHROME=), python3 with numpy + scipy, Pillow optional
   (`pip install --break-system-packages numpy scipy` if missing).
 - `bash kit/setup_tts.sh` builds /home/claude/work/ttsenv (edge-tts). Re-run it any time; it is idempotent.
-- Project = copy of `kit/template-mist` into `/home/claude/work/<yyyy-mm-dd>-<slug>/` (copy with cp -r into a NEW folder;
-  never run rm -rf). It has the Mist engine, serif fonts, unicode-safe captions, cover support and a full worked example.
+- Project = copy of `kit/template-legend` into `/home/claude/work/<yyyy-mm-dd>-<slug>/` (copy with cp -r into a NEW folder;
+  never run rm -rf). It has the Legend engine (`src/core/legend.js`), serif fonts, unicode-safe captions, cover support and a full worked example (`src/shots.js`).
 - Read `kit/VOICE.md`. If it says PENDING for Malayalam, a Malayalam day becomes an English video (en-US-AndrewNeural).
 
 ## 1. Topic (original, checkable, safe)
@@ -41,7 +41,7 @@ The first spoken line decides whether anyone watches. Write 3 candidate hooks, k
 
 ## 4. Build (inside the project folder)
 1. `/home/claude/work/ttsenv/bin/python kit/voice_ml.py .` -> data/narration.wav, lines.json, words.json (word timings).
-2. Rewrite `src/shots.js` in the Mist style (see STYLE-MIST.md; the example file is the reference): one shot per line,
+2. Rewrite `src/shots.js` in the Legend style (see STYLE-LEGEND.md; the example file is the reference: faced hero figure + gold portal + organ/prop shots + ray-burst opening and payoff): one shot per line,
    `cut(i)`, `Wd('word', line)` for key moments, K.* components, `cue(t, type)`. Keep key visuals above y 1200.
 3. `node tools/capture.mjs check` must print CHECK OK.
 4. `node tools/capture.mjs cues` then `python3 tools/mix.py .`

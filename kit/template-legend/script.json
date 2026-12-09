@@ -1,0 +1,68 @@
+{
+  "title": "വയർ ഇരമ്പുന്നത് എന്തുകൊണ്ട്? (Why does your stomach growl?)",
+  "voice": "elevenlabs: Sandhosh - Natural Narrative Male (9QYngOhb1CDYGQEqW2vL), eleven_v4",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.3,
+  "music": "tension",
+  "sources": [
+    "Scientific American, 'Why does your stomach growl when you are hungry?' (growling happens on empty or full stomach, louder when empty; waves of activity start after about two hours empty)",
+    "Live Science / Acibadem International summary of Deloose et al., Nature Reviews Gastroenterology & Hepatology: migrating motor complex repeats roughly every 90 to 120 minutes in the fasting state",
+    "MedicineNet, 'Why does your stomach growl?' (loud growling with crampy abdominal pain can signal an obstruction)"
+  ],
+  "lines": [
+    {
+      "text": "വയർ ഇരമ്പുന്നത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?",
+      "caps": "*വയർ ഇരമ്പുന്നത് | *എന്തുകൊണ്ടാണെന്ന് | *അറിയാമോ?"
+    },
+    {
+      "text": "വിശപ്പ് മാത്രമല്ല അതിന്റെ കാരണം.",
+      "caps": "*വിശപ്പ് മാത്രമല്ല | അതിന്റെ *കാരണം"
+    },
+    {
+      "text": "വയറിലെയും കുടലിലെയും പേശികൾ ചുരുങ്ങുമ്പോൾ,",
+      "caps": "വയറിലെയും *കുടലിലെയും | *പേശികൾ | ചുരുങ്ങുമ്പോൾ"
+    },
+    {
+      "text": "ഉള്ളിലെ വായുവും ദ്രാവകവും നീങ്ങും.",
+      "caps": "ഉള്ളിലെ *വായുവും | *ദ്രാവകവും | നീങ്ങും"
+    },
+    {
+      "text": "അതാണ് നമ്മൾ കേൾക്കുന്ന ഇരമ്പൽ.",
+      "caps": "*അതാണ് നമ്മൾ | *കേൾക്കുന്ന | *ഇരമ്പൽ"
+    },
+    {
+      "text": "വയർ നിറഞ്ഞിരിക്കുമ്പോഴും ഇത് സംഭവിക്കും,",
+      "caps": "വയർ *നിറഞ്ഞിരിക്കുമ്പോഴും | ഇത് *സംഭവിക്കും"
+    },
+    {
+      "text": "പക്ഷേ വയർ ഒഴിഞ്ഞാൽ ശബ്ദം കൂടുതൽ കേൾക്കും.",
+      "caps": "*പക്ഷേ | വയർ *ഒഴിഞ്ഞാൽ | ശബ്ദം *കൂടുതൽ കേൾക്കും"
+    },
+    {
+      "text": "വയർ ഒഴിഞ്ഞ് ഏകദേശം രണ്ട് മണിക്കൂർ കഴിയുമ്പോൾ,",
+      "caps": "വയർ *ഒഴിഞ്ഞ് | ഏകദേശം *രണ്ട് | *മണിക്കൂർ കഴിയുമ്പോൾ"
+    },
+    {
+      "text": "വയർ ഒരു ശുചീകരണ തരംഗം അയയ്ക്കും.",
+      "caps": "വയർ ഒരു | *ശുചീകരണ | *തരംഗം അയയ്ക്കും"
+    },
+    {
+      "text": "ഇത് ഓരോ തൊണ്ണൂറ് മുതൽ നൂറ്റിയിരുപത് മിനിറ്റിലും ആവർത്തിക്കും.",
+      "caps": "ഇത് ഓരോ *തൊണ്ണൂറ് | മുതൽ *നൂറ്റിയിരുപത് | *മിനിറ്റിലും"
+    },
+    {
+      "text": "ഇരമ്പലിനൊപ്പം വേദനയുണ്ടെങ്കിൽ മാത്രം ഡോക്ടറെ കാണണം.",
+      "caps": "*ഇരമ്പലിനൊപ്പം | *വേദനയുണ്ടെങ്കിൽ | ഡോക്ടറെ *കാണണം"
+    },
+    {
+      "text": "അപ്പോൾ ആ ഇരമ്പൽ വയറ് വൃത്തിയാക്കുന്ന ശബ്ദമാണ്!",
+      "caps": "*അപ്പോൾ | ആ *ഇരമ്പൽ | *വൃത്തിയാക്കുന്ന ശബ്ദമാണ്!"
+    }
+  ],
+  "cover": {
+    "t": 1.2,
+    "text": "*വയർ ഇരമ്പുന്നത്|എന്തുകൊണ്ട്?"
+  }
+}

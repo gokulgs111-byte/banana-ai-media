@@ -1,3 +1,6 @@
+> SUPERSEDED on 2026-12-09: the default look is now LEGEND, see `kit/STYLE-LEGEND.md` and `kit/template-legend` (Goku asked for the flat-vector epic look of his new reference reel).
+> Daily runs: build from `kit/template-legend`, not `kit/template-mist`. This file stays for reference and for beat/chant videos (`kit/template-mist`).
+
 # MIST: the Banana AI look (default for every video)
 
 Dark, cinematic, layered. Everything is drawn in code on a 1080x1920 canvas, no AI images, no stock footage.
