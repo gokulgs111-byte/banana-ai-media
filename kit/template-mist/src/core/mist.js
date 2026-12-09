@@ -112,12 +112,17 @@ export const MOODS = {
   amber: { sky: [[0, '#090d11'], [0.5, '#2a2622'], [1, '#8d6a3d']], glow: ['255,170,80', 0.5], mtn: '#4a3b2b', far: '#4d3d2c', mid: '#352b21', near: '#201a15', front: '#0e0b09', ground: '#100c0a', fog: '210,170,120', ray: '255,200,130' },
   dark: { sky: [[0, '#03070b'], [1, '#10242d']], glow: ['110,170,180', 0.2], mtn: '#16282f', far: '#14262d', mid: '#101f25', near: '#0b161b', front: '#050b0e', ground: '#060d11', fog: '110,150,155', ray: '150,210,220' },
   dawn: { sky: [[0, '#1c3548'], [0.45, '#6e7570'], [1, '#f4b87c']], glow: ['255,205,140', 0.7], mtn: '#5d6a6a', far: '#566262', mid: '#3b4a4b', near: '#243336', front: '#101c20', ground: '#121e21', fog: '255,214,168', ray: '255,222,160' },
+  // daylight: clear blue sky, pale haze at the horizon (the sky() gradient spans the whole canvas, horizon sits at ~56 %)
+  day: { sky: [[0, '#1b568a'], [0.32, '#3f86b8'], [0.56, '#bfe0ee'], [1, '#bfe0ee']], glow: ['255,244,214', 0.55], mtn: '#5a8a9a', far: '#477786', mid: '#315a68', near: '#1f3f4b', front: '#0e232a', ground: '#112a32', fog: '205,232,242', ray: '255,248,222' },
+  // sunset: deep blue at the top (the daytime blue is still up there), red, then a hot orange horizon
+  dusk: { sky: [[0, '#0e1a3c'], [0.26, '#3b2a58'], [0.42, '#b24a3c'], [0.56, '#ff9a4d'], [1, '#ffb25a']], glow: ['255,125,55', 0.8], mtn: '#4a2c3a', far: '#3f2736', mid: '#2b1d2a', near: '#1a1320', front: '#0b0810', ground: '#0d0a12', fog: '255,150,100', ray: '255,170,100' },
 };
 /** whole misty forest backdrop: sky, glow, mountains, three parallax pine rows, fog, ground. t = time in shot. */
-export function forest(t, { mood = 'night', horizon = 1060, drift = 1, rayA = 1, fogA = 1, sx = 0 } = {}) {
+export function forest(t, { mood = 'night', horizon = 1060, drift = 1, rayA = 1, fogA = 1, sx = 0, sun = null } = {}) {
   const m = MOODS[mood];
   sky(m.sky);
   glow(540, horizon - 40, 900, m.glow[0], m.glow[1]);
+  if (sun) sunDisc(sun.x, sun.y, sun.r, sun);   // behind the mountains and pines: sun = {x, y, r, rgb?, core?, a?}
   if (rayA > 0) rays(540, -160, t, { rgb: m.ray, a: 0.16 * rayA, n: 9, spread: 0.95, seed: 3 });
   mountains(horizon - 20, 360, m.mtn, 21, sx);
   pineRow({ base: horizon + 20, h: 360, seed: 11, col: m.far, step: 82, off: t * 3 * drift + sx * 0.3, jit: 0.4 });
@@ -343,6 +348,116 @@ export function glowText(txt, x, y, size, { fill = M.cream, rgb = '255,200,120',
   ctx.shadowColor = `rgba(${rgb},0.9)`; ctx.shadowBlur = 36; ctx.fillStyle = fill; ctx.fillText(txt, 0, 0); ctx.shadowBlur = 0; ctx.fillText(txt, 0, 0);
   ctx.letterSpacing = '0px'; ctx.restore();
 }
+// ---------- sunset science props (sun, prism, air, Earth side view) ----------
+const mixRgb = (a, b, k) => a.split(',').map((v, i) => Math.round(+v + (+b.split(',')[i] - +v) * k)).join(',');
+/** a glowing sun: wide halo + hot core. rgb = disc colour, core = centre colour */
+export function sunDisc(x, y, r, { rgb = '255,170,90', core = '255,238,200', a = 1 } = {}) {
+  if (a <= 0) return;
+  glow(x, y, r * 4.4, rgb, 0.5 * a); glow(x, y, r * 2.2, rgb, 0.7 * a);
+  ctx.save(); ctx.globalAlpha *= a;
+  const g = ctx.createRadialGradient(x, y, r * 0.1, x, y, r); g.addColorStop(0, `rgb(${core})`); g.addColorStop(0.78, `rgb(${rgb})`); g.addColorStop(1, `rgba(${rgb},0.9)`);
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fill(); ctx.restore();
+}
+const SPEC = ['255,70,60', '255,150,50', '255,226,90', '90,222,120', '80,215,235', '80,130,255', '165,95,255'];
+/** glass prism (centre x,y, circumradius r). beam 0..1 = the white ray travelling in; spread 0..1 = the colours fanning out */
+export function prism(x, y, r, { a = 1, beam = 1, spread = 0, src: src0 = null } = {}) {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha *= a;
+  const T0 = [x, y - r], BL = [x - 0.866 * r, y + 0.5 * r], BR = [x + 0.866 * r, y + 0.5 * r], inP = [x - 0.433 * r, y - 0.25 * r], outP = [x + 0.433 * r, y - 0.25 * r], src = src0 || [x - 2.4 * r, y - 1.15 * r];
+  const line = (p, q, w, rgb, al) => { ctx.strokeStyle = `rgba(${rgb},${al})`; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke(); };
+  glow(x, y, r * 2.4, '150,220,255', 0.16);
+  // prism body (glass)
+  const tri = new Path2D(); tri.moveTo(...T0); tri.lineTo(...BR); tri.lineTo(...BL); tri.closePath();
+  const gg = ctx.createLinearGradient(BL[0], BL[1], T0[0], T0[1]); gg.addColorStop(0, 'rgba(150,215,240,0.22)'); gg.addColorStop(1, 'rgba(90,160,200,0.06)');
+  ctx.fillStyle = '#071a22'; ctx.fill(tri); ctx.fillStyle = gg; ctx.fill(tri);
+  // light
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  const e = [lerp(src[0], inP[0], eo(clamp(beam))), lerp(src[1], inP[1], eo(clamp(beam)))];
+  line(src, e, r * 0.2, '255,244,220', 0.1); line(src, e, r * 0.09, '255,244,220', 0.3); line(src, e, r * 0.035, '255,250,238', 0.95);
+  if (beam > 0.98) { line(inP, outP, r * 0.07, '255,244,220', 0.3); line(inP, outP, r * 0.03, '255,250,238', 0.8); }
+  const sp = clamp(spread);
+  if (sp > 0.001) {
+    const base = 0.24, step = 0.1 * sp, k = clamp(sp * 3);
+    SPEC.forEach((c, i) => {
+      const ang = base + (i - 3) * step, hw = 0.02 + 0.034 * sp, len = 1400, ex = outP[0] + Math.cos(ang) * len, ey = outP[1] + Math.sin(ang) * len;
+      const g = ctx.createLinearGradient(outP[0], outP[1], ex, ey); g.addColorStop(0, `rgba(${c},${0.55 * k})`); g.addColorStop(1, `rgba(${c},0)`);
+      ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(outP[0], outP[1]); ctx.lineTo(outP[0] + Math.cos(ang - hw) * len, outP[1] + Math.sin(ang - hw) * len); ctx.lineTo(outP[0] + Math.cos(ang + hw) * len, outP[1] + Math.sin(ang + hw) * len); ctx.closePath(); ctx.fill();
+    });
+    glow(outP[0], outP[1], r * 0.7, '255,250,238', 0.35 * k);
+  }
+  ctx.restore();
+  ctx.shadowColor = 'rgba(160,230,255,0.9)'; ctx.shadowBlur = 24; ctx.strokeStyle = 'rgba(205,242,255,0.85)'; ctx.lineWidth = 5; ctx.lineJoin = 'round'; ctx.stroke(tri);
+  ctx.restore();
+}
+/** close-up of a sunbeam crossing the air: air molecules, blue photons bouncing off sideways, red ones sailing straight through.
+ *  grad 0..1 = how far the beam has turned from white to red along its length; bounce = brightness of the blue sparks */
+export function scatterBeam(t, { y = 820, grad = 0, blueN = 26, redN = 10, bounce = 1, molA = 1, seed = 4 } = {}) {
+  ctx.save();
+  // molecules
+  for (let i = 0; i < 44; i++) {
+    const mx = rnd(seed + i) * W + Math.sin(t * 0.5 + i) * 10, my = y + (rnd(seed + i + 60) - 0.5) * 780 + Math.cos(t * 0.4 + i * 2) * 8, rr = 9 + rnd(seed + i + 120) * 14, near = 1 - clamp(Math.abs(my - y) / 420);
+    glow(mx, my, rr * 2.6, '170,210,235', 0.16 * molA);
+    ctx.fillStyle = `rgba(205,230,242,${(0.2 + 0.3 * near) * molA})`; ctx.beginPath(); ctx.arc(mx, my, rr, 0, TAU); ctx.fill();
+    ctx.strokeStyle = `rgba(225,242,252,${(0.3 + 0.3 * near) * molA})`; ctx.lineWidth = 3; ctx.stroke();
+  }
+  // the beam, white on the left, shifting to red-orange on the right as grad grows
+  const c0 = '255,246,225', c1 = mixRgb(c0, '255,190,100', grad), c2 = mixRgb(c0, '255,96,60', grad);
+  ctx.globalCompositeOperation = 'lighter';
+  const bg = ctx.createLinearGradient(0, 0, W, 0); bg.addColorStop(0, `rgb(${c0})`); bg.addColorStop(0.5, `rgb(${c1})`); bg.addColorStop(1, `rgb(${c2})`);
+  for (const [w, al] of [[130, 0.08], [56, 0.18], [22, 0.9]]) { ctx.globalAlpha = al; ctx.strokeStyle = bg; ctx.lineWidth = w; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-60, y); ctx.lineTo(W + 60, y); ctx.stroke(); }
+  ctx.globalAlpha = 1;
+  // blue photons: fly in along the beam, hit a molecule, bounce away at an angle and fade
+  for (let i = 0; i < blueN; i++) {
+    const Tc = 2.6 + rnd(seed + i + 200) * 1.2, ph = ((t + rnd(seed + i + 220) * Tc) % Tc) / Tc, fh = 0.2 + 0.5 * rnd(seed + i + 240), xh = 120 + rnd(seed + i + 260) * 760;
+    const ang = (rnd(seed + i + 280) < 0.5 ? -1 : 1) * (0.7 + rnd(seed + i + 300) * 1.9);
+    let px, py, al;
+    if (ph < fh) { px = -40 + (ph / fh) * (xh + 40); py = y; al = 1; } else { const q = (ph - fh) / (1 - fh); px = xh + Math.cos(ang) * q * 520; py = y + Math.sin(ang) * q * 520; al = (1 - q) ** 1.3 * bounce; ctx.save(); ctx.globalAlpha = 0.5 * al; ctx.strokeStyle = 'rgb(90,160,255)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px - Math.cos(ang) * 60 * (1 - q), py - Math.sin(ang) * 60 * (1 - q)); ctx.stroke(); ctx.restore(); }
+    glow(px, py, 44, '90,160,255', 0.95 * al); glow(px, py, 14, '225,240,255', 0.95 * al);
+    const hitF = 1 - clamp(Math.abs(ph - fh) / 0.05); if (hitF > 0) glow(xh, y, 110, '170,215,255', 0.7 * hitF * bounce);
+  }
+  // red / orange photons: straight through
+  for (let i = 0; i < redN; i++) { const Tc = 2.4 + rnd(seed + i + 400), ph = ((t + rnd(seed + i + 420) * Tc) % Tc) / Tc; const rx = -40 + ph * (W + 80), ry = y + Math.sin(ph * 9 + i) * 7, rc = i % 2 ? '255,110,70' : '255,160,70'; glow(rx, ry, 46, rc, 0.95); glow(rx, ry, 14, '255,236,215', 0.9); }
+  ctx.restore();
+}
+/** side view of the Earth (dark limb), a thin glowing atmosphere, a tiny observer, and the sun `theta` radians from straight overhead (to the left).
+ *  blue 0..1 = how blue the air glows · scatter = blue sparks leaving the beam · bracket 0..1 = amber ruler along the beam's path inside the air
+ *  ghost 0..1 = dashed noon path for comparison · packets = light dots travelling down the beam */
+export function earthView(t, { theta = 0, blue = 0, beamA = 1, scatter = 0, bracket = 0, ghost = 0, packets = 0, sunA = 1, ox = 540, sc = 0.72 } = {}) {
+  const R = 1000, h = 150, C = [540, 2100], O = [540, 1100], D = 650, kk = clamp(theta / 1.5) ** 1.4;
+  const dx = -Math.sin(theta), dy = -Math.cos(theta), S = [O[0] + dx * D, O[1] + dy * D];
+  const sE = Math.sqrt((R + h) ** 2 - (R * Math.sin(theta)) ** 2) - R * Math.cos(theta), E = [O[0] + dx * sE, O[1] + dy * sE];
+  const sunRgb = mixRgb('255,226,150', '255,92,48', kk), coreRgb = mixRgb('255,250,230', '255,170,100', kk), endRgb = mixRgb('255,246,220', '255,110,55', kk);
+  ctx.save(); ctx.translate(ox, 1020); ctx.scale(sc, sc); ctx.translate(-540, -1100);
+  ctx.fillStyle = 'rgba(220,240,255,0.5)'; for (let i = 0; i < 42; i++) { ctx.globalAlpha = 0.15 + 0.35 * rnd(i + 5) * (0.6 + 0.4 * Math.sin(t * 1.5 + i)); ctx.beginPath(); ctx.arc(-250 + rnd(i) * 1750, 120 + rnd(i + 50) * 800, 1.5 + rnd(i + 90) * 2.5, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
+  glow(S[0], S[1], 560, sunRgb, 0.28 * sunA);
+  // atmosphere ring, then the Earth on top
+  const ag = ctx.createRadialGradient(C[0], C[1], R - 2, C[0], C[1], R + h); ag.addColorStop(0, `rgba(120,195,255,${0.3 + 0.4 * blue})`); ag.addColorStop(0.55, `rgba(70,140,235,${0.14 + 0.28 * blue})`); ag.addColorStop(1, 'rgba(60,120,220,0)');
+  ctx.fillStyle = ag; ctx.beginPath(); ctx.arc(C[0], C[1], R + h, 0, TAU); ctx.fill();
+  const eg = ctx.createRadialGradient(C[0], C[1] - 300, 100, C[0], C[1], R); eg.addColorStop(0, '#04131a'); eg.addColorStop(1, '#0d3340');
+  ctx.fillStyle = eg; ctx.beginPath(); ctx.arc(C[0], C[1], R, 0, TAU); ctx.fill();
+  ctx.shadowColor = 'rgba(127,231,255,0.8)'; ctx.shadowBlur = 24; ctx.strokeStyle = 'rgba(127,231,255,0.55)'; ctx.lineWidth = 5; ctx.stroke(); ctx.shadowBlur = 0;
+  // the sunbeam: pure outside the air, reddening inside it
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.lineCap = 'round';
+  const line = (p, q, w, st0, st1, al) => { const g = ctx.createLinearGradient(p[0], p[1], q[0], q[1]); g.addColorStop(0, st0); g.addColorStop(1, st1); ctx.globalAlpha = al * beamA; ctx.strokeStyle = g; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke(); };
+  const cw = 'rgb(255,246,220)', ce = `rgb(${endRgb})`;
+  line(S, E, 12, cw, cw, 0.9); line(S, E, 34, cw, cw, 0.12); line(E, O, 36, cw, ce, 0.18); line(E, O, 18, cw, ce, 0.4); line(E, O, 7, cw, ce, 1);
+  // blue sparks peeling off the beam
+  if (scatter > 0) { const ln = Math.hypot(O[0] - E[0], O[1] - E[1]), nx = Math.cos(theta), ny = -Math.sin(theta); for (let i = 0; i < 38; i++) { const u = 0.04 + rnd(i) * 0.9, age = (t * 0.5 + rnd(i + 3)) % 1, side = rnd(i + 7) < 0.5 ? -1 : 1, off = side * age * (40 + 150 * rnd(i + 11)); glow(E[0] + (O[0] - E[0]) * u + nx * off, E[1] + (O[1] - E[1]) * u + ny * off, 14 + 8 * rnd(i + 13), '90,160,255', (1 - age) * 0.95 * scatter); } void ln; }
+  if (packets > 0) for (let i = 0; i < 7; i++) { const u = (t * 0.32 + i / 7) % 1; glow(S[0] + (O[0] - S[0]) * u, S[1] + (O[1] - S[1]) * u, 24, endRgb, 0.9 * packets); }
+  ctx.restore();
+  // amber ruler along the path inside the air + dashed noon path for comparison
+  const nx = Math.cos(theta), ny = -Math.sin(theta);
+  if (bracket > 0) {
+    const off = 52, p = [E[0] + nx * off, E[1] + ny * off], q = [lerp(p[0], O[0] + nx * off, eo(bracket)), lerp(p[1], O[1] + ny * off, eo(bracket))];
+    ctx.save(); ctx.lineCap = 'round'; ctx.shadowColor = 'rgba(255,196,107,1)'; ctx.shadowBlur = 22; ctx.strokeStyle = '#FFC46B'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke();
+    for (const e2 of bracket > 0.98 ? [p, q] : [p]) { ctx.beginPath(); ctx.moveTo(e2[0] - nx * 16, e2[1] - ny * 16); ctx.lineTo(e2[0] + nx * 16, e2[1] + ny * 16); ctx.stroke(); } ctx.restore();
+  }
+  if (ghost > 0) { ctx.save(); ctx.setLineDash([16, 14]); ctx.lineCap = 'round'; ctx.shadowColor = 'rgba(127,231,255,0.9)'; ctx.shadowBlur = 16; ctx.strokeStyle = `rgba(127,231,255,${0.75 * ghost})`; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(O[0] + 96, O[1] - 6); ctx.lineTo(O[0] + 96, O[1] - h); ctx.stroke(); ctx.restore(); }
+  sunDisc(S[0], S[1], 70, { rgb: sunRgb, core: coreRgb, a: sunA });
+  person({ x: O[0], y: O[1] + 4, s: 0.2, pose: 'stand', rim: '#FFC888', rimDir: -1 });
+  ctx.restore();
+}
+
 /** a drifting light-spark burst (golden motes shooting out) */
 export function burst(x, y, p, { n = 26, r = 420, rgb = '255,226,150', seed = 40 } = {}) {
   if (p <= 0 || p >= 1) return;

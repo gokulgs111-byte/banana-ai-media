@@ -144,6 +144,52 @@ def music_tension():
     x = lp(x, 2200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.8 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+def ks(f, d, g=0.997, bright=6000, amp=1.0):
+    """Karplus-Strong plucked string (f Hz, d seconds): the tumbi / tanpura voice. Pure numpy/scipy, no samples."""
+    L = int(round(SR / f)); n = int(d * SR)
+    x = np.zeros(n); x[:L] = lp(rng.uniform(-1, 1, L), bright, 1)
+    a = np.zeros(L + 2); a[0] = 1; a[L] -= g * 0.5; a[L + 1] -= g * 0.5
+    y = signal.lfilter([1.0], a, x)
+    return y / (np.abs(y).max() + 1e-9) * amp
+
+def music_punjabi():
+    """Original Punjabi-folk-style bed (script.json "music": "punjabi"): tanpura-like drone on D, a plucked tumbi-style riff in the
+    D Kafi (Dorian) scale, and a soft dhol groove at 104 BPM (dagga thumps + light tilli taps). Synthesised here, no samples, no tune
+    borrowed from any song."""
+    bpm = 104; step = 60 / bpm / 4; bar = step * 16
+    x = np.zeros(N)
+    def put(sig, t0, g=1.0):
+        i = int(t0 * SR)
+        if 0 <= i < N: n = min(len(sig), N - i); x[i:i + n] += sig[:n] * g
+    # tanpura drone: Pa (A3), Sa (D4), Sa, low Sa (D3), one cycle every 4 steps of 2 beats
+    cyc = 60 / bpm * 4.0                                  # one full pluck cycle of the four strings (~2.3 s)
+    for k in range(int(DUR / cyc) + 2):
+        for j, f in enumerate([220.0, 293.66, 293.66, 146.83]):
+            put(ks(f, 3.4, g=0.9985, bright=5000), k * cyc + j * cyc / 4, 0.17)
+    # tumbi riff, D Kafi: D4 293.66 E4 329.63 F4 349.23 G4 392 A4 440 B4 493.88 C5 523.25 D5 587.33 E5 659.25
+    N_ = dict(D4=293.66, E4=329.63, F4=349.23, G4=392.0, A4=440.0, B4=493.88, C5=523.25, D5=587.33, E5=659.25)
+    A = [(0, 'A4'), (2, 'D5'), (3, 'C5'), (4, 'A4'), (6, 'G4'), (8, 'A4'), (10, 'C5'), (11, 'A4'), (12, 'G4'), (14, 'F4'), (15, 'G4')]
+    B = [(0, 'A4'), (2, 'D5'), (3, 'E5'), (4, 'D5'), (6, 'C5'), (8, 'A4'), (10, 'G4'), (11, 'A4'), (12, 'C5'), (14, 'A4')]
+    Cc = [(0, 'D5'), (2, 'C5'), (4, 'A4'), (6, 'G4'), (8, 'F4'), (10, 'G4'), (12, 'A4'), (14, 'D4')]
+    phrases = [A, B, A, Cc]
+    for b in range(int(DUR / bar) + 2):
+        for st, nm in phrases[b % 4]:
+            f = N_[nm]; pl = ks(f, 0.55, g=0.992, bright=7000)
+            pl = pl + 0.25 * lp(pl * np.sin(2 * np.pi * f * 2 * tt(len(pl) / SR)), 4500)
+            put(pl, b * bar + st * step, 0.34)
+    # dhol: dagga (bass) + tilli (light taps)
+    def dagga():
+        d = 0.3; t = tt(d); f = 62 + 70 * np.exp(-t * 28)
+        return (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.002, 7) + 0.25 * lp(noise(d), 400) * env(len(t), 0.001, 14)) * 0.9
+    def tilli():
+        d = 0.07; return lp(bp(noise(d), 1400, 3800), 3800) * env(int(d * SR), 0.001, 12) * 0.5
+    dag, til = dagga(), tilli()
+    for b in range(int(DUR / bar) + 2):
+        for st in (0, 5, 8, 11): put(dag, b * bar + st * step, 0.55 if st in (0, 8) else 0.4)
+        for st in (2, 4, 6, 7, 10, 12, 14, 15): put(til, b * bar + st * step, 0.22 if st % 4 else 0.3)
+    x = lp(x, 5200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.8 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return x / (np.abs(x).max() + 1e-9) * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -160,7 +206,7 @@ if vf.exists():
 # music
 mus = script.get('music', 'bed')
 if mus and mus != 'none':
-    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else None
+    m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else music_punjabi() if mus == 'punjabi' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
     m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)

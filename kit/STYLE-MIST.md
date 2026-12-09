@@ -29,7 +29,24 @@ People: `person({x,y,s,pose,lean,belly,bellyRgb,rim,rimDir,body,t,breathe})`, po
 `lerpPose(a,b,k)` to move between poses (or pass `{L:[x,y],R:[x,y]}` hand targets, local coords, feet at 0,0, up = -y).
 Anatomy: `torsoXray({cx,cy,w,h})` · `makeGut(cx,cy,w,h)` + `drawGut(gut, squeeze(u))` + `gut.stroke(u0,u1,w,col,a)` · `stomach(x,y,scale,t,{fill,squeeze,hollow,rgb,glowA})`.
 Props: `clock(x,y,r,hours,a)` · `bowl(x,y,r,a,dim)` · `cross(x,y,r,a)` · `glowText(txt,x,y,size,{font:'Cinzel',rgb,a,sc})`.
+Sunset / light-science props (added 2026-12-09 for the Punjabi "why is the sunset red" video; shot list in `kit/examples/shots-sunset-punjabi.js`):
+`forest(..., {mood:'day'|'dusk', sun:{x,y,r,rgb,core,a}})` (sun sits behind the mountains and pines; cross-fade two forests with `ctx.globalAlpha = k`)
+· `sunDisc(x,y,r,{rgb,core,a})` · `prism(x,y,r,{beam,spread,src})` (white ray in, 7 colours fan out) · `scatterBeam(t,{y,grad,blueN,redN,bounce,molA})`
+(air molecules, blue photons bounce off, red pass through, `grad` turns the beam white to red) · `earthView(t,{theta,blue,scatter,bracket,ghost,packets,ox,sc})`
+(Earth side view, atmosphere, observer, sun `theta` rad from overhead, amber path ruler, dashed noon path).
 Add new props to mist.js in the same style (flat gradient shapes, glow, no outlines) when a topic needs them.
+
+## Languages and fonts
+- Captions use `MistSerif`: Noto Serif Malayalam (Malayalam + Latin + digits) with a Noto Serif Gurmukhi face layered on top by `unicode-range`
+  (U+0A00-0A7F) in index.html, so Punjabi (Gurmukhi) captions and covers render with the same look. main.js preloads both scripts.
+- For another script: download its Noto Serif font (raw.githubusercontent.com/google/fonts/main/ofl/...), add one more `@font-face` for `MistSerif`
+  with that script's `unicode-range`, and add a `document.fonts.load('600 100px MistSerif', '<one letter>')` line in main.js.
+- Captions: write `caps` by hand for non-Latin scripts (the auto-chunker only knows Latin). Never use a lone dash or symbol with spaces around it in a
+  line `text` (ElevenLabs word timing is matched to whitespace-separated words).
+
+## Music beds (script.json "music")
+`bed` (default) · `tension` (low drone) · `punjabi` (original folk-style bed: tanpura-like drone on D, plucked tumbi-style riff in D Kafi, soft dhol
+groove at 104 BPM; made with Karplus-Strong strings and synthesised drums, no samples, no copied tune) · `none` · `audio/file.mp3` (royalty-free only).
 
 ## Shot recipe
 `const st = cut(i)` (L(i) - 0.08), key moments `Wd('word', i) - st`, draw uses `lt` (time in shot), end with `cue(t, type)`.

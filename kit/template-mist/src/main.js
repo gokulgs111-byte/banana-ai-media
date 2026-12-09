@@ -72,7 +72,7 @@ function cover(t, text, tag = 'BANANA AI') {
 
 (async () => {
   try {
-    await document.fonts.load('600 100px MistSerif', 'അ'); await document.fonts.load('600 100px MistSerif', 'A'); await document.fonts.load('600 100px Cinzel', '9');
+    await document.fonts.load('600 100px MistSerif', 'അ'); await document.fonts.load('600 100px MistSerif', 'ਅ'); await document.fonts.load('700 100px MistSerif', 'ਅ'); await document.fonts.load('600 100px MistSerif', 'A'); await document.fonts.load('600 100px Cinzel', '9');
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
     await loadTiming();
     buildCaptions(script);

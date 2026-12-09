@@ -5,6 +5,11 @@ Updated 2026-12-09 by Claude for Goku.
 Malayalam voice: CHOSEN by Goku = ElevenLabs "Sandhosh - Natural Narrative Male", voice_id 9QYngOhb1CDYGQEqW2vL, model eleven_v4.
 ElevenLabs plan: FREE as of 2026-12-09 (about 7,300 characters left that month). Goku has not upgraded yet.
 
+Punjabi voice (made for a one-off preview 2026-12-09): ElevenLabs "Diljit - Warm, Soft & Gentle Narrator", voice_id dDXF3rYCcuphWEQ3oGew
+(language pa, accent pa-standard), model eleven_v4, 421 characters for a 89-word script. edge-tts has NO Punjabi (pa-IN) voice, only hi-IN and en-IN.
+Other Punjabi voices seen in creative_list_voices (languages ["pa"]): Vidya 2XSBLu7rnpd4JxpaawPV (female, upbeat), Sukhraj WzISoHpydvAl7sH7AsCH,
+HInd 2 L5fWthkLzye1WXMaGVhY, Jaskirat fBXc7vfuym7wUXyB57Eo (hi-punjabi accent, expressive narrator). Same licence rule below applies: free plan = private preview only.
+
 Licence rule: ElevenLabs says audio made outside a paid plan cannot be used commercially, and that stays true even if the plan is
 upgraded later. So audio generated on the free plan must NOT be posted to the channel (it is for private previews only).
 
