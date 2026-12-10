@@ -1,9 +1,17 @@
 # Voice status
 
-Updated 2026-12-09 by Claude for Goku.
+Updated 2026-12-10 by Claude for Goku.
 
 Malayalam voice: CHOSEN by Goku = ElevenLabs "Sandhosh - Natural Narrative Male", voice_id 9QYngOhb1CDYGQEqW2vL, model eleven_v4.
-ElevenLabs plan: FREE as of 2026-12-09 (about 7,300 characters left that month). Goku has not upgraded yet.
+ElevenLabs plan: STARTER since 2026-12-10 (33,732 characters a month; account_get_usage showed tier "starter" and 0 used before the first test).
+Goku upgraded, so Malayalam days are allowed again and audio generated from 2026-12-10 on is commercial-OK. Audio generated earlier on the free plan stays private-preview only.
+Budget: a Malayalam lane-B story is about 1,000 characters, a 35 s Malayalam explainer about 500, an English 3D story about 830. Never let a run use more than one generation.
+English 3D-look voice: "Roaming Parks - Expressive Narrator", voice_id Hi6oWB3tMcfAzi309iAU, model eleven_v4 (see kit/RUNBOOK-3D.md).
+
+Word timings: creative_get_flow_run_status often returns NO `words` array. Then transcribe the same audio with creative_transcribe_audio (eleven_scribe_v1,
+connect_from the speech node, same flow_id, 0 credits) and read `transcripts[0].words` from creative_get_flow_run_status of that session. Keep only type "word"
+entries as a list of {text,start,end}. Tested 2026-12-10 with English (151 of 151 words matched); check that Malayalam counts match before building, and fall back
+to an English edge-tts video if they do not.
 
 Punjabi voice (made for a one-off preview 2026-12-09): ElevenLabs "Diljit - Warm, Soft & Gentle Narrator", voice_id dDXF3rYCcuphWEQ3oGew
 (language pa, accent pa-standard), model eleven_v4, 421 characters for a 89-word script. edge-tts has NO Punjabi (pa-IN) voice, only hi-IN and en-IN.

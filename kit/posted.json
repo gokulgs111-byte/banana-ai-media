@@ -17,7 +17,8 @@
           "instagram_likes": 12,
           "instagram_comments": 0
         }
-      ]
+      ],
+      "look": "legend"
     },
     {
       "date": "2026-12-09",
@@ -37,7 +38,8 @@
           "instagram_likes": 7,
           "instagram_comments": 0
         }
-      ]
+      ],
+      "look": "legend"
     },
     {
       "date": "2026-12-09",
@@ -48,7 +50,8 @@
       "youtube": "t3bQ_OVZHJI",
       "instagram_media_id": "17924416014531733",
       "facebook_video_id": "1149699954613847",
-      "stats": []
+      "stats": [],
+      "look": "legend"
     },
     {
       "date": "2026-12-10",
@@ -58,7 +61,28 @@
       "hook": "Learn 10 Malayalam words in 39 seconds",
       "youtube": "WbL8xZIhLm8",
       "instagram_media_id": "18171475702435469",
-      "facebook_video_id": "1920967005569672"
+      "facebook_video_id": "1920967005569672",
+      "look": "legend"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "en",
+      "look": "3d",
+      "lane": "3d-test",
+      "duration_s": 51.5,
+      "voice": "elevenlabs (Roaming Parks, Starter plan)",
+      "characters": 831,
+      "format": "Tall Tale 3D (first 3D look test; the template's example story re-voiced with ElevenLabs)",
+      "topic": "In 1914 a girl was mailed to her grandma (May Pierstorff, parcel post)",
+      "hook": "In 1914, a couple in Idaho mailed their five year old daughter to her grandma's house.",
+      "youtube": "Pz1Pl-1kVKc",
+      "instagram_media_id": "17870300790677278",
+      "facebook_video_id": "1153181864285741",
+      "stats": []
     }
-  ]
+  ],
+  "look_test": {
+    "started": "2026-12-10",
+    "rule": "Alternate looks: read the last post that has a look field; if it was 3d make today legend, if legend (or none) make today 3d. Fall back to legend if ElevenLabs is free or low on characters or the 3D build is not clean. Weekly review compares median views and average view percentage per look; the winning look becomes the only look after at least 5 posts per look and 14 days."
+  }
 }
