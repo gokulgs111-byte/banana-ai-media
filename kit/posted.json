@@ -152,6 +152,25 @@
    "instagram_media_id": "17955101121057118",
    "facebook_video_id": "4075533946086899",
    "stats": []
+  },
+  {
+   "date": "2026-12-11",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 62.2,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Neela Devi = Namitha (YC7kIECPG5vM2RiP22Rd), Balaji = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 5,
+   "characters": 827,
+   "format": "Malayalam multi-voice myth Reel (Myth look), first multi-voice test, posted at Goku's request on 2026-12-11",
+   "topic": "Tirumala hair-offering legend: why pilgrims give their hair (Neela Devi's hair offered to Balaji)",
+   "hook": "ആ മുടി ബാലാജിക്കുള്ളതല്ല! (Thousands of pilgrims shave their heads at Tirumala, but the hair isn't for Balaji)",
+   "timely": "Goku asked for the multi-voice test to be posted; not picked by daily research",
+   "instagram_media_id": "18082214255775396",
+   "facebook_video_id": "4521801074704617",
+   "stats": []
   }
  ],
  "look_test": {
