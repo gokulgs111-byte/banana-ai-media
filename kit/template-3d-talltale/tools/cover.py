@@ -13,7 +13,7 @@ d = ImageDraw.Draw(im); y = 1280
 for txt, col in ((l1, (255, 255, 255)), (l2, (255, 200, 40))):
     size = 150
     while size > 40:
-        f = ImageFont.truetype('fonts/Inter-Black.otf', size)
+        f = ImageFont.truetype('fonts/NotoSansMalayalam-Bold.ttf' if any('\u0d00' <= c <= '\u0d7f' for c in txt) else 'fonts/Inter-Black.otf', size)
         if d.textlength(txt, font=f) <= W - 100: break
         size -= 4
     d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=col, stroke_width=12, stroke_fill=(15, 10, 30))
