@@ -87,3 +87,9 @@ The first spoken line decides whether anyone watches. Write 3 candidate hooks, k
 - Never spend ElevenLabs credits unless `kit/VOICE.md` says the plan allows it, never use copyrighted music, never reproduce someone else's video, art or script.
 - If a platform step fails twice, stop retrying that platform, finish the rest, report it.
 - Do not promise reach, follower or monetisation numbers in captions or reports.
+
+## Tracks (from 2026-12-10, evening)
+Two scheduled tasks now post separate content.
+- "Banana AI daily Short (YouTube)" (17:23 IST): YouTube only, English and Malayalam alternately (Malayalam on odd days of the month, English on even days), lanes A and B, look alternates inside each language.
+- "Banana AI daily Reel (Instagram + Facebook)" (19:07 IST): Malayalam only, mythology on odd days and small-animal-twist stories on even days, Legend look, ElevenLabs Sandhosh, posted to Instagram and Facebook only.
+Section 5 above lists all three platforms: each task does only its own platforms. posted.json entries carry "track": "youtube" or "instagram-facebook" (older entries have none and went to all three). ElevenLabs characters are shared: the YouTube task keeps a reserve of 750 characters per remaining day of the billing month for the Instagram/Facebook task.
