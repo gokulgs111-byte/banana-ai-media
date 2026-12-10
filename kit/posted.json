@@ -151,7 +151,14 @@
    "timely": "Munnar December winter chill / tourist season (frost reported 24 Nov 2026) and Christmas-programme season",
    "instagram_media_id": "17955101121057118",
    "facebook_video_id": "4075533946086899",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-11",
+     "instagram_likes": 46,
+     "instagram_comments": 0,
+     "note": "likes/comments only; Zapier cannot read views"
+    }
+   ]
   },
   {
    "date": "2026-12-11",
@@ -170,7 +177,8 @@
    "timely": "Goku asked for the multi-voice test to be posted; not picked by daily research",
    "instagram_media_id": "18082214255775396",
    "facebook_video_id": "4521801074704617",
-   "stats": []
+   "stats": [],
+   "instagram_permalink": "https://www.instagram.com/reel/Dgx0fwPtv61/"
   }
  ],
  "look_test": {
