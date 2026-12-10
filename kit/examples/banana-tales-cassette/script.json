@@ -1,0 +1,108 @@
+{
+  "title": "A banana fixed a thirty year old cassette with one pencil | Banana Tales",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "bed",
+  "hook": "A banana fixed a thirty year old cassette with one pencil.",
+  "cover": {
+    "t": 1.3,
+    "text": "A *BANANA FIXED|30 *YEARS",
+    "tag": "BANANA TALES",
+    "y": 1440
+  },
+  "sources": [
+    "Kerala second terminal ('Christmas') exams: Classes 1-10 start 9 Dec 2026, Plus One/Two 8-17 Dec 2026 (Careers360, Kerala Christmas exam time table 2026-27) - the dated hook: the story is set the night before a Christmas exam",
+    "Rewinding a cassette by hand: put a hexagonal pencil or pen in a reel hole and turn the reel slowly toward the centre of the cassette (wikiHow, 'Manually Rewind a Cassette Tape'); tape players sometimes chew tape (Sony support, iFixit tape-eating pages)",
+    "Why 90s cassettes and old Malayalam songs are a live nostalgia trend with Kerala's Gen Z (Asianet News Malayalam, 21 Feb 2026)",
+    "Fiction: Banana, Unni, Appooppan and Amma are original Banana Tales characters; the story is invented, nothing in it claims to be a real event"
+  ],
+  "lines": [
+    {
+      "text": "A banana fixed a thirty year old cassette with one pencil.",
+      "caps": "A *BANANA FIXED | A THIRTY *YEAR OLD | *CASSETTE WITH | ONE *PENCIL"
+    },
+    {
+      "text": "The night before the Christmas exam, the power went out.",
+      "caps": "THE NIGHT BEFORE | THE *CHRISTMAS *EXAM | THE *POWER | WENT *OUT"
+    },
+    {
+      "text": "Unni went looking for a candle in Appooppan's drawer.",
+      "caps": "*UNNI WENT LOOKING | FOR A *CANDLE | IN *APPOOPPAN'S | *DRAWER"
+    },
+    {
+      "text": "He found no candle. Just a dusty cassette with no label.",
+      "caps": "HE FOUND NO *CANDLE | JUST A *DUSTY | *CASSETTE | WITH NO *LABEL"
+    },
+    {
+      "text": "Appooppan was snoring, so Unni pressed play.",
+      "caps": "*APPOOPPAN WAS | *SNORING | SO UNNI | PRESSED *PLAY"
+    },
+    {
+      "text": "Crrrk! The player chewed the tape and died.",
+      "caps": "*CRRRK! | THE PLAYER | *CHEWED | THE TAPE AND *DIED"
+    },
+    {
+      "text": "Banana jumped out of the fruit bowl holding a pencil.",
+      "caps": "*BANANA JUMPED | OUT OF THE | *FRUIT BOWL | HOLDING A *PENCIL"
+    },
+    {
+      "text": "Old trick. Pencil in the hole, then turn it slowly.",
+      "caps": "OLD *TRICK | *PENCIL IN | THE *HOLE | THEN TURN IT *SLOWLY"
+    },
+    {
+      "text": "The brown tape crept back inside.",
+      "caps": "THE *BROWN TAPE | *CREPT BACK | *INSIDE"
+    },
+    {
+      "text": "Unni held his breath and pressed play again.",
+      "caps": "UNNI *HELD | HIS *BREATH | AND PRESSED | *PLAY AGAIN"
+    },
+    {
+      "text": "A crackle. Then a tiny voice giggled, 'Appa, is it recording?'",
+      "caps": "A *CRACKLE | THEN A *TINY VOICE | *GIGGLED | APPA | IS IT *RECORDING?"
+    },
+    {
+      "text": "A little girl began to sing, completely out of tune.",
+      "caps": "A *LITTLE GIRL | BEGAN TO *SING | COMPLETELY | OUT OF *TUNE"
+    },
+    {
+      "text": "Appooppan woke up and froze.",
+      "caps": "*APPOOPPAN | WOKE UP | AND *FROZE"
+    },
+    {
+      "text": "That was his daughter, six years old.",
+      "caps": "THAT WAS HIS | *DAUGHTER | *SIX | YEARS OLD"
+    },
+    {
+      "text": "Unni's Amma, who never sings, stood at the door.",
+      "caps": "UNNI'S *AMMA | WHO *NEVER SINGS | STOOD AT | THE *DOOR"
+    },
+    {
+      "text": "Then Amma laughed and wiped her eyes.",
+      "caps": "THEN *AMMA | *LAUGHED | AND WIPED | HER *EYES"
+    },
+    {
+      "text": "'I sounded terrible,' she said.",
+      "caps": "I SOUNDED | *TERRIBLE | SHE SAID"
+    },
+    {
+      "text": "'You sounded perfect,' said Appooppan.",
+      "caps": "YOU SOUNDED | *PERFECT | SAID *APPOOPPAN"
+    },
+    {
+      "text": "And for the first time, Unni heard his Amma sing.",
+      "caps": "AND FOR THE | *FIRST TIME | UNNI HEARD | HIS AMMA *SING"
+    },
+    {
+      "text": "He still passed the exam, by the way.",
+      "caps": "HE STILL | *PASSED | THE *EXAM | BY THE WAY"
+    },
+    {
+      "text": "All because a banana fixed thirty years with one pencil.",
+      "caps": "ALL BECAUSE | A *BANANA | FIXED *THIRTY YEARS | WITH ONE *PENCIL"
+    }
+  ]
+}

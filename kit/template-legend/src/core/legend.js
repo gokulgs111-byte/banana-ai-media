@@ -182,6 +182,12 @@ export const lerpPose = (a, b, k) => { const A = POSES[a] || a, B = POSES[b] || 
 
 function crown(kind, hy) {
   const gold = G.gold, hi = G.goldHi;
+  if (kind === 'none') return;
+  if (kind === 'crop' || kind === 'grey') { // short hair cap: dark for the boy, silver for the grandfather
+    const c = kind === 'grey' ? '#c3c7bd' : '#10181a', h2 = kind === 'grey' ? '#f0f2ea' : '#2c3d40';
+    ctx.fillStyle = c; ctx.beginPath(); ctx.ellipse(0, hy - 28, 57, 44, 0, Math.PI, TAU); ctx.lineTo(57, hy - 6); ctx.quadraticCurveTo(52, hy - 30, 32, hy - 31); ctx.lineTo(-32, hy - 31); ctx.quadraticCurveTo(-52, hy - 30, -57, hy - 6); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = h2; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(-6, hy - 28, 42, Math.PI * 1.15, Math.PI * 1.55); ctx.stroke(); return;
+  }
   if (kind === 'rays') {
     for (let i = 0; i < 9; i++) { const a = -Math.PI * 0.5 + (i - 4) * 0.2, l = 96 - Math.abs(i - 4) * 9; ctx.fillStyle = i % 2 ? gold : hi; ctx.beginPath(); ctx.moveTo(Math.cos(a - 0.09) * 56, hy - 28 + Math.sin(a - 0.09) * 60); ctx.lineTo(Math.cos(a) * (56 + l), hy - 28 + Math.sin(a) * (60 + l)); ctx.lineTo(Math.cos(a + 0.09) * 56, hy - 28 + Math.sin(a + 0.09) * 60); ctx.closePath(); ctx.fill(); }
     ctx.fillStyle = G.goldDk; ctx.beginPath(); ctx.roundRect(-56, hy - 40, 112, 24, 8); ctx.fill(); ctx.fillStyle = gold; ctx.beginPath(); ctx.roundRect(-56, hy - 42, 112, 16, 8); ctx.fill();
@@ -202,7 +208,8 @@ function crown(kind, hy) {
   }
 }
 function face(hy, expr, look, blink, t) {
-  const E = { calm: [0.0, 'line'], fierce: [0.34, 'frown'], wonder: [-0.2, 'o'], wince: [0.22, 'wince'], smile: [-0.08, 'smile'] }[expr] || [0, 'line'];
+  const E = { calm: [0.0, 'line'], fierce: [0.34, 'frown'], wonder: [-0.2, 'o'], wince: [0.22, 'wince'], smile: [-0.08, 'smile'], sleep: [-0.05, 'sleep'], laugh: [-0.22, 'laugh'], sad: [-0.5, 'frown'] }[expr] || [0, 'line'];
+  if (expr === 'sleep') blink = true;
   const [tilt, mouth] = E;
   // eyes
   for (const sd of [-1, 1]) {
@@ -220,11 +227,13 @@ function face(hy, expr, look, blink, t) {
   ctx.beginPath();
   if (mouth === 'o') { ctx.ellipse(0, my + 2, 9, 12, 0, 0, TAU); ctx.fill(); } else if (mouth === 'frown') { ctx.moveTo(-17, my + 5); ctx.quadraticCurveTo(0, my - 7, 17, my + 5); ctx.stroke(); }
   else if (mouth === 'wince') { ctx.moveTo(-15, my + 6); ctx.lineTo(-5, my); ctx.lineTo(5, my + 5); ctx.lineTo(15, my - 1); ctx.stroke(); } else if (mouth === 'smile') { ctx.moveTo(-16, my - 2); ctx.quadraticCurveTo(0, my + 12, 16, my - 2); ctx.stroke(); }
+  else if (mouth === 'laugh') { ctx.moveTo(-19, my - 5); ctx.quadraticCurveTo(0, my + 30, 19, my - 5); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#c4636a'; ctx.beginPath(); ctx.ellipse(0, my + 9, 9, 5, 0, 0, TAU); ctx.fill(); }
+  else if (mouth === 'sleep') { ctx.ellipse(0, my + 4, 6, 8, 0, 0, TAU); ctx.fill(); }
   else { ctx.moveTo(-13, my + 2); ctx.lineTo(13, my + 2); ctx.stroke(); }
 }
 /** a flat-shaded person with a face. Feet at (x, y); s scales (1 = ~720 px tall).
  *  crown: 'rays'|'turban'|'crest'|'band' · expr: 'calm'|'fierce'|'wonder'|'wince'|'smile' · glow: rim-light amount 0..1 · cape: 0|1 · belly: warm glow on the stomach */
-export function figure({ x = 540, y = 1250, s = 1, pose = 'stand', lean = 0, crown: ck = 'turban', expr = 'calm', look = [0, 0], glow: gl = 0.5, rim = '255,246,222', cape = 0, belly = 0, bellyRgb = '255,178,90', t = 0, flip = 1, tone = 1, mustache = false } = {}) {
+export function figure({ x = 540, y = 1250, s = 1, pose = 'stand', lean = 0, crown: ck = 'turban', expr = 'calm', look = [0, 0], glow: gl = 0.5, rim = '255,246,222', cape = 0, belly = 0, bellyRgb = '255,178,90', t = 0, flip = 1, tone = 1, mustache = false, hair = G.clothDk } = {}) {
   const P = typeof pose === 'string' ? POSES[pose] : pose, hipY = -336, headY = -652 + Math.sin(t * 1.6) * 2;
   const blink = (t * 0.37 % 1) > 0.965;
   ctx.save(); ctx.translate(x, y); ctx.scale(s * flip, s);
@@ -269,12 +278,12 @@ export function figure({ x = 540, y = 1250, s = 1, pose = 'stand', lean = 0, cro
   ctx.fillStyle = G.bone; for (let i = 0; i < 9; i++) { const a = 0.35 + (i / 8) * (Math.PI - 0.7); ctx.beginPath(); ctx.arc(Math.cos(a) * 60, -552 + Math.sin(a) * 52, 7, 0, TAU); ctx.fill(); }
   // head
   ctx.save(); ctx.translate(0, headY);
-  ctx.fillStyle = G.clothDk; ctx.beginPath(); ctx.ellipse(0, -6, 56, 62, 0, 0, TAU); ctx.fill();
+  ctx.fillStyle = hair; ctx.beginPath(); ctx.ellipse(0, -6, 56, 62, 0, 0, TAU); ctx.fill();
   ctx.fillStyle = sk[0]; ctx.beginPath(); ctx.ellipse(0, 4, 50, 58, 0, 0, TAU); ctx.fill();
   ctx.save(); ctx.beginPath(); ctx.ellipse(0, 4, 50, 58, 0, 0, TAU); ctx.clip(); ctx.fillStyle = sk[2]; ctx.globalAlpha = 0.65; ctx.fillRect(18, -70, 60, 140); ctx.globalAlpha = 1; ctx.restore();
   for (const sd of [-1, 1]) { ctx.fillStyle = sk[0]; ctx.beginPath(); ctx.ellipse(sd * 52, 6, 9, 17, 0, 0, TAU); ctx.fill(); ctx.strokeStyle = G.gold; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(sd * 52, 36, 11, 0, TAU); ctx.stroke(); }
   face(0, expr, look, blink, t);
-  if (mustache) { ctx.fillStyle = '#10181a'; ctx.beginPath(); ctx.moveTo(-26, 36); ctx.quadraticCurveTo(0, 28, 26, 36); ctx.quadraticCurveTo(0, 46, -26, 36); ctx.fill(); }
+  if (mustache) { ctx.fillStyle = typeof mustache === 'string' ? mustache : '#10181a'; ctx.beginPath(); ctx.moveTo(-26, 36); ctx.quadraticCurveTo(0, 28, 26, 36); ctx.quadraticCurveTo(0, 46, -26, 36); ctx.fill(); }
   ctx.restore();
   crown(ck, headY);
   // arms on top of the torso

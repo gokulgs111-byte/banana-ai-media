@@ -7,11 +7,18 @@ P = Path(sys.argv[1]); S = json.loads((P / 'script.json').read_text())
 voice = S.get('voice', 'ml-IN-MidhunNeural'); rate = S.get('rate', '+0%')
 
 async def synth(text):
-    com = edge_tts.Communicate(text, voice, rate=rate, boundary='WordBoundary')
-    audio = bytearray(); ev = []
-    async for ch in com.stream():
-        if ch['type'] == 'audio': audio += ch['data']
-        elif ch['type'] == 'WordBoundary': ev.append((ch['offset'] / 1e7, ch['duration'] / 1e7, ch['text']))
+    # the free service sometimes closes the socket before sending audio (close code 1006): retry with a short backoff
+    for attempt in range(6):
+        try:
+            com = edge_tts.Communicate(text, voice, rate=rate, boundary='WordBoundary')
+            audio = bytearray(); ev = []
+            async for ch in com.stream():
+                if ch['type'] == 'audio': audio += ch['data']
+                elif ch['type'] == 'WordBoundary': ev.append((ch['offset'] / 1e7, ch['duration'] / 1e7, ch['text']))
+            break
+        except Exception as e:
+            if attempt == 5: raise
+            print(f'edge-tts retry {attempt + 1}: {type(e).__name__}', file=sys.stderr); await asyncio.sleep(1.5 * (attempt + 1))
     pcm = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', 'pipe:0', '-f', 's16le', '-ac', '1', '-ar', str(SR), 'pipe:1'], input=bytes(audio), capture_output=True, check=True).stdout
     return np.frombuffer(pcm, dtype=np.int16).astype(np.float64) / 32768, ev
 

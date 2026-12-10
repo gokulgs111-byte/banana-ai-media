@@ -104,10 +104,28 @@ def growl(d=1.3, **_):
     e = np.sin(np.pi * np.clip(k * 1.05, 0, 1)) ** 0.7
     return lp((tone / 2.1 * am + gur * 0.9) * e, 1400)
 
-FX = dict(growl=growl, inhale=inhale, heartbeat=heartbeat, whoosh=whoosh, slide=slide, pop=pop, plop=plop, gulp=gulp, boing=boing, bubbles=bubbles, sizzle=sizzle,
+def tune(d=3.0, off=0.0, **_):
+    """a child's little 'la la' phrase (original 8 notes). off = 0 sweet and true, 1 = wobbly and out of tune"""
+    notes = [0, 4, 7, 4, 2, 5, 9, 7]; rg = np.random.default_rng(5); out = np.zeros(int(d * SR)); step = 0.38; t0 = 0.0
+    for i in range(int(d / step)):
+        cents = off * rg.uniform(-130, 150)
+        f = 220 * 2 ** ((notes[i % 8] + 12 + cents / 100) / 12); nd = step * 0.96; t = tt(nd)
+        vib = 1 + (0.008 + 0.02 * off) * np.sin(2 * np.pi * 5.3 * t + i)
+        ph = 2 * np.pi * np.cumsum(f * vib) / SR
+        tone = np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph) + 0.1 * np.sin(4 * ph)
+        sg = lp(tone * env(len(t), 0.03, 3.0), 2600) * 0.5; j = int(t0 * SR); out[j:j + len(sg)] += sg[:max(0, len(out) - j)]; t0 += step
+    return out
+def chew(d=1.1, **_):
+    t = tt(d); n = bp(noise(d), 300, 1800); am = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * (24 - 15 * t / d) * t)); return lp(n * am * (1 - t / d) ** 0.5, 2500)
+def poweroff(**_):
+    d = 0.7; x = sweep(190, 48, d) * env(int(d * SR), 0.002, 4); return lp(x, 900)
+def crackle(d=1.0, **_):
+    n = noise(d); imp = (rng.random(len(n)) > 0.9985).astype(float) * 1.0; x = lp(n * 0.05 + lp(imp * rng.standard_normal(len(n)), 4000) * 2, 4500); return x * np.sin(np.pi * np.linspace(0, 1, len(x))) ** 0.5
+
+FX = dict(tune=tune, chew=chew, poweroff=poweroff, crackle=crackle, growl=growl, inhale=inhale, heartbeat=heartbeat, whoosh=whoosh, slide=slide, pop=pop, plop=plop, gulp=gulp, boing=boing, bubbles=bubbles, sizzle=sizzle,
           sparkle=sparkle, thud=thud, slam=slam, tock=tock, zip=zip_, alarm=alarm)
 LEVEL = dict(growl=-8, inhale=-15, heartbeat=-8, whoosh=-17, slide=-19, pop=-14, plop=-15, gulp=-11, boing=-15, bubbles=-21, sizzle=-18, sparkle=-17,
-             thud=-11, slam=-9, tock=-18, zip=-14, alarm=-17)
+             thud=-11, slam=-9, tock=-18, zip=-14, alarm=-17, tune=-17, chew=-10, poweroff=-9, crackle=-15)
 
 
 # ---------- the music bed: soft pad + plucked arpeggio, 100 BPM, I–vi–IV–V ----------
@@ -295,7 +313,9 @@ if mus and mus != 'none':
 for c in cj['cues']:
     fn = FX.get(c['type'])
     if not fn: print('unknown cue type, skipped:', c['type']); continue
-    x = fn(**({'d': c['dur']} if c.get('dur') else {}))
+    kw = {k: v for k, v in c.items() if k not in ('t', 'type', 'gain', 'pan', 'dur')}
+    if c.get('dur'): kw['d'] = c['dur']
+    x = fn(**kw)
     x = lp(x, 5000) * db(LEVEL[c['type']]) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
     i = int(c['t'] * SR); n = min(len(x), N - i)
     if n > 0 and i >= 0: pan = c.get('pan', 0.0); mix[i:i + n, 0] += x[:n] * (1 - max(0, pan)); mix[i:i + n, 1] += x[:n] * (1 + min(0, pan))

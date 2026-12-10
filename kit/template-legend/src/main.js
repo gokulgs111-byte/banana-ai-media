@@ -54,9 +54,10 @@ function draw(t, opt = {}) {
 function cover(t, text, tag = 'BANANA AI') {
   draw(t, { cover: true });
   const lines = text.split('|').map((s) => s.trim()).filter(Boolean);
-  const sc = ctx.createLinearGradient(0, 420, 0, 1560); sc.addColorStop(0, 'rgba(0,0,0,0)'); sc.addColorStop(0.3, 'rgba(0,0,0,0.62)'); sc.addColorStop(0.7, 'rgba(0,0,0,0.62)'); sc.addColorStop(1, 'rgba(0,0,0,0)');
-  ctx.fillStyle = sc; ctx.fillRect(0, 420, W, 1140);
-  const size = lines.some((l) => l.length > 14) ? 128 : 150, lh = size * 1.22, y0 = 990 - ((lines.length - 1) * lh) / 2;
+  const cyc = (OP.script && OP.script.cover && OP.script.cover.y) || 990;   // script.json cover.y moves the text block (keep the hero's face clear of it)
+  const sc = ctx.createLinearGradient(0, cyc - 360, 0, cyc + 360); sc.addColorStop(0, 'rgba(0,0,0,0)'); sc.addColorStop(0.3, 'rgba(0,0,0,0.55)'); sc.addColorStop(0.7, 'rgba(0,0,0,0.55)'); sc.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = sc; ctx.fillRect(0, cyc - 360, W, 720);
+  const size = lines.some((l) => l.length > 14) ? 128 : 150, lh = size * 1.22, y0 = cyc - ((lines.length - 1) * lh) / 2;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   lines.forEach((ln, li) => {
     const ws = ln.split(/\s+/).map((w) => ({ txt: w.replace('*', ''), hi: w.startsWith('*') }));
