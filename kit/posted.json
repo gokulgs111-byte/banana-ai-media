@@ -1,88 +1,152 @@
 {
-  "note": "One entry per posted Short. The daily run reads this first (never repeat a topic) and appends to it last.",
-  "posts": [
+ "note": "One entry per posted Short. The daily run reads this first (never repeat a topic) and appends to it last.",
+ "posts": [
+  {
+   "date": "2026-12-09",
+   "lang": "ml",
+   "format": "inside-out what-happens-if explainer",
+   "topic": "why your stomach growls",
+   "youtube": "y835946GjkI",
+   "instagram_media_id": "17995284407858169",
+   "facebook_video_id": "1156380370117585",
+   "stats": [
     {
-      "date": "2026-12-09",
-      "lang": "ml",
-      "format": "inside-out what-happens-if explainer",
-      "topic": "why your stomach growls",
-      "youtube": "y835946GjkI",
-      "instagram_media_id": "17995284407858169",
-      "facebook_video_id": "1156380370117585",
-      "stats": [
-        {
-          "checked": "2026-12-09",
-          "youtube_views": 4,
-          "youtube_likes": 0,
-          "instagram_likes": 12,
-          "instagram_comments": 0
-        }
-      ],
-      "look": "pre-test"
+     "checked": "2026-12-09",
+     "youtube_views": 4,
+     "youtube_likes": 0,
+     "instagram_likes": 12,
+     "instagram_comments": 0
     },
     {
-      "date": "2026-12-09",
-      "lang": "ml",
-      "format": "user-requested cartoon story (no burned captions)",
-      "topic": "train a crow to get rich (peanuts for coins, crows start printing money)",
-      "hook": "കാക്കയെ പഠിപ്പിച്ചാൽ പണക്കാരനാകാം!",
-      "youtube": "tNAErqebVYs",
-      "instagram_media_id": "18514881499101853",
-      "facebook_video_id": "2426390674770880",
-      "stats": [
-        {
-          "checked": "2026-12-09",
-          "youtube_views": 583,
-          "youtube_likes": 9,
-          "youtube_comments": 0,
-          "instagram_likes": 7,
-          "instagram_comments": 0
-        }
-      ],
-      "look": "pre-test"
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "en",
-      "format": "legend explainer (English because ElevenLabs plan is free; edge-tts Andrew)",
-      "topic": "Geminid meteor shower comes from a rock (asteroid 3200 Phaethon), not a comet",
-      "hook": "Most meteor showers come from comets. This one comes from a rock.",
-      "youtube": "t3bQ_OVZHJI",
-      "instagram_media_id": "17924416014531733",
-      "facebook_video_id": "1149699954613847",
-      "stats": [],
-      "look": "pre-test"
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "ml",
-      "format": "user-requested cartoon vocabulary song (burned-in Malayalam subtitles)",
-      "topic": "learn 10 Malayalam words with a crow song (little crow tricks big crow with a mango)",
-      "hook": "Learn 10 Malayalam words in 39 seconds",
-      "youtube": "WbL8xZIhLm8",
-      "instagram_media_id": "18171475702435469",
-      "facebook_video_id": "1920967005569672",
-      "look": "pre-test"
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "en",
-      "look": "3d",
-      "lane": "3d-test",
-      "duration_s": 51.5,
-      "voice": "elevenlabs (Roaming Parks, Starter plan)",
-      "characters": 831,
-      "format": "Tall Tale 3D (first 3D look test; the template's example story re-voiced with ElevenLabs)",
-      "topic": "In 1914 a girl was mailed to her grandma (May Pierstorff, parcel post)",
-      "hook": "In 1914, a couple in Idaho mailed their five year old daughter to her grandma's house.",
-      "youtube": "Pz1Pl-1kVKc",
-      "instagram_media_id": "17870300790677278",
-      "facebook_video_id": "1153181864285741",
-      "stats": []
+     "checked": "2026-12-10",
+     "youtube_views": 6,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
     }
-  ],
-  "look_test": {
-    "started": "2026-12-10",
-    "rule": "Alternate looks: read the last post that has a look field; if it was 3d make today legend, if legend (or none) make today 3d. Fall back to legend if ElevenLabs is free or low on characters or the 3D build is not clean. Weekly review compares median views and average view percentage per look; the winning look becomes the only look after at least 5 posts per look and 14 days."
+   ],
+   "look": "pre-test"
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "ml",
+   "format": "user-requested cartoon story (no burned captions)",
+   "topic": "train a crow to get rich (peanuts for coins, crows start printing money)",
+   "hook": "കാക്കയെ പഠിപ്പിച്ചാൽ പണക്കാരനാകാം!",
+   "youtube": "tNAErqebVYs",
+   "instagram_media_id": "18514881499101853",
+   "facebook_video_id": "2426390674770880",
+   "stats": [
+    {
+     "checked": "2026-12-09",
+     "youtube_views": 583,
+     "youtube_likes": 9,
+     "youtube_comments": 0,
+     "instagram_likes": 7,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-10",
+     "youtube_views": 1278,
+     "youtube_likes": 10,
+     "youtube_comments": 0,
+     "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    }
+   ],
+   "look": "pre-test"
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "en",
+   "format": "legend explainer (English because ElevenLabs plan is free; edge-tts Andrew)",
+   "topic": "Geminid meteor shower comes from a rock (asteroid 3200 Phaethon), not a comet",
+   "hook": "Most meteor showers come from comets. This one comes from a rock.",
+   "youtube": "t3bQ_OVZHJI",
+   "instagram_media_id": "17924416014531733",
+   "facebook_video_id": "1149699954613847",
+   "stats": [
+    {
+     "checked": "2026-12-10",
+     "youtube_views": 498,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    }
+   ],
+   "look": "pre-test"
+  },
+  {
+   "date": "2026-12-10",
+   "lang": "ml",
+   "format": "user-requested cartoon vocabulary song (burned-in Malayalam subtitles)",
+   "topic": "learn 10 Malayalam words with a crow song (little crow tricks big crow with a mango)",
+   "hook": "Learn 10 Malayalam words in 39 seconds",
+   "youtube": "WbL8xZIhLm8",
+   "instagram_media_id": "18171475702435469",
+   "facebook_video_id": "1920967005569672",
+   "look": "pre-test",
+   "stats": [
+    {
+     "checked": "2026-12-10",
+     "youtube_views": 6,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "lang": "en",
+   "look": "3d",
+   "lane": "3d-test",
+   "duration_s": 51.5,
+   "voice": "elevenlabs (Roaming Parks, Starter plan)",
+   "characters": 831,
+   "format": "Tall Tale 3D (first 3D look test; the template's example story re-voiced with ElevenLabs)",
+   "topic": "In 1914 a girl was mailed to her grandma (May Pierstorff, parcel post)",
+   "hook": "In 1914, a couple in Idaho mailed their five year old daughter to her grandma's house.",
+   "youtube": "Pz1Pl-1kVKc",
+   "instagram_media_id": "17870300790677278",
+   "facebook_video_id": "1153181864285741",
+   "stats": [
+    {
+     "checked": "2026-12-10",
+     "youtube_views": 1129,
+     "youtube_likes": 52,
+     "youtube_comments": 0,
+     "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "track": "youtube",
+   "lang": "en",
+   "lane": "B",
+   "look": "legend",
+   "duration_s": 68.5,
+   "voice": "edge-tts en-US-AndrewNeural",
+   "characters": 0,
+   "format": "Banana Tales micro-story (Legend look, first lane-B video; Banana mascot cast drawn by src/core/tale.js)",
+   "topic": "Kerala Christmas-exam night power cut: Banana rewinds a chewed 30-year-old cassette with a pencil and the boy hears his Amma singing as a six-year-old",
+   "hook": "A banana fixed a thirty year old cassette with one pencil.",
+   "title": "He found an old cassette in Appooppan's drawer | Banana Tales #shorts",
+   "youtube": "XX01K3FdV4w",
+   "timely": "Kerala Christmas (second terminal) exams run 9-17 Dec 2026; cassette nostalgia trend",
+   "stats": []
   }
+ ],
+ "look_test": {
+  "started": "2026-12-10",
+  "rule": "Alternate looks: read the last post that has a look field; if it was 3d make today legend, if legend (or none) make today 3d. Fall back to legend if ElevenLabs is free or low on characters or the 3D build is not clean. Weekly review compares median views and average view percentage per look; the winning look becomes the only look after at least 5 posts per look and 14 days."
+ },
+ "cast": {
+  "look": "legend",
+  "code": "kit/template-legend/src/core/tale.js (banana(), cassette(), pencil(), recorder() ...) + legend.js figure() with hair/crop/grey crowns; example in kit/examples/banana-tales-cassette",
+  "Banana": "cheerful yellow banana mascot with a face, red shoes, expressions happy/proud/worry/wonder/sad/focus/idea/sleep (tale.js banana())",
+  "Unni": "school boy, black 'crop' hair",
+  "Appooppan": "grandfather, grey hair and white moustache",
+  "Amma": "mother, hair bun with gold circlet (the 3d look will need its own cast in Tall Tale people style)"
+ }
 }
