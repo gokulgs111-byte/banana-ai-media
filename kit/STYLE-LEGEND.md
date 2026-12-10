@@ -1,3 +1,5 @@
+> ON HOLD since 2026-12-10: Goku asked to stop using this flat-vector look until he says otherwise. Do not build daily videos from `kit/template-legend`; use `kit/template-mist` (Mist look) or the 3D look.
+
 # LEGEND: the Banana AI look (default for every video from 2026-12-09)
 
 Flat-vector "epic illustration" look, drawn in code on a 1080x1920 canvas. No AI images, no stock footage.
