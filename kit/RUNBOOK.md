@@ -55,7 +55,7 @@ The first spoken line decides whether anyone watches. Write 3 candidate hooks, k
    Post the share copy.
 
 ## 5. Host, post, clean up
-1. Copy the share mp4 AND the cover jpg to `videos/` in the repo clone (`<yyyy-mm-dd>-<slug>.mp4`, `<yyyy-mm-dd>-<slug>-cover.jpg`),
+1. Run `mkdir -p videos` (git drops the empty folder after the files are removed), then copy the share mp4 AND the cover jpg to `videos/` in the repo clone (`<yyyy-mm-dd>-<slug>.mp4`, `<yyyy-mm-dd>-<slug>-cover.jpg`),
    commit, push to main. Raw URL: `https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/<file>` (check `curl -sSI` = 200).
 2. Zapier (load tools with ToolSearch: mcp__Zapier__execute_zapier_write_action, mcp__Zapier__execute_zapier_read_action):
    - Cover on every post: Instagram and Facebook have NO cover parameter in Zapier, they take the thumbnail from the video's first frame,
