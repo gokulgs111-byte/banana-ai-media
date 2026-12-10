@@ -135,6 +135,23 @@
    "youtube": "XX01K3FdV4w",
    "timely": "Kerala Christmas (second terminal) exams run 9-17 Dec 2026; cassette nostalgia trend",
    "stats": []
+  },
+  {
+   "date": "2026-12-10",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "legend",
+   "duration_s": 50.3,
+   "voice": "elevenlabs",
+   "characters": 364,
+   "format": "Malayalam animal-twist Reel (Legend look): Kuttappan the little monkey, original cast drawn in the project's src/core/monkey.js",
+   "topic": "Kuttappan, a little monkey in cold Munnar, puts on a fallen monkey cap (balaclava), joins a tourist bus and is mistaken for a mimicry artist at a hotel Christmas programme; wins first prize (a bunch of bananas)",
+   "hook": "മങ്കി ക്യാപ്പ് ഇട്ടതോടെ ഈ കുരങ്ങൻ മനുഷ്യനായി!",
+   "timely": "Munnar December winter chill / tourist season (frost reported 24 Nov 2026) and Christmas-programme season",
+   "instagram_media_id": "17955101121057118",
+   "facebook_video_id": "4075533946086899",
+   "stats": []
   }
  ],
  "look_test": {
@@ -147,6 +164,13 @@
   "Banana": "cheerful yellow banana mascot with a face, red shoes, expressions happy/proud/worry/wonder/sad/focus/idea/sleep (tale.js banana())",
   "Unni": "school boy, black 'crop' hair",
   "Appooppan": "grandfather, grey hair and white moustache",
-  "Amma": "mother, hair bun with gold circlet (the 3d look will need its own cast in Tall Tale people style)"
+  "Amma": "mother, hair bun with gold circlet (the 3d look will need its own cast in Tall Tale people style)",
+  "instagram-facebook": {
+   "look": "legend",
+   "code": "project 2026-12-10-monkey-cap-reel: src/core/monkey.js (monkey(), munnar(), bus(), hall(), audience()...) + legend.js figure() patched with crown 'mcap', jacket/pants and skinCol options (work folder, not in kit/)",
+   "Kuttappan": "small fur-brown monkey with cream face and belly, curly tail, bright round eyes; wears a maroon knitted monkey cap (balaclava) that can be pulled down to an eye slit; expressions happy proud wonder cold idea grin sly laugh shout worry sleep",
+   "Tour group": "Legend-style figures in puffy winter jackets, trousers and knitted monkey caps in different colours (red, blue, mustard, green, purple); warm brown skin tones",
+   "Guide": "Legend-style figure in a brown puffy jacket and a green monkey cap, with a mic on stage and a gold pennant on the road"
+  }
  }
 }
