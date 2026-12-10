@@ -32,8 +32,9 @@ sound design). Do not depend on it: everything needed to build is in this folder
   or ElevenLabs if the budget rule of the task allows it.
 - Characters do not get separate voices in the cloud: the narrator tells the whole story, and what a character says goes in a caption of its own ("the legend says he told her: ...").
 
-### 2b. Multi-voice Malayalam (TEST on 2026-12-10, NOT used by the daily tasks until Goku says so)
-Built and tested once (Tirumala hair legend, narrator Sandhosh + Neela Devi "Namitha" + Balaji "Jijo", 5 generations, about 414 credits for 827 characters).
+### 2b. Multi-voice Malayalam (approved by Goku 2026-12-10 for the odd-day myth Reel of the Instagram/Facebook task)
+Tested once and posted (Tirumala hair legend, narrator Sandhosh + Neela Devi "Namitha" + Balaji "Jijo", 5 generations, about 414 credits for 827 characters). Example project files: `kit/examples/myth-multivoice-ml/` (`script.json` with cast and `who`, and the `shots.js` it was filmed with; that shot list was written for the English legend, so it maps each English Wd() to a Malayalam word index; for a new story write shots with Malayalam words directly: `Wd('മുടി', 8)` now matches Malayalam words by prefix, and `lineWords(i)[k].s` is the start of the k-th word of line i).
+Keep the same voice for the same character in every story (Balaji = Jijo, Neela Devi = Namitha), at most two character voices plus the narrator, at most 6 blocks.
 - `script.json` gets `"cast": {"narrator": {"voice": "9QYngOhb1CDYGQEqW2vL"}, "neela": {"voice": "YC7kIECPG5vM2RiP22Rd"}, "balaji": {"voice": "gdIFXQafoBmNgijqNJbX"}}` and every line gets `"who"`
   (missing = narrator). Put a character's words in that character's own line(s), in first person, and keep each spoken line short (one breath). Optional `"pause": 0.3` on a line = extra silence before it.
 - `python3 kit/voice_cast_eleven.py plan <project>` prints the blocks (runs of consecutive lines by one speaker) with voice, characters and the exact prompt. ONE `creative_generate_speech` call per block

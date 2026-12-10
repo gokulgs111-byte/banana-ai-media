@@ -4,7 +4,7 @@
 // L(i) = line i start · Le(i) = line i end · Wd(word, line) = start of the first word in that line matching
 // the prefix (case/punctuation ignored; throws if it isn't there, so a rewritten script can't silently drift).
 export const T = { dur: 0, lines: [], words: [] };
-const norm = (w) => String(w).toLowerCase().replace(/[^a-z0-9']+/g, '');
+const norm = (w) => String(w).toLowerCase().replace(/[^a-z0-9'\u0d00-\u0d7f]+/g, '');  // keeps Malayalam letters, so Wd('മുടി', 8) matches by prefix
 
 export async function loadTiming() {
   const get = async (f) => { const r = await fetch(f, { cache: 'no-store' }); if (!r.ok) throw new Error(`missing ${f}: run voice.py + words.py (or estimate.py)`); return r.json(); };

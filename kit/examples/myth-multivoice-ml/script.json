@@ -1,0 +1,124 @@
+{
+  "title": "Why Pilgrims Give Their Hair at Tirumala",
+  "voice": "elevenlabs-cast",
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.1,
+  "music": "myth",
+  "pill": "ദേവ കഥകൾ · ഭാഗം 1",
+  "sources": [
+    "Amar Chitra Katha, 'Tirupati: The Abode of Lord Venkateshwara' (a wound that left a bald spot; Gandharva princess Neela Devi; devotees offer hair to repay the debt to her)",
+    "The Daily Jagran, 'Why do devotees give up their hair at Tirupati' (cowherd struck the Lord on the head; Neela Devi shaved her hair to cover the scalp)",
+    "India TV News, 'Tirupati Balaji: what is the story behind hair donation' (a cow gave milk to the deity in an anthill; the owner swung an axe; Neela Devi placed her hair on the wound)",
+    "Hindutemples-india, 'Temple practices' (hair offered by devotees is believed to be accepted by Neela Devi). Versions differ in the details; the script says 'the legend says'."
+  ],
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "തിരുമലയിൽ ദിവസവും ആയിരക്കണക്കിന് തീർത്ഥാടകർ മൊട്ടയടിക്കുന്നു,",
+      "caps": "*തിരുമലയിൽ ദിവസവും | ആയിരക്കണക്കിന് തീർത്ഥാടകർ *മൊട്ടയടിക്കുന്നു,"
+    },
+    {
+      "who": "narrator",
+      "text": "പക്ഷേ ആ മുടി ബാലാജിക്കുള്ളതല്ല.",
+      "caps": "*പക്ഷേ ആ | മുടി *ബാലാജിക്കുള്ളതല്ല."
+    },
+    {
+      "who": "narrator",
+      "text": "ഐതിഹ്യം പറയുന്നത്, അത് മറ്റൊരാൾക്കുള്ളതാണെന്നാണ്.",
+      "caps": "ഐതിഹ്യം *പറയുന്നത്, | അത് *മറ്റൊരാൾക്കുള്ളതാണെന്നാണ്."
+    },
+    {
+      "who": "narrator",
+      "text": "പണ്ട് ബാലാജി, ഈ മലകളിലെ ഒരു ചിതൽപ്പുറ്റിനുള്ളിൽ മറഞ്ഞിരുന്നു,",
+      "caps": "പണ്ട് *ബാലാജി, | ഈ *മലകളിലെ | ഒരു *ചിതൽപ്പുറ്റിനുള്ളിൽ മറഞ്ഞിരുന്നു,"
+    },
+    {
+      "who": "narrator",
+      "text": "ദിവസവും ഒരു പശു വന്ന് നിശ്ശബ്ദമായി അദ്ദേഹത്തിന് പാൽ നൽകി.",
+      "caps": "*ദിവസവും ഒരു | പശു *വന്ന് | *നിശ്ശബ്ദമായി അദ്ദേഹത്തിന് | പാൽ *നൽകി."
+    },
+    {
+      "who": "narrator",
+      "text": "പക്ഷേ പശു പാൽ തരാത്തത് എന്തുകൊണ്ടെന്ന് ഇടയന് മനസ്സിലായില്ല,",
+      "caps": "*പക്ഷേ പശു | പാൽ *തരാത്തത് | *എന്തുകൊണ്ടെന്ന് ഇടയന് മനസ്സിലായില്ല,"
+    },
+    {
+      "who": "narrator",
+      "text": "അവൻ പശുവിനെ പിന്തുടർന്ന്, ദേഷ്യത്തിൽ കോടാലി വീശി.",
+      "caps": "അവൻ *പശുവിനെ | *പിന്തുടർന്ന്, ദേഷ്യത്തിൽ | *കോടാലി വീശി."
+    },
+    {
+      "who": "narrator",
+      "text": "വെട്ട് കൊണ്ടത് ബാലാജിയുടെ തലയിലായിരുന്നു,",
+      "caps": "വെട്ട് *കൊണ്ടത് | ബാലാജിയുടെ *തലയിലായിരുന്നു,"
+    },
+    {
+      "who": "narrator",
+      "text": "ആ സ്ഥലത്ത് പിന്നീട് മുടി വളർന്നില്ല.",
+      "caps": "ആ *സ്ഥലത്ത് | പിന്നീട് മുടി *വളർന്നില്ല."
+    },
+    {
+      "who": "narrator",
+      "text": "നീലാദേവി എന്ന ഗന്ധർവ്വ രാജകുമാരി ഇത് കണ്ടു.",
+      "caps": "*നീലാദേവി എന്ന | ഗന്ധർവ്വ *രാജകുമാരി | ഇത് *കണ്ടു."
+    },
+    {
+      "who": "neela",
+      "text": "ആ മുഖത്ത് ഒരു കുറവ് ഞാൻ സഹിക്കില്ല!",
+      "caps": "ആ *മുഖത്ത് | ഒരു *കുറവ് | ഞാൻ *സഹിക്കില്ല!"
+    },
+    {
+      "who": "narrator",
+      "text": "അവൾ സ്വന്തം മുടിയിൽ നിന്ന് ഒരു ചുരുൾ മുറിച്ച് മുറിവിൽ വെച്ചു.",
+      "caps": "അവൾ *സ്വന്തം | *മുടിയിൽ നിന്ന് | ഒരു *ചുരുൾ | *മുറിച്ച് മുറിവിൽ വെച്ചു."
+    },
+    {
+      "who": "narrator",
+      "text": "മുറിവ് ഉടൻ ഉണങ്ങി.",
+      "caps": "മുറിവ് ഉടൻ *ഉണങ്ങി."
+    },
+    {
+      "who": "narrator",
+      "text": "അപ്പോൾ ബാലാജി അവൾക്ക് ഒരു വാക്ക് നൽകി:",
+      "caps": "*അപ്പോൾ ബാലാജി | *അവൾക്ക് ഒരു | *വാക്ക് നൽകി:"
+    },
+    {
+      "who": "balaji",
+      "text": "ഇനി എന്റെ ഭക്തർ നൽകുന്ന ഓരോ മുടിയിഴയും നിനക്കുള്ളതാണ്.",
+      "caps": "ഇനി *എന്റെ | ഭക്തർ *നൽകുന്ന | ഓരോ മുടിയിഴയും *നിനക്കുള്ളതാണ്."
+    },
+    {
+      "who": "narrator",
+      "text": "അതുകൊണ്ട് തിരുമലയിൽ നിങ്ങൾ മുടി നൽകുമ്പോൾ,",
+      "caps": "*അതുകൊണ്ട് തിരുമലയിൽ | നിങ്ങൾ മുടി *നൽകുമ്പോൾ,"
+    },
+    {
+      "who": "narrator",
+      "text": "അത് ബാലാജിക്ക് മാത്രമല്ല.",
+      "caps": "അത് *ബാലാജിക്ക് മാത്രമല്ല."
+    },
+    {
+      "who": "narrator",
+      "text": "ആദ്യം നൽകിയ ആ രാജകുമാരിയോടുള്ള കടം വീട്ടുകയാണ് നിങ്ങൾ.",
+      "caps": "*ആദ്യം നൽകിയ | ആ *രാജകുമാരിയോടുള്ള | കടം *വീട്ടുകയാണ് നിങ്ങൾ."
+    }
+  ],
+  "voice_fx": {
+    "median": 115,
+    "range": 1.5,
+    "formant": 0.97,
+    "eq": true
+  },
+  "cast": {
+    "narrator": {
+      "voice": "9QYngOhb1CDYGQEqW2vL"
+    },
+    "neela": {
+      "voice": "YC7kIECPG5vM2RiP22Rd"
+    },
+    "balaji": {
+      "voice": "gdIFXQafoBmNgijqNJbX"
+    }
+  }
+}
