@@ -39,3 +39,7 @@ How to make the Sandhosh narration (paid plan only):
 
 2026-12-09 beat-chant video (Malayalam, Sandhosh, 47 words, 278 credits for 24.6 s): ElevenLabs read the chorus lines as spoken rhythm; voice_beat.py moved each chunk onto the beat.
 Free-plan audio again: private preview only until the plan is upgraded.
+
+Multi-voice Malayalam cast (tested 2026-12-10, see kit/RUNBOOK-MYTH.md section 2b): narrator Sandhosh 9QYngOhb1CDYGQEqW2vL; young woman Namitha YC7kIECPG5vM2RiP22Rd;
+deep man Jijo gdIFXQafoBmNgijqNJbX. Other Malayalam voices from creative_list_voices: Gayathri uS82JJwnM8HYZZnDG97X (young woman), Solly Rajan Philips n4fEDQwxuAjplyp0aJy4 (older woman),
+Pranav JIvJh3EXj64IfmuvX7gI and Tom J1s9urz4nDFJ0Kk5PqhV (young men), Manikandan plCCleW96zuIARiGuSeH (dark, grave). The test used 5 generations, 827 characters, about 414 credits.

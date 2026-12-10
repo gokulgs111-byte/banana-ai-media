@@ -32,6 +32,18 @@ sound design). Do not depend on it: everything needed to build is in this folder
   or ElevenLabs if the budget rule of the task allows it.
 - Characters do not get separate voices in the cloud: the narrator tells the whole story, and what a character says goes in a caption of its own ("the legend says he told her: ...").
 
+### 2b. Multi-voice Malayalam (TEST on 2026-12-10, NOT used by the daily tasks until Goku says so)
+Built and tested once (Tirumala hair legend, narrator Sandhosh + Neela Devi "Namitha" + Balaji "Jijo", 5 generations, about 414 credits for 827 characters).
+- `script.json` gets `"cast": {"narrator": {"voice": "9QYngOhb1CDYGQEqW2vL"}, "neela": {"voice": "YC7kIECPG5vM2RiP22Rd"}, "balaji": {"voice": "gdIFXQafoBmNgijqNJbX"}}` and every line gets `"who"`
+  (missing = narrator). Put a character's words in that character's own line(s), in first person, and keep each spoken line short (one breath). Optional `"pause": 0.3` on a line = extra silence before it.
+- `python3 kit/voice_cast_eleven.py plan <project>` prints the blocks (runs of consecutive lines by one speaker) with voice, characters and the exact prompt. ONE `creative_generate_speech` call per block
+  (model eleven_v4, generations_count 1, the block's voice_id, prompt = the block text; the calls are independent, so make them in the same turn). Never retry a block.
+- `creative_get_flow_run_status` (flow_id + session_ids of each call) returns media[0].url and media[0].words. `curl` the mp3 to `<project>/cast/blockN.mp3` and save the words as
+  `<project>/cast/blockN.words.json` (a list of `[start, end]` pairs is enough). A block whose word count differs from the script = stop.
+- `python3 kit/voice_cast_eleven.py build <project>` trims and levels each clip, joins them (0.22 s between blocks) and writes `data/narration.wav`, `data/lines.json` (with `who`) and `data/words.json`;
+  then continue with step 3 below. The speaker should be on screen while he or she talks (frame the character, not a pilgrim).
+- Budget: a block costs the same per character as a single generation, so a 600-850 character myth stays about the same; allow up to 6 generations for one myth video.
+
 ## 3. Build
 1. Copy `kit/template-myth` into a NEW folder `/home/claude/work/<yyyy-mm-dd>-<slug>/` (cp -r, never rm -rf). Environment as in `kit/RUNBOOK-3D.md` section 1
    (always `export SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' FPS=24`; a 58 s video renders in about 12-16 minutes, so render in the background).
