@@ -1,18 +1,18 @@
 # Banana AI: 3D look runbook ("Tall Tale 3D")
 
-The 3D look is a second visual style next to the Legend look. It is an A/B test: the daily task alternates looks, the weekly review
-compares them, and the winner becomes the only look. Everything is still code (three.js in headless Chrome, ffmpeg, numpy sound).
-The voice comes from ElevenLabs (paid Starter plan, see `kit/VOICE.md`), so the 3D look needs a paid tier and enough characters.
+The 3D look is the default look for every daily video since 2026-12-10 (Goku: "the 3D is good"; the Legend and Mist looks are on hold). Devotional and mythology stories use the myth look in `kit/RUNBOOK-MYTH.md`, which is this engine plus a myth kit. Everything is still code (three.js in headless Chrome, ffmpeg, numpy sound).
+The voice comes from ElevenLabs when the paid Starter plan has enough characters (see `kit/VOICE.md`), otherwise from the free edge-tts voice.
 
 Look = flat 2D cartoon people (big round heads, ink outlines) acting inside a sunny 3D small-town world, the camera always moving,
 one-word captions, a new shot every ~1.7-3 s. Manual for the engine: `kit/STYLE-TALLTALE-3D.md`. Project template:
 `kit/template-3d-talltale` (it contains a worked example, "The Girl Who Was Mailed To Grandma", as `script.json` + `src/shots.js`).
-Sets in the engine: mainStreet, interior, meadow. If the story does not fit those sets and props, use the Legend look instead.
+Sets in the engine: mainStreet, interior, meadow. If the story does not fit those sets and props, build the missing props or set in the same look (flat fills, thick ink outline) or pick another story.
 
 ## 0. When to use it
-- The daily task reads the last entry in `kit/posted.json` that has a `look` field. If it was "legend" (or no entry has one yet), today is "3d"; if it was "3d", today is "legend".
-- Fall back to the Legend look (and log `look: "legend"`) if: `account_get_usage` shows a free tier or fewer than 3,000 characters left, or the word timings cannot be matched (step 2), or the 3D shots cannot be made clean.
-- The lane (A explainer / B Banana Tales) and language rules of the daily task still decide the topic. On a 3D day tell the topic as a short story with one or two cartoon characters (a "what happens when" can be a person living through it). The story is original; take the format, never another channel's script, characters, shots or jokes.
+- 3D is the look of every daily video except devotional / mythology / temple-legend stories (those use `kit/RUNBOOK-MYTH.md`). Log `look: "3d"`.
+- Voice: ElevenLabs where the budget allows (see below and `kit/VOICE.md`). If `account_get_usage` shows a free tier or too few characters, or the Malayalam word timings cannot be matched (step 2), still make the 3D video but with the free edge-tts narration (`voice_ml.py`; voice en-US-AndrewNeural, so an English video on a Malayalam day) and say so in the report. If the 3D shots cannot be made clean after two rounds of fixes, post nothing that day and say why.
+- Malayalam captions work: the template carries a Malayalam font, and caption text is drawn as written.
+- The lane (A explainer / B Banana Tales) and language rules of the daily task still decide the topic. Tell the topic as a short story with one or two cartoon characters (a "what happens when" can be a person living through it). The story is original; take the format, never another channel's script, characters, shots or jokes.
 
 ## 1. Environment (one-time per session)
 - node 22+, ffmpeg, /usr/bin/google-chrome, python3 with numpy, scipy, Pillow (`pip install --break-system-packages numpy scipy pillow`).
@@ -28,7 +28,7 @@ Sets in the engine: mainStreet, interior, meadow. If the story does not fit thos
 - Download the mp3 from `creative_get_flow_run_status` (media[0].url). Word timings: use `media[0].words` if present. It is often missing, so then transcribe the same audio:
   `creative_transcribe_audio` (model eleven_scribe_v1, connect_from = the speech node_id, same flow_id; it costs 0 credits), then `creative_get_flow_run_status(flow_id, session_ids=[<transcribe session>])` and read `transcripts[0].words`.
   Keep only entries with `type == "word"` and save them as a JSON list `words.json` of `{text,start,end}`. The count must equal the script's whitespace-separated word count.
-- `python3 kit/voice_eleven.py <project> narration.mp3 words.json` builds data/narration.wav, lines.json and words.json (24 kHz, lead and outro silence). It stops on a word-count mismatch: then fall back to the Legend look, do not guess.
+- `python3 kit/voice_eleven.py <project> narration.mp3 words.json` builds data/narration.wav, lines.json and words.json (24 kHz, lead and outro silence). It stops on a word-count mismatch: then make the video in English with the edge-tts voice (`kit/voice_ml.py`) instead of guessing.
 
 ## 3. Shots and QA
 1. Rewrite `src/shots.js` for the new story: one shot per line (two for long lines), key moments on words with `Wd('word', line)`, reuse the kit in `src/core` and the manual in `kit/STYLE-TALLTALE-3D.md`. Keep the new story visibly different from the last 5 posts (opening shot, set order, props).

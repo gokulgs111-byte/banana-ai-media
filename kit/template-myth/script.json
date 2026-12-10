@@ -1,0 +1,99 @@
+{
+  "title": "Why Pilgrims Give Their Hair at Tirumala",
+  "voice": "bm_lewis",
+  "speed": 0.95,
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.1,
+  "music": "myth",
+  "pill": "HILL LEGENDS · PART 1",
+  "sources": [
+    "Amar Chitra Katha, 'Tirupati: The Abode of Lord Venkateshwara' (a wound that left a bald spot; Gandharva princess Neela Devi; devotees offer hair to repay the debt to her)",
+    "The Daily Jagran, 'Why do devotees give up their hair at Tirupati' (cowherd struck the Lord on the head; Neela Devi shaved her hair to cover the scalp)",
+    "India TV News, 'Tirupati Balaji: what is the story behind hair donation' (a cow gave milk to the deity in an anthill; the owner swung an axe; Neela Devi placed her hair on the wound)",
+    "Hindutemples-india, 'Temple practices' (hair offered by devotees is believed to be accepted by Neela Devi). Versions differ in the details; the script says 'the legend says'."
+  ],
+  "lines": [
+    {
+      "text": "Thousands of pilgrims shave their heads at Tirumala every day,",
+      "caps": "THOUSANDS OF *PILGRIMS | SHAVE THEIR *HEADS | AT *TIRUMALA | EVERY DAY,"
+    },
+    {
+      "text": "but the hair isn't for Balaji.",
+      "caps": "BUT THE *HAIR | ISN'T FOR | *BALAJI",
+      "gap": 0.2
+    },
+    {
+      "text": "The legend says it belongs to someone else.",
+      "caps": "THE *LEGEND SAYS | IT BELONGS TO | *SOMEONE ELSE"
+    },
+    {
+      "text": "Long ago, Balaji lived hidden inside an anthill on these hills,",
+      "caps": "LONG AGO, | *BALAJI LIVED HIDDEN | INSIDE AN *ANTHILL | ON THESE *HILLS,"
+    },
+    {
+      "text": "and every day, a cow came and quietly gave him her milk.",
+      "caps": "AND EVERY DAY, | A *COW CAME | AND QUIETLY GAVE | HIM HER *MILK"
+    },
+    {
+      "text": "But the cowherd didn't know why his cow was giving no milk,",
+      "caps": "BUT THE *COWHERD | DIDN'T KNOW WHY | HIS COW WAS GIVING | NO *MILK,"
+    },
+    {
+      "text": "so he followed her, and in a rage he swung his axe.",
+      "caps": "SO HE *FOLLOWED HER, | AND IN A *RAGE | HE SWUNG HIS *AXE"
+    },
+    {
+      "text": "The blow landed on Balaji's head instead,",
+      "caps": "THE *BLOW LANDED | ON *BALAJI'S *HEAD | INSTEAD,"
+    },
+    {
+      "text": "and where it struck, his hair never grew back.",
+      "caps": "AND WHERE IT STRUCK, | HIS *HAIR | NEVER GREW BACK",
+      "gap": 0.2
+    },
+    {
+      "text": "A Gandharva princess named Neela Devi saw it happen.",
+      "caps": "A *GANDHARVA PRINCESS | NAMED *NEELA *DEVI | SAW IT HAPPEN"
+    },
+    {
+      "text": "She couldn't bear to see his beautiful face flawed,",
+      "caps": "SHE COULDN'T BEAR | TO SEE HIS | *BEAUTIFUL FACE | FLAWED,"
+    },
+    {
+      "text": "so she cut a lock of her own hair and placed it on the wound.",
+      "caps": "SO SHE *CUT | A LOCK OF | HER OWN *HAIR | AND PLACED IT | ON THE *WOUND."
+    },
+    {
+      "text": "It healed at once.",
+      "caps": "IT *HEALED | AT ONCE.",
+      "gap": 0.2
+    },
+    {
+      "text": "And Balaji made her a promise:",
+      "caps": "AND *BALAJI | MADE HER | A *PROMISE:"
+    },
+    {
+      "text": "every strand his devotees offer from then on would go to her.",
+      "caps": "EVERY *STRAND | HIS *DEVOTEES OFFER | FROM THEN ON | WOULD GO TO *HER."
+    },
+    {
+      "text": "So when you give your hair at Tirumala,",
+      "caps": "SO WHEN YOU | GIVE YOUR *HAIR | AT *TIRUMALA,"
+    },
+    {
+      "text": "you're not just giving it to Balaji.",
+      "caps": "YOU'RE NOT | JUST GIVING IT | TO *BALAJI."
+    },
+    {
+      "text": "You're repaying a debt, to the princess who gave first.",
+      "caps": "YOU'RE REPAYING | A *DEBT, | TO THE *PRINCESS | WHO GAVE *FIRST."
+    }
+  ],
+  "voice_fx": {
+    "median": 115,
+    "range": 1.5,
+    "formant": 0.97,
+    "eq": true
+  }
+}

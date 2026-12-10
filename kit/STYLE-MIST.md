@@ -1,4 +1,4 @@
-> RESTORED on 2026-12-10: MIST is the default look again (Goku asked to go back to it and put the flat-vector LEGEND look on hold). Daily runs build from `kit/template-mist`.
+> ON HOLD since 2026-12-10: Goku said this look needs to change. Do not use it for daily videos until he says so. Use the 3D look (`kit/RUNBOOK-3D.md`) or, for devotional and mythology stories, the myth look (`kit/RUNBOOK-MYTH.md`).
 
 # MIST: the Banana AI look (default for every video)
 

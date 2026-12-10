@@ -12,7 +12,7 @@ export function startBoard(canvas, { title, author = 'MADE BY YOUR NAME · 2026'
   B.fillStyle = bg; B.fillRect(0, 0, BW, BH);
   B.font = `900 44px ${font}`; B.fillStyle = head; B.textBaseline = 'alphabetic'; B.textAlign = 'left'; B.letterSpacing = '3px';
   B.fillText(title, 24, 52);
-  B.font = `800 22px Inter`; B.textAlign = 'right'; B.fillStyle = '#B9BCC4'; B.letterSpacing = '2px'; B.fillText(author, BW - 24, 48);
+  B.font = `800 22px Inter, NotoML`; B.textAlign = 'right'; B.fillStyle = '#B9BCC4'; B.letterSpacing = '2px'; B.fillText(author, BW - 24, 48);
   B.letterSpacing = '0px';
   board.line = line; board.head = head; board.accent = accent; board.font = font;
   return B;
@@ -41,7 +41,7 @@ export function cell(cx, cy, s, drawFn, label, labelY = 90, color = '#3A3640') {
   if (label) small(label, cx, cy + labelY, 'center', 15, color);
 }
 export function small(text, x, y, align = 'left', size = 17, color = '#D7D9DE') {
-  B.font = `800 ${size}px Inter`; B.fillStyle = color; B.textAlign = align; B.letterSpacing = '2px';
+  B.font = `800 ${size}px Inter, NotoML`; B.fillStyle = color; B.textAlign = align; B.letterSpacing = '2px';
   text.split('\n').forEach((l, i) => B.fillText(l, x, y + i * (size + 5))); B.letterSpacing = '0px';
 }
 export function swatches(box, list) {

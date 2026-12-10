@@ -3,21 +3,21 @@
 One original ~30-45 s vertical Short per day, alternating Malayalam (odd day of month) and English (even day),
 posted to YouTube, the Banana AI Facebook Page and the banana_ai_official Instagram. Everything is code: canvas
 drawing, headless Chrome capture, edge-tts narration, numpy sound. No AI images or video.
-Look = MIST (dark cinematic: deep teal night, amber, faceless rim-lit silhouettes, cream serif captions; see `kit/STYLE-MIST.md`; project template `kit/template-mist`). The flat-vector LEGEND look (`kit/STYLE-LEGEND.md`, `kit/template-legend`) is ON HOLD since 2026-12-10 at Goku's request: do not use it until he says so. The 3D look is unchanged (`kit/RUNBOOK-3D.md`). Voice = see `kit/VOICE.md` first (it can override the language).
+Look = 3D (Tall Tale 3D: `kit/RUNBOOK-3D.md`, template `kit/template-3d-talltale`) for everything, and the MYTH look (`kit/RUNBOOK-MYTH.md`, template `kit/template-myth`, from Goku's skill tirumala-myth-shorts) for devotional, mythology and temple-legend stories. The older 2D looks are ON HOLD since 2026-12-10 at Goku's request: MIST (`kit/STYLE-MIST.md`, `kit/template-mist`, Goku said it needs to change) and LEGEND (flat vector, `kit/STYLE-LEGEND.md`, `kit/template-legend`). Do not use them until he says so. Build steps: the runbook of the look (sections 0-4 below are the older 2D build and are kept for reference); topic, hook and script rules (sections 1-3) and posting (section 5) apply to every look. Voice = see `kit/VOICE.md` first (it can override the language).
 
 ## 0. Environment (a fresh session may have none of it)
 - Need: node 22+, ffmpeg, /usr/bin/google-chrome (or set CHROME=), python3 with numpy + scipy, Pillow optional
   (`pip install --break-system-packages numpy scipy` if missing).
 - `bash kit/setup_tts.sh` builds /home/claude/work/ttsenv (edge-tts). Re-run it any time; it is idempotent.
-- Project = copy of `kit/template-mist` into `/home/claude/work/<yyyy-mm-dd>-<slug>/` (copy with cp -r into a NEW folder;
+- (Older 2D build, on hold) Project = copy of `kit/template-mist` into `/home/claude/work/<yyyy-mm-dd>-<slug>/` (copy with cp -r into a NEW folder;
   never run rm -rf). It has the Mist engine (`src/core/mist.js`), serif fonts (Latin, Malayalam, Gurmukhi), unicode-safe captions, cover support and a worked example (`src/shots.js`).
 - Read `kit/VOICE.md`. If it says PENDING for Malayalam, a Malayalam day becomes an English video (en-US-AndrewNeural).
 
 ## 1. Topic (original, checkable, safe)
 - Read `kit/posted.json`: never repeat a topic. Look at which earlier posts did best (`stats`), lean that way.
 - Trend signals: Google Trends India RSS `https://trends.google.com/trending/rss?geo=IN`, plus WebSearch for what is
-  trending in Kerala / India today. Turn a trend into an evergreen "why / what happens if" explainer that fits the
-  Mist look (body, science, space, nature, animals, everyday objects, history in one idea).
+  trending in Kerala / India today. Turn a trend into an evergreen "why / what happens if" explainer that can be told as a short
+  visual story (body, science, space, nature, animals, everyday objects, history in one idea).
 - Avoid: politics, tragedies and deaths, real people's private lives, medical advice or scary health claims,
   anything you cannot verify in two reliable sources. Never copy another creator's script, shots, art or wording.
 - Write every fact into script.json `sources`.
@@ -39,7 +39,7 @@ The first spoken line decides whether anyone watches. Write 3 candidate hooks, k
   "lines":[{"text":"...", "caps":"*WORD WORD | WORD *WORD"}]}`.
   A line is a cut (1.5-3.5 s). `caps`: `|` = next caption, `*` = the amber word. 1-3 words per caption.
 
-## 4. Build (inside the project folder)
+## 4. Build (inside the project folder; older 2D build, on hold: for the 3D look follow `kit/RUNBOOK-3D.md` sections 1-4, for the myth look `kit/RUNBOOK-MYTH.md`)
 1. `/home/claude/work/ttsenv/bin/python kit/voice_ml.py .` -> data/narration.wav, lines.json, words.json (word timings).
 2. Rewrite `src/shots.js` in the Mist style (see STYLE-MIST.md; the template's `src/shots.js` is the worked example): one shot per line,
    `cut(i)`, `Wd('word', line)` for key moments, K.* components, `cue(t, type)`. Keep key visuals above y 1200.
@@ -90,6 +90,6 @@ The first spoken line decides whether anyone watches. Write 3 candidate hooks, k
 
 ## Tracks (from 2026-12-10, evening)
 Two scheduled tasks now post separate content.
-- "Banana AI daily Short (YouTube)" (17:23 IST): YouTube only, English and Malayalam alternately (Malayalam on odd days of the month, English on even days), lanes A and B, look alternates inside each language.
-- "Banana AI daily Reel (Instagram + Facebook)" (19:07 IST): Malayalam only, mythology on odd days and small-animal-twist stories on even days, Mist look, ElevenLabs Sandhosh, posted to Instagram and Facebook only.
+- "Banana AI daily Short (YouTube)" (17:23 IST): YouTube only, English and Malayalam alternately (Malayalam on odd days of the month, English on even days), lanes A and B, 3D look (myth look only if the topic is a devotional or mythology story).
+- "Banana AI daily Reel (Instagram + Facebook)" (19:07 IST): Malayalam only, mythology on odd days and small-animal-twist stories on even days; odd (myth) days use the MYTH look (`kit/RUNBOOK-MYTH.md`), even (animal) days the 3D look (`kit/RUNBOOK-3D.md`); ElevenLabs Sandhosh, posted to Instagram and Facebook only.
 Section 5 above lists all three platforms: each task does only its own platforms. posted.json entries carry "track": "youtube" or "instagram-facebook" (older entries have none and went to all three). ElevenLabs characters are shared: the YouTube task keeps a reserve of 750 characters per remaining day of the billing month for the Instagram/Facebook task.
