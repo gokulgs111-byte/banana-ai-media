@@ -63,6 +63,12 @@
      "youtube_views": 2655,
      "youtube_likes": 22,
      "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-11",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 40,
+     "instagram_comments": 0
     }
    ],
    "look": "pre-test"
@@ -194,6 +200,12 @@
      "instagram_likes": 46,
      "instagram_comments": 0,
      "note": "likes/comments only; Zapier cannot read views"
+    },
+    {
+     "checked": "2026-12-11",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 48,
+     "instagram_comments": 0
     }
    ]
   },
@@ -214,7 +226,14 @@
    "timely": "Goku asked for the multi-voice test to be posted; not picked by daily research",
    "instagram_media_id": "18082214255775396",
    "facebook_video_id": "4521801074704617",
-   "stats": [],
+   "stats": [
+    {
+     "checked": "2026-12-11",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 78,
+     "instagram_comments": 0
+    }
+   ],
    "instagram_permalink": "https://www.instagram.com/reel/Dgx0fwPtv61/"
   },
   {
@@ -241,6 +260,33 @@
    ],
    "youtube": "_oJrZsPfzzI",
    "stats": []
+  },
+  {
+   "date": "2026-12-11",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 54.3,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Kuchela = Pranav Warm Clear (JIvJh3EXj64IfmuvX7gI), Krishna = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 5,
+   "characters": 734,
+   "credits_used": 369,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run (second Reel on 2026-12-11; first was the Tirumala test)",
+   "topic": "Kuchela (Sudama) and the handful of aval: the poor friend who brings flattened rice to Krishna in Dwarka, asks for nothing, and finds a palace where his hut stood (Bhagavata Purana 10.80-81); tied to Kuchela Dinam at Guruvayur",
+   "hook": "ഒന്നും ചോദിക്കാത്ത കൂട്ടുകാരന് കിട്ടിയത് ഒരു കൊട്ടാരം!",
+   "timely": "Kuchela Dinam at Guruvayur = first Wednesday of Dhanu masam, Wed 16 Dec 2026 (Dhanu Sankramam Tue 15 Dec)",
+   "sources": [
+    "vedabase.io Srimad-Bhagavatam 10.81",
+    "Wikipedia: Sudama",
+    "Amar Chitra Katha: Krishna and Sudama",
+    "Kuchela dinam at Guruvayur (hindu-blog); drikpanchang Malayalam calendar 2026"
+   ],
+   "research_gaps": "Google Trends India RSS could not be fetched (tool refused); no usable data on top Malayalam myth Reels of the last 7 days",
+   "instagram_media_id": "17895066858687874",
+   "facebook_video_id": "4603040406620467",
+   "stats": []
   }
  ],
  "look_test": {
@@ -266,6 +312,15 @@
    "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov())",
    "Meenu": "kid, teal body, red bow, pigtails, blush",
    "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, moustache, bald"
+  },
+  "instagram-facebook-myth": {
+   "look": "myth",
+   "code": "project 2026-12-11-kuchela-aval: src/core/myth.js patched (work folder, not in kit/): MYTH_LOOKS krishna, kidol, kuchela, wife, rukmini; look flags plain, patches, topknot, goatee, peacock (drawPeacock), flute; props bundle, aval",
+   "Kuchela": "poor Brahmin, brown skin, topknot, short grey goatee, patched striped dhoti, white sash, sweat-drop when worried; voice Pranav JIvJh3EXj64IfmuvX7gI",
+   "Krishna": "blue skin, gold crown with peacock feather, yellow dhoti, flute, garlands; voice Jijo gdIFXQafoBmNgijqNJbX (same as Balaji); Guruvayur murti drawn as a dark idol in a gold halo (kidol)",
+   "Rukmini": "red and pink sari, gold crown, garland; no spoken lines",
+   "Kuchela's wife": "yellow sari, red bindi, points him toward Dwarka; no spoken lines",
+   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
   }
  }
 }
