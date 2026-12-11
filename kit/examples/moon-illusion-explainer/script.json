@@ -1,0 +1,29 @@
+{
+  "title": "The rising Moon is not bigger (Moon illusion, chickpea test)",
+  "voice": "elevenlabs-sandhosh",
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "ഉദിക്കുമ്പോൾ ചന്ദ്രൻ വലുതാകുന്നില്ല. ഒരു കടലമണി കൊണ്ട് തെളിയിക്കാം.",
+  "cover": { "text": ["ചന്ദ്രൻ", "വലുതല്ല!"] },
+  "sources": [
+    "NASA Science, 'The Moon Illusion: Why Does the Moon Look So Big Sometimes?' (photographs prove the Moon is the same width near the horizon as high in the sky; the bigger look is an illusion of how the brain judges size and distance, no single explanation is settled; astronauts in orbit see it too)",
+    "National Geographic, 'Moon illusion explained' (the Moon always occupies roughly 0.52 degrees of sky, about the size of a thumb tip at arm's length; photo test found no difference between horizon and high sky; no one yet agrees on the cause)",
+    "Space.com, 'December full moon 2026: the Cold Moon' (peak 8:28 p.m. EST on Dec 23 = 01:28 GMT Dec 24; rises at sunset on Dec 23; last full moon of 2026, next is the Wolf Moon on Jan 22 2027)",
+    "Royal Museums Greenwich, 'Night sky highlights December 2026' (full moon 24 Dec 01:28, Cold Moon, supermoon about 356,738 km away; best viewed the evening of 23 Dec when low and rising)",
+    "Geometry check: Moon about 0.52 deg across; at arm's length (about 65-70 cm) that is about 6 mm, so a chickpea (7-9 mm) held at arm's length hides it"
+  ],
+  "lines": [
+    { "text": "ഉദിക്കുമ്പോൾ ചന്ദ്രൻ വലുതാകുന്നില്ല. ഒരു കടലമണി കൊണ്ട് തെളിയിക്കാം." },
+    { "text": "മീനു നോക്കുമ്പോൾ തെങ്ങുകൾക്കിടയിൽ ഒരു ഭീമൻ ചന്ദ്രൻ!" },
+    { "text": "അപ്പൂപ്പൻ കൈ നീട്ടി, ഒരു കടലമണി പിടിച്ചു." },
+    { "text": "ചന്ദ്രൻ മുഴുവനും ആ കടലമണിക്ക് പിന്നിൽ ഒളിച്ചു!" },
+    { "text": "കുറച്ച് കഴിഞ്ഞ് ചന്ദ്രൻ ഉയർന്നു. ചെറുതായി തോന്നി." },
+    { "text": "അപ്പൂപ്പൻ വീണ്ടും കടലമണി പിടിച്ചു." },
+    { "text": "അതേ വലിപ്പം!" },
+    { "text": "ചന്ദ്രൻ മാറിയില്ല. തലച്ചോർ കാണിക്കുന്ന മായക്കാഴ്ചയാണിത്." },
+    { "text": "ഡിസംബർ ഇരുപത്തിമൂന്നിന് സന്ധ്യയ്ക്ക് ഈ വർഷത്തെ അവസാന പൗർണമി ഉദിക്കും." },
+    { "text": "ഒരു കടലമണി എടുത്തോളൂ. ഉദിക്കുമ്പോൾ ചന്ദ്രൻ വലുതാകുന്നില്ല!" }
+  ]
+}

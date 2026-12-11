@@ -23,6 +23,12 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-11",
+     "youtube_views": 9,
+     "youtube_likes": 0,
+     "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -51,6 +57,12 @@
      "youtube_likes": 10,
      "youtube_comments": 0,
      "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-11",
+     "youtube_views": 2655,
+     "youtube_likes": 22,
+     "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -71,6 +83,12 @@
      "youtube_likes": 5,
      "youtube_comments": 0,
      "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-11",
+     "youtube_views": 515,
+     "youtube_likes": 5,
+     "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -92,6 +110,12 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-11",
+     "youtube_views": 7,
+     "youtube_likes": 0,
+     "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -116,6 +140,12 @@
      "youtube_likes": 52,
      "youtube_comments": 0,
      "note": "checked about 20 h after the Dec 9-10 posts; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-11",
+     "youtube_views": 6209,
+     "youtube_likes": 159,
+     "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -134,7 +164,14 @@
    "title": "He found an old cassette in Appooppan's drawer | Banana Tales #shorts",
    "youtube": "XX01K3FdV4w",
    "timely": "Kerala Christmas (second terminal) exams run 9-17 Dec 2026; cassette nostalgia trend",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-11",
+     "youtube_views": 278,
+     "youtube_likes": 1,
+     "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -179,6 +216,31 @@
    "facebook_video_id": "4521801074704617",
    "stats": [],
    "instagram_permalink": "https://www.instagram.com/reel/Dgx0fwPtv61/"
+  },
+  {
+   "date": "2026-12-11",
+   "track": "youtube",
+   "lang": "ml",
+   "lane": "A",
+   "look": "3d",
+   "duration_s": 36.4,
+   "voice": "elevenlabs Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4",
+   "generations": 1,
+   "characters": 492,
+   "credits_used": 246,
+   "format": "Malayalam lane-A explainer (3D look): Meenu and Appooppan do the chickpea test on the rising Moon at a Kerala dusk yard; POV shots, time-lapse moonrise, brain and calendar overlays; loop back to the opening shot",
+   "topic": "Moon illusion: the rising Moon is not bigger (a chickpea at arm's length hides it both times), tied to the Cold Moon of 23 Dec",
+   "hook": "ഉദിക്കുമ്പോൾ ചന്ദ്രൻ വലുതാകുന്നില്ല. ഒരു കടലമണി കൊണ്ട് തെളിയിക്കാം.",
+   "title": "ചന്ദ്രൻ വലുതായി തോന്നുന്നത് എന്തുകൊണ്ട്? Moon illusion #shorts",
+   "timely": "Cold Moon, the last full moon of 2026, rises at sunset on 23 Dec (full at 01:28 UTC 24 Dec = 06:58 IST), just before Kerala Christmas",
+   "sources": [
+    "NASA Science: The Moon Illusion",
+    "National Geographic: Moon illusion explained",
+    "Space.com: December full moon 2026 (Cold Moon)",
+    "Royal Museums Greenwich: Night sky highlights December 2026"
+   ],
+   "youtube": "_oJrZsPfzzI",
+   "stats": []
   }
  ],
  "look_test": {
@@ -198,6 +260,12 @@
    "Kuttappan": "small fur-brown monkey with cream face and belly, curly tail, bright round eyes; wears a maroon knitted monkey cap (balaclava) that can be pulled down to an eye slit; expressions happy proud wonder cold idea grin sly laugh shout worry sleep",
    "Tour group": "Legend-style figures in puffy winter jackets, trousers and knitted monkey caps in different colours (red, blue, mustard, green, purple); warm brown skin tones",
    "Guide": "Legend-style figure in a brown puffy jacket and a green monkey cap, with a mic on stage and a gold pennant on the road"
+  },
+  "3d": {
+   "look": "3d",
+   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov())",
+   "Meenu": "kid, teal body, red bow, pigtails, blush",
+   "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, moustache, bald"
   }
  }
 }
