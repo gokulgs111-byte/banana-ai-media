@@ -29,6 +29,13 @@
      "youtube_views": 9,
      "youtube_likes": 0,
      "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 10,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -69,6 +76,13 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 40,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 4925,
+     "youtube_likes": 29,
+     "youtube_comments": 0,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -95,6 +109,13 @@
      "youtube_views": 515,
      "youtube_likes": 5,
      "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 519,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -122,6 +143,13 @@
      "youtube_views": 7,
      "youtube_likes": 0,
      "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 8,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -152,6 +180,13 @@
      "youtube_views": 6209,
      "youtube_likes": 159,
      "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 10043,
+     "youtube_likes": 230,
+     "youtube_comments": 2,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -176,6 +211,13 @@
      "youtube_views": 278,
      "youtube_likes": 1,
      "note": "about 12:20 UTC / 17:50 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 294,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -259,7 +301,15 @@
     "Royal Museums Greenwich: Night sky highlights December 2026"
    ],
    "youtube": "_oJrZsPfzzI",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-12",
+     "youtube_views": 7550,
+     "youtube_likes": 33,
+     "youtube_comments": 0,
+     "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    }
+   ]
   },
   {
    "date": "2026-12-11",
@@ -287,6 +337,34 @@
    "instagram_media_id": "17895066858687874",
    "facebook_video_id": "4603040406620467",
    "stats": []
+  },
+  {
+   "date": "2026-12-12",
+   "track": "youtube",
+   "lang": "en",
+   "lane": "A",
+   "look": "3d",
+   "duration_s": 44.6,
+   "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU), Starter plan, eleven_v4; narration sped up 1.12x with ffmpeg atempo to fit 45 s (no second generation)",
+   "generations": 1,
+   "characters": 735,
+   "credits_used": 368,
+   "format": "English lane-A explainer (3D look): Gus and Pip on a dusk main street log the sunset time; calendar, notebook-log, clock-day vs sun-day cards, sliding-noon strip, tug-of-war between shrinking days and sliding noon; loop back to the opening street at the shortest day",
+   "topic": "Why the earliest sunset comes before the shortest day (New York / about 40N: earliest sunset Dec 7 at 4:28 PM, solstice Mon 21 Dec 2026 20:50 UTC; sun's day is about 30 s longer than 24 h so solar noon slides later)",
+   "hook": "The year's earliest sunset already happened. The shortest day hasn't.",
+   "title": "Why the earliest sunset isn't on the shortest day #shorts",
+   "timely": "The earliest sunset of the year has just passed (Dec 7-8 at about 40N), and the December solstice is Mon 21 Dec 2026 20:50 UTC",
+   "sources": [
+    "timeanddate: earliest sunset and latest sunrise",
+    "Scientific American: The Winter Solstice Has a Surprising Secret",
+    "EarthSky: December 2026 solstice (21 Dec 20:50 UTC)",
+    "sunrise-sunset.org New York City December 2026 table",
+    "sunrisesunset.io New York 2026",
+    "Popular Science / Farmer's Almanac: earliest sunset before the solstice"
+   ],
+   "research_gaps": "Google Trends US RSS could not be fetched (tool refused); the trends page showed only weather and news items, nothing in science; top Shorts of the last 7 days search gave only generic results (pattern only: a surprising specific claim first, the twist, a loop back)",
+   "youtube": "QSnwnpF0gcQ",
+   "stats": []
   }
  ],
  "look_test": {
@@ -309,9 +387,11 @@
   },
   "3d": {
    "look": "3d",
-   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov())",
+   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov()); kit/examples/sunset-paradox-explainer (shots.js: Gus and Pip, mainStreet dusk + meadow sky presets, lamp, tug-of-war rope, calendar/notebook/clock overlays)",
    "Meenu": "kid, teal body, red bow, pigtails, blush",
-   "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, moustache, bald"
+   "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, moustache, bald",
+   "Gus": "tall thin adult man, black bowler hat, navy vest with red scarf, moustache, pocket watch (kit project 2026-12-12-sunset-paradox, src/shots.js)",
+   "Pip": "kid, purple coat, yellow beanie, red scarf, freckles, carries a sunset-log notebook"
   },
   "instagram-facebook-myth": {
    "look": "myth",

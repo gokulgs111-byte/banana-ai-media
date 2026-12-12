@@ -1,0 +1,65 @@
+{
+  "title": "The earliest sunset is not on the shortest day",
+  "voice": "elevenlabs-roaming-parks",
+  "lead": 0.3,
+  "outro": 0.9,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "The year's earliest sunset already happened. The shortest day hasn't.",
+  "cover": {
+    "text": [
+      "EARLIEST SUNSET",
+      "ALREADY OVER"
+    ]
+  },
+  "sources": [
+    "timeanddate.com, 'Why isn't the year's earliest sunset on the winter solstice?' (New York: earliest sunset Dec 7 about two weeks before the Dec 21 solstice; latest sunrise Jan 3-4; solar noon drifts later by about half a minute a day near the solstice, caused by Earth's elliptical orbit and axial tilt)",
+    "Scientific American, 'The Winter Solstice Has a Surprising Secret' (earliest sunset about two weeks before the solstice, latest sunrise about two weeks after; Earth moves fastest near perihelion in early January so the solar day is about 30 seconds longer than 24 hours, shifting solar noon, sunrise and sunset later)",
+    "EarthSky, '2026 December solstice: all you need to know' (solstice 21 Dec 2026 at 20:50 UTC; the order is always earliest sunset, then shortest day, then latest sunrise in early January; date of earliest sunset depends on latitude)",
+    "sunrise-sunset.org, New York NY December 2026 table (sunset 4:28:26 pm on Dec 7 and Dec 8, the earliest; 4:31:49 pm on Dec 21; sunrise 7:16:35 am Dec 21 and 7:19:55 am Dec 31; solar noon 11:47:34 Dec 7, 11:54:12 Dec 21, 11:59:06 Dec 31; day length 9h21m54s Dec 7, 9h15m14s Dec 21)",
+    "sunrisesunset.io, New York City 2026 table (earliest sunset 4:29 pm Dec 7; 4:32 pm Dec 21; second source for the same dates)",
+    "Popular Science, 'December stargazing 2026' and Farmer's Almanac (winter solstice Monday 21 Dec 2026)"
+  ],
+  "lines": [
+    {
+      "text": "The year's earliest sunset already happened. The shortest day hasn't."
+    },
+    {
+      "text": "In New York, that was December seventh."
+    },
+    {
+      "text": "Pip writes down when her grandpa lights the lamp."
+    },
+    {
+      "text": "Since then, it's crept later every night."
+    },
+    {
+      "text": "Yet the days are still getting shorter."
+    },
+    {
+      "text": "Why? Clocks say every day lasts exactly twenty-four hours."
+    },
+    {
+      "text": "But the sun's day is about thirty seconds longer right now."
+    },
+    {
+      "text": "So noon slips later every day, dragging sunrise and sunset with it."
+    },
+    {
+      "text": "Before December seventh, shrinking days won that tug of war."
+    },
+    {
+      "text": "After that, the sliding noon wins the evenings."
+    },
+    {
+      "text": "Mornings still lose, so the latest sunrise comes in January."
+    },
+    {
+      "text": "By the shortest day, the lamp comes on three minutes later."
+    },
+    {
+      "text": "So your sunsets are already getting later. The shortest day is still coming.",
+      "gap": 0.3
+    }
+  ]
+}
