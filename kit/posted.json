@@ -248,6 +248,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 48,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-12",
+     "note": "likes/comments only from Instagram new_media read (about 19:40 IST); Zapier cannot read views",
+     "instagram_likes": 48,
+     "instagram_comments": 0
     }
    ]
   },
@@ -272,6 +278,12 @@
     {
      "checked": "2026-12-11",
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 78,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-12",
+     "note": "likes/comments only from Instagram new_media read (about 19:40 IST); Zapier cannot read views",
      "instagram_likes": 78,
      "instagram_comments": 0
     }
@@ -336,7 +348,14 @@
    "research_gaps": "Google Trends India RSS could not be fetched (tool refused); no usable data on top Malayalam myth Reels of the last 7 days",
    "instagram_media_id": "17895066858687874",
    "facebook_video_id": "4603040406620467",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-12",
+     "note": "likes/comments only from Instagram new_media read (about 19:40 IST); Zapier cannot read views",
+     "instagram_likes": 72,
+     "instagram_comments": 2
+    }
+   ]
   },
   {
    "date": "2026-12-12",
@@ -364,6 +383,33 @@
    ],
    "research_gaps": "Google Trends US RSS could not be fetched (tool refused); the trends page showed only weather and news items, nothing in science; top Shorts of the last 7 days search gave only generic results (pattern only: a surprising specific claim first, the twist, a loop back)",
    "youtube": "QSnwnpF0gcQ",
+   "stats": []
+  },
+  {
+   "date": "2026-12-12",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 43.9,
+   "voice": "elevenlabs",
+   "generations": 1,
+   "characters": 617,
+   "credits_used": 309,
+   "format": "Malayalam animal-twist Reel (3D Tall Tale look, single narrator Sandhosh): Chikku the house gecko, Kichu and Amma; project 2026-12-12-gecko-truth",
+   "topic": "Kichu (school boy, exam eve) says he has studied everything; Amma only believes it if the house gecko chirps, so Kichu plays a gecko chirp on his phone; the real gecko Chikku gets furious at the stranger in its place and they chirp at each other until midnight; Amma switches the phone off and sends Kichu to really study; next morning Chikku chirps for real",
+   "hook": "ഒരു പല്ലി കാരണം കിച്ചു രാത്രി മുഴുവൻ പഠിച്ചു!",
+   "cover_text": "പല്ലി ചിലച്ചാൽ / സത്യം!",
+   "timely": "Kerala Christmas (second terminal) exams: classes 1-10 from 9 Dec 2026, Plus One/Two 8-17 Dec; Christmas star lantern in the night window",
+   "sources": [
+    "Folk belief that a house lizard's chirp confirms what was just said (Indianetzone: Lizard Chirping - Indian Belief; Tamil and Vedas: Dravidian Tamil superstitions about sneezing and lizard chirping) - told as what Amma believes, not as fact",
+    "CSIRO Wildlife Research 48(2): Calling behaviour in the invasive Asian house gecko (Hemidactylus frenatus) - the chik-chik call is a male territorial/mating signal, peaking around sunset and before sunrise; a gecko answering a phone is cartoon licence",
+    "Careers360: Kerala Christmas exam time table 2026-27"
+   ],
+   "research_gaps": "Google Trends India RSS had no Kerala/Malayalam/animal items; pattern evidence only from humorous Malayalam animal-belief Reels (pattern, nothing copied)",
+   "variety": "opening is an extreme close-up of the gecko's face (earlier Reels opened on a monkey in Munnar, Tirumala hills, Dwarka road); indoor room set at night/morning",
+   "instagram_media_id": "18113566760309348",
+   "facebook_video_id": "2382436739172274",
    "stats": []
   }
  ],
@@ -400,6 +446,14 @@
    "Krishna": "blue skin, gold crown with peacock feather, yellow dhoti, flute, garlands; voice Jijo gdIFXQafoBmNgijqNJbX (same as Balaji); Guruvayur murti drawn as a dark idol in a gold halo (kidol)",
    "Rukmini": "red and pink sari, gold crown, garland; no spoken lines",
    "Kuchela's wife": "yellow sari, red bindi, points him toward Dwarka; no spoken lines",
+   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
+  },
+  "instagram-facebook-3d": {
+   "look": "3d",
+   "code": "project 2026-12-12-gecko-truth (work folder, not in kit/): src/core/gecko.js (drawGecko, Gecko class) + toon.js patched with hat 'crop' (boy's black hair, head-clipped dome with fringe and cowlick); Toon heads given warm skin tones (head '#EFC29A' / '#E9B88E'); shots.js has the Kerala night/morning study room",
+   "Kichu": "school boy, orange T-shirt, short black 'crop' hair, warm brown skin, blush",
+   "Amma": "mother, magenta striped blouse, hair bun, yellow scarf, warm brown skin, blush",
+   "Chikku": "house gecko (palli): olive-beige body with brown spots, cream belly, golden slit-pupil eyes, pink toe pads, long tail; turns orange-red with gritted teeth and steam when furious; chirps with sound arcs",
    "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
   }
  }
