@@ -296,6 +296,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:40 IST); Zapier cannot read views",
      "instagram_likes": 48,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-13",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 48,
+     "instagram_comments": 0
     }
    ]
   },
@@ -326,6 +332,12 @@
     {
      "checked": "2026-12-12",
      "note": "likes/comments only from Instagram new_media read (about 19:40 IST); Zapier cannot read views",
+     "instagram_likes": 78,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-13",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 78,
      "instagram_comments": 0
     }
@@ -403,6 +415,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:40 IST); Zapier cannot read views",
      "instagram_likes": 72,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-13",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 73,
+     "instagram_comments": 2
     }
    ]
   },
@@ -467,7 +485,14 @@
    "variety": "opening is an extreme close-up of the gecko's face (earlier Reels opened on a monkey in Munnar, Tirumala hills, Dwarka road); indoor room set at night/morning",
    "instagram_media_id": "18113566760309348",
    "facebook_video_id": "2382436739172274",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-13",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 34,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-13",
@@ -496,6 +521,39 @@
    ],
    "research_gaps": "Google Trends RSS (WebFetch and shell) was refused; the web Trends page showed only India cricket and football. A Kyu-Shirataki 'station for one student' story was rejected because sources dispute it and it concerns a private person. Deliberately left out of the script: the 24-quart milk figure, the Lindbergh rumour, and whether the milking was on the Bismarck flight or a second flight (sources disagree).",
    "youtube": "nTrt1nbTtyM",
+   "stats": []
+  },
+  {
+   "date": "2026-12-13",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 48.3,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Murugan = Pranav Warm Clear (JIvJh3EXj64IfmuvX7gI), Ganesha = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 5,
+   "characters": 614,
+   "credits_used": 309,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run; project 2026-12-13-jnana-palam",
+   "topic": "The fruit of wisdom (jnana palam): Narada brings a golden fruit to Kailasa, Shiva says it goes to the son who circles the world three times; Murugan flies off on his peacock, Ganesha walks around his parents and wins the fruit; Murugan retires to the Palani hill, where Shiva and Parvati tell him 'you yourself are the fruit' (Tamil/Palani version)",
+   "hook": "വീട് വിട്ടുപോകാതെ ലോകം ചുറ്റിയ ഗണപതി!",
+   "cover_text": "വീട് വിടാതെ / ലോകം ചുറ്റി",
+   "timely": "Subrahmanya Shashti on Tue 15 Dec 2026 (Shashti tithi 14 Dec evening to 15 Dec night); Dhanu masam starts 16 Dec",
+   "sources": [
+    "Wikipedia: Jnana Palam",
+    "Wikipedia: Murugan (wikiwand mirror) - Palani hill, Kerala Subramanya temples",
+    "Hindutone: Ganesha stories (the Shiva Purana version has the contest decided by marriage to Siddhi and Buddhi instead of the mango; the mango/Palani version is the Tamil one, told here)",
+    "Prokerala and Hindutone December 2026 festival lists for Subrahmanya Shashti (15 Dec) and Dhanu Sankranti (16 Dec)"
+   ],
+   "research_gaps": "Google Trends India RSS could not be fetched (tool refused; a trends page copy was stale, Oct 2026, so not used); Kerala/Malayalam trend searches returned only generic news. Ayyappa/Sabarimala was researched first and dropped because its origin story is contested and politically sensitive in Kerala.",
+   "references": [
+    "Dino Mukk (Malayalam AI short film, Instagram): '2.1 million organic views' per animationxpress.com article (28 Mar 2025); pattern taken: deadpan tone around an absurd premise in a real Kerala place",
+    "Kerala Police Instagram AI crow reel: 'over one million' views per Onmanorama (6 Aug 2026); pattern taken: one tiny absurd animal gag plus a one-line moral",
+    "SCMP on China's AI pet dramas: a 59 s AI ginger-cat clip, ~150 million views in article text; pattern taken: underdog character, short shock payoff. Instagram pages themselves needed sign-in, counts are from articles. No mythology reel with a stated million-view count was found."
+   ],
+   "instagram_media_id": "17916658359659757",
+   "facebook_video_id": "3152649841733135",
    "stats": []
   }
  ],
@@ -535,7 +593,14 @@
    "Krishna": "blue skin, gold crown with peacock feather, yellow dhoti, flute, garlands; voice Jijo gdIFXQafoBmNgijqNJbX (same as Balaji); Guruvayur murti drawn as a dark idol in a gold halo (kidol)",
    "Rukmini": "red and pink sari, gold crown, garland; no spoken lines",
    "Kuchela's wife": "yellow sari, red bindi, points him toward Dwarka; no spoken lines",
-   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
+   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL",
+   "Ganesha (2026-12-13)": "orange elephant-headed child: big round ears with pink insides, curled trunk that wiggles when he talks plus a small white tusk, tall gold kiritam crown with red and green gems, red dhoti with gold hem, no mouth drawn; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "Murugan (2026-12-13)": "warm brown skin, gold kiritam crown, red dhoti with gold hem, garlands, carries a vel (spear); voice Pranav JIvJh3EXj64IfmuvX7gI. After the contest he is drawn as a bald Palani hermit in an orange dhoti with a staff",
+   "Shiva (2026-12-13)": "pale blue-grey skin, dark jata topknot with a crescent moon, third eye, tiger-stripe dhoti; no own voice, lines are told by the narrator",
+   "Parvati (2026-12-13)": "purple sari with gold border, small gold tiara and garland; no own voice",
+   "Peacock (2026-12-13)": "blue-green flat cut-out peacock (drawPeacock in src/core/extra.js) with a fan tail, Murugan's mount",
+   "Kailasa (2026-12-13)": "kailasaSet in src/core/extra.js: blue-grey snow ground, pale peaks, snowy pines, drifting clouds; golden mango (makeFruit) and spinning globe (makeGlobe) 3D props",
+   "code (2026-12-13)": "project 2026-12-13-jnana-palam: src/core/myth.js patched (MYTH_LOOKS ganesha, murugan, hermit, shiva, parvati; elephant ears, trunk, jata) + new src/core/extra.js (work folder, not in kit/)"
   },
   "instagram-facebook-3d": {
    "look": "3d",
