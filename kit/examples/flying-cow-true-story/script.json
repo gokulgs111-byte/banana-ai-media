@@ -1,0 +1,57 @@
+{
+ "title": "The cow that was milked in the sky (Elm Farm Ollie, 1930)",
+ "voice": "elevenlabs-sandhosh",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bounce",
+ "hook": "ആയിരത്തി തൊള്ളായിരത്തി മുപ്പതിൽ ഒരു പശുവിനെ വിമാനത്തിൽ കയറ്റി, ആകാശത്തുവെച്ച് കറന്നു!",
+ "sources": [
+  "Wikipedia, 'Elm Farm Ollie' (Guernsey cow from Sunnymeade Farms, Bismarck, Missouri; 18 February 1930; flown in a Ford Trimotor to the International Air Exposition at the St. Louis Arena; Elsworth Bunce milked her in flight, reportedly the first cow milked in flight; the milk was put in containers on parachutes and tossed out over onlookers in the city below)",
+  "San Diego Air & Space Museum, 'Elm Farm Ollie: the story of the first cow to take flight' (18 Feb 1930, Ford Tri-Motor, Bismarck MO to St. Louis, 72 miles; Elsworth W. Bunce milked her in flight; milk packed in paper cartons and parachuted down to spectators)",
+  "Missouri Life (historian Ross Malone, 18 Feb 2019), 'February 18, 1930' (Elm Farm Ollie became the first cow to fly in an airplane, from Bismarck to St. Louis; Elsworth Bunce first man to milk a cow in the air; milk put into paper containers and dropped by parachute)",
+  "Wikipedia and San Diego Air & Space Museum on Elm Farm Ollie Day: honoured in Wisconsin, observed every 18 February (the museum page says at the National Mustard Museum)",
+  "Not used because sources differ or only one has it: milk quantity (24 quarts), the Charles Lindbergh rumour, whether the milking was on the Bismarck flight or a second flight from St. Louis"
+ ],
+ "lines": [
+  {
+   "text": "ആയിരത്തി തൊള്ളായിരത്തി മുപ്പതിൽ ഒരു പശുവിനെ വിമാനത്തിൽ കയറ്റി, ആകാശത്തുവെച്ച് കറന്നു!"
+  },
+  {
+   "text": "അമേരിക്കയിലെ സെന്റ് ലൂയിസിൽ ഒരു വലിയ വിമാന പ്രദർശനം."
+  },
+  {
+   "text": "മിസൗറിയിലെ ഒരു ഫാമിൽ ഓളി എന്നൊരു പശു ഉണ്ടായിരുന്നു."
+  },
+  {
+   "text": "അവളെ മൂന്ന് എൻജിനുള്ള ഒരു വിമാനത്തിൽ കയറ്റി."
+  },
+  {
+   "text": "ഒരു കർഷകൻ പാൽപ്പാത്രവുമായി കൂടെ കയറി."
+  },
+  {
+   "text": "വിമാനം ആകാശത്തേക്ക് ഉയർന്നു."
+  },
+  {
+   "text": "പറക്കുന്നതിനിടെ അയാൾ ഓളിയെ കറന്നു."
+  },
+  {
+   "text": "ആ പാൽ കടലാസ് പെട്ടികളിലാക്കി, പാരച്യൂട്ട് കെട്ടി,"
+  },
+  {
+   "text": "താഴെ കൂടിനിന്ന ആളുകൾക്കിടയിലേക്ക് ഇട്ടുകൊടുത്തു."
+  },
+  {
+   "text": "അന്ന് ആകാശത്തുനിന്ന് പാൽ പെയ്തു!"
+  },
+  {
+   "text": "അങ്ങനെ ഓളി ആദ്യത്തെ പറക്കും പശുവായി."
+  },
+  {
+   "text": "വിസ്കോൺസിനിൽ ഇന്നും ഫെബ്രുവരി പതിനെട്ട് ഓളി ദിനമാണ്."
+  },
+  {
+   "text": "അതെ, ആകാശത്തുവെച്ച് ഒരു പശുവിനെ കറന്നു. സത്യമായും!"
+  }
+ ]
+}

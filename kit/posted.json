@@ -36,6 +36,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 11,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -83,6 +90,13 @@
      "youtube_likes": 29,
      "youtube_comments": 0,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 5354,
+     "youtube_likes": 29,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -116,6 +130,13 @@
      "youtube_likes": 5,
      "youtube_comments": 0,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 519,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -150,6 +171,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 8,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -187,6 +215,13 @@
      "youtube_likes": 230,
      "youtube_comments": 2,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 10983,
+     "youtube_likes": 241,
+     "youtube_comments": 2,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -218,6 +253,13 @@
      "youtube_likes": 1,
      "youtube_comments": 0,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 312,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -320,6 +362,13 @@
      "youtube_likes": 33,
      "youtube_comments": 0,
      "note": "about 12:33 UTC / 18:03 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 9784,
+     "youtube_likes": 42,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -383,7 +432,15 @@
    ],
    "research_gaps": "Google Trends US RSS could not be fetched (tool refused); the trends page showed only weather and news items, nothing in science; top Shorts of the last 7 days search gave only generic results (pattern only: a surprising specific claim first, the twist, a loop back)",
    "youtube": "QSnwnpF0gcQ",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-13",
+     "youtube_views": 1815,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    }
+   ]
   },
   {
    "date": "2026-12-12",
@@ -411,6 +468,35 @@
    "instagram_media_id": "18113566760309348",
    "facebook_video_id": "2382436739172274",
    "stats": []
+  },
+  {
+   "date": "2026-12-13",
+   "track": "youtube",
+   "lang": "ml",
+   "lane": "A",
+   "format": "true-story",
+   "look": "3d",
+   "duration_s": 46.4,
+   "voice": "elevenlabs Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation, kit/voice_eleven.py, word timings matched 72/72",
+   "generations": 1,
+   "characters": 610,
+   "credits_used": 305,
+   "structure": "Malayalam true story told as a short cartoon tale (Ollie the cow, a farmer in a mustard shirt, blue overalls and brown cap, his family): hook in a three-engine plane window with a 1930 pop, air-show crowd at St. Louis, Missouri farm, boarding the Ford Trimotor, milking in the cabin, milk cartons on striped parachutes raining over the crowd, 1ST rosette, Wisconsin Ollie Day calendar (Feb 18), loop back to the cow in the plane window with a wink",
+   "topic": "Elm Farm Ollie, the first cow to fly in an aeroplane and be milked in the air (International Air Exposition, St. Louis, 1930); milk was packed in paper cartons with parachutes and dropped to the crowd; Wisconsin marks Ollie Day on 18 February",
+   "hook": "ആയിരത്തി തൊള്ളായിരത്തി മുപ്പതിൽ ഒരു പശുവിനെ വിമാനത്തിൽ കയറ്റി, ആകാശത്തുവെച്ച് കറന്നു!",
+   "cover_text": "ആകാശത്തുവെച്ച് / പശുവിനെ കറന്നു!",
+   "title": "1930-ൽ ഒരു പശുവിനെ വിമാനത്തിൽ കയറ്റി ആകാശത്തുവെച്ച് കറന്നു #shorts",
+   "timely": "No strong dated hook for today (Trends page showed only cricket and football). Evergreen weird-history story; soft tie-in only: Wisconsin's Ollie Day falls on 18 February",
+   "sources": [
+    "Wikipedia, 'Elm Farm Ollie' (Guernsey cow from Sunnymeade Farms, Bismarck, Missouri; 18 February 1930; flown in a Ford Trimotor to the International Air Exposition at the St. Louis Arena; Elsworth Bunce milked her in flight, reportedly the first cow milked in flight; the milk was put in containers on parachutes and tossed out over onlookers in the city below)",
+    "San Diego Air & Space Museum, 'Elm Farm Ollie: the story of the first cow to take flight' (18 Feb 1930, Ford Tri-Motor, Bismarck MO to St. Louis, 72 miles; Elsworth W. Bunce milked her in flight; milk packed in paper cartons and parachuted down to spectators)",
+    "Missouri Life (historian Ross Malone, 18 Feb 2019), 'February 18, 1930' (Elm Farm Ollie became the first cow to fly in an airplane, from Bismarck to St. Louis; Elsworth Bunce first man to milk a cow in the air; milk put into paper containers and dropped by parachute)",
+    "Wikipedia and San Diego Air & Space Museum on Elm Farm Ollie Day: honoured in Wisconsin, observed every 18 February (the museum page says at the National Mustard Museum)",
+    "Not used because sources differ or only one has it: milk quantity (24 quarts), the Charles Lindbergh rumour, whether the milking was on the Bismarck flight or a second flight from St. Louis"
+   ],
+   "research_gaps": "Google Trends RSS (WebFetch and shell) was refused; the web Trends page showed only India cricket and football. A Kyu-Shirataki 'station for one student' story was rejected because sources dispute it and it concerns a private person. Deliberately left out of the script: the 24-quart milk figure, the Lindbergh rumour, and whether the milking was on the Bismarck flight or a second flight (sources disagree).",
+   "youtube": "nTrt1nbTtyM",
+   "stats": []
   }
  ],
  "look_test": {
@@ -433,11 +519,14 @@
   },
   "3d": {
    "look": "3d",
-   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov()); kit/examples/sunset-paradox-explainer (shots.js: Gus and Pip, mainStreet dusk + meadow sky presets, lamp, tug-of-war rope, calendar/notebook/clock overlays)",
+   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov()); kit/examples/sunset-paradox-explainer (shots.js: Gus and Pip, mainStreet dusk + meadow sky presets, lamp, tug-of-war rope, calendar/notebook/clock overlays); kit/examples/flying-cow-true-story (shots.js: makeCow(), ford(), milkChute(), cabin interior, air-show crowd, Wisconsin Ollie Day main street)",
    "Meenu": "kid, teal body, red bow, pigtails, blush",
    "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, moustache, bald",
    "Gus": "tall thin adult man, black bowler hat, navy vest with red scarf, moustache, pocket watch (kit project 2026-12-12-sunset-paradox, src/shots.js)",
-   "Pip": "kid, purple coat, yellow beanie, red scarf, freckles, carries a sunset-log notebook"
+   "Pip": "kid, purple coat, yellow beanie, red scarf, freckles, carries a sunset-log notebook",
+   "Ollie": "cow, cream and fawn patches, ink outline, curved cream horns, pink nose, red neck bell; canvas cut-out with moods neutral/happy/shock/blink/wink (kit/examples/flying-cow-true-story/shots.js makeCow())",
+   "Farmer (Ollie story)": "adult man, brown flat cap, mustard shirt, blue overalls, smile with moustache; his wife and two kids appear at the farm (same shots.js)",
+   "props": "ford() three-engine silver Ford Trimotor with spinning props, cow window sprite, door and ramp; milkChute() striped parachute MILK carton; cabin interior with cloud window (flying-cow shots.js)"
   },
   "instagram-facebook-myth": {
    "look": "myth",
