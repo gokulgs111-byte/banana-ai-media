@@ -1,0 +1,35 @@
+{
+  "title": "What happens to footprints on the Moon? (Apollo 17, Cernan)",
+  "voice": "elevenlabs-roaming-parks",
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "Footprints made on the Moon in 1972 are still there.",
+  "cover": { "text": ["STILL THERE", "SINCE 1972"] },
+  "sources": [
+    "Space.com, 'Eugene Cernan's Legacy: Apollo 17 Commander's Footprints Still on the Moon' (Cernan's and Schmitt's footprints and the rover tracks from December 1972 are still visible in NASA Lunar Reconnaissance Orbiter images; the Moon has no wind or water erosion and only a wispy exosphere; footprints and hardware should last many millions of years; the main threat is meteorite impacts; Cernan was the last person to walk on the Moon)",
+    "NASA, 'LRO images of the Apollo 17 site' (the Lunar Reconnaissance Orbiter Camera imaged the rover tracks and the footprints the astronauts left behind; Cernan and Schmitt were the last people to set foot on the Moon, for now; the images were taken from a low orbit of about 22 km)",
+    "NASA, '50 Years Ago: Apollo 17 Heads Home to Earth' (Challenger lifted off from the Moon on Dec. 14, 1972, after three days at Taurus-Littrow; a record 75-hour lunar stay)",
+    "Big Think / Ethan Siegel, 'How long will astronaut footprints last on the Moon?' (micrometeoroids, 20,000 m/s = 45,000 mph or faster; calculation: 4 million to 100 million years to erase a typical footprint; the footprints will likely last millions of years at least; the Moon's atmosphere is far thinner than Earth's)",
+    "NASA Meteoroid Environment Office, 'About Lunar Impact Monitoring' and Space.com, 'How many space rocks hit the Moon every year?' (meteoroids hit the Moon at 20 to 72 km/s, 45,000 to 160,000 mph)",
+    "Space.com, 'Footprints on the Moon' (no atmosphere, so nothing is washed or blown away; solar wind and meteorite impacts wear the surface very slowly)",
+    "Spelling note: the narration text writes the name as 'Sernan' so the voice says it right; the captions show 'Cernan'."
+  ],
+  "lines": [
+    { "text": "Footprints made on the Moon in nineteen seventy-two are still there.", "caps": "Footprints | made on | the Moon | in 1972 | are still | there." },
+    { "text": "Ruby steps in the mud and leaves a perfect print." },
+    { "text": "Rain fills it in. Wind scuffs it away." },
+    { "text": "By tomorrow, it's gone." },
+    { "text": "But the Moon has almost no air," },
+    { "text": "so no wind, no rain, no weather." },
+    { "text": "Gene Sernan took the last steps there,", "caps": "Gene Cernan | took the | last steps | there," },
+    { "text": "then lifted off on December fourteenth, nineteen seventy-two.", "caps": "then lifted off | on | December | 14th, 1972." },
+    { "text": "A spacecraft circling the Moon can still see the paths he walked." },
+    { "text": "Mostly tiny space rocks wear them down," },
+    { "text": "hitting at tens of thousands of miles an hour." },
+    { "text": "That could take millions of years." },
+    { "text": "Ruby's print lasted a day." },
+    { "text": "Sernan's is still there.", "caps": "Cernan's is | still there.", "gap": 0.3 }
+  ]
+}

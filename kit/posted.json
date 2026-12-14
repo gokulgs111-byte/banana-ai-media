@@ -43,6 +43,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 11,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -97,6 +104,13 @@
      "youtube_likes": 29,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 5359,
+     "youtube_likes": 29,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -137,6 +151,13 @@
      "youtube_likes": 5,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 519,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -178,6 +199,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 8,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -222,6 +250,13 @@
      "youtube_likes": 241,
      "youtube_comments": 2,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 11030,
+     "youtube_likes": 241,
+     "youtube_comments": 2,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -260,6 +295,13 @@
      "youtube_likes": 1,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 325,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -381,6 +423,13 @@
      "youtube_likes": 42,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 10216,
+     "youtube_likes": 43,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -457,6 +506,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 1822,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -521,7 +577,15 @@
    ],
    "research_gaps": "Google Trends RSS (WebFetch and shell) was refused; the web Trends page showed only India cricket and football. A Kyu-Shirataki 'station for one student' story was rejected because sources dispute it and it concerns a private person. Deliberately left out of the script: the 24-quart milk figure, the Lindbergh rumour, and whether the milking was on the Bismarck flight or a second flight (sources disagree).",
    "youtube": "nTrt1nbTtyM",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-14",
+     "youtube_views": 7145,
+     "youtube_likes": 81,
+     "youtube_comments": 0,
+     "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    }
+   ]
   },
   {
    "date": "2026-12-13",
@@ -555,6 +619,37 @@
    "instagram_media_id": "17916658359659757",
    "facebook_video_id": "3152649841733135",
    "stats": []
+  },
+  {
+   "date": "2026-12-14",
+   "track": "youtube",
+   "lang": "en",
+   "lane": "A",
+   "format": "explainer",
+   "look": "3d",
+   "duration_s": 41.2,
+   "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU), Starter plan, eleven_v4; one generation, word timings read straight from the generation's words array via kit/voice_eleven.py, matched 105/105",
+   "generations": 1,
+   "characters": 587,
+   "credits_used": 294,
+   "topic": "What happens to footprints on the Moon? Apollo 17 (Gene Cernan, last person to walk on the Moon) lifted off on 14 Dec 1972; no wind, rain or weather there, so the prints are only worn away by micrometeoroids (tens of thousands of mph) over millions of years; an orbiter can still see the Apollo 17 paths. Told with Ruby, a kid whose mud print is gone by tomorrow, against Cernan's prints.",
+   "hook": "Footprints made on the Moon in 1972 are still there.",
+   "cover_text": "STILL THERE / SINCE 1972",
+   "title": "What happens to footprints on the Moon? #shorts",
+   "youtube": "yqm60h0BUYo",
+   "structure": "Hook on a close-up of a boot print on the Moon with the camera pulling back to Earth; cut to Ruby (yellow raincoat, red beanie) making a perfect print in garden mud, rain and wind erase it by tomorrow; back to the Moon: three crossed-out icons (wind, rain, weather), Cernan walks toward camera leaving prints, lander ascent with DEC 14 1972 calendar, orbiter photo card 'seen from orbit', micrometeoroid impacts with 45,000+ MILES PER HOUR, N MILLION YEARS LATER counter, Ruby holds up one finger (1 DAY), loop back to the Moon print 'Cernan's is still there'",
+   "timely": "14 Dec is the anniversary of Apollo 17's liftoff from the Moon (14 Dec 1972); no one has walked there since",
+   "sources": [
+    "Space.com: Gene Cernan, last man on the Moon (legacy)",
+    "NASA: LRO images of the Apollo 17 landing site (footpaths and rover tracks)",
+    "NASA: 50 Years Ago, Apollo 17 Heads Home (Challenger lifted off 14 Dec 1972)",
+    "Big Think / Ethan Siegel: how long footprints on the Moon last (micrometeoroids at 20,000+ m/s; 4 to 100 million years)",
+    "NASA Meteoroid Environment Office and Space.com: meteoroid speeds 20-72 km/s (about 45,000-160,000 mph)",
+    "Space.com: Footprints on the Moon"
+   ],
+   "research_gaps": "Google Trends RSS URL could not be fetched (tool refused); the Trends page for the US showed sports and weather only; top Shorts of the last 7 days search gave only generic pages (pattern only: surprising claim first, a twist, a loop back). Candidate hooks not used: 'One dead bulb used to black out a whole string of Christmas lights.' and 'You breathe out a small cloud every time you exhale.'",
+   "variety": "opens on a ground-level close-up of a Moon boot print then Earth; earlier videos opened on a street (sunset), a moon illusion horizon, a cow in a plane window; two settings alternate (garden mud vs Moon) with an orbit view",
+   "stats": []
   }
  ],
  "look_test": {
@@ -577,14 +672,16 @@
   },
   "3d": {
    "look": "3d",
-   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov()); kit/examples/sunset-paradox-explainer (shots.js: Gus and Pip, mainStreet dusk + meadow sky presets, lamp, tug-of-war rope, calendar/notebook/clock overlays); kit/examples/flying-cow-true-story (shots.js: makeCow(), ford(), milkChute(), cabin interior, air-show crowd, Wisconsin Ollie Day main street)",
+   "code": "kit/examples/moon-illusion-explainer (src/shots.js: meenu(), appu(), palm(), xmasStar(), chickpea pov()); kit/examples/sunset-paradox-explainer (shots.js: Gus and Pip, mainStreet dusk + meadow sky presets, lamp, tug-of-war rope, calendar/notebook/clock overlays); kit/examples/flying-cow-true-story (shots.js: makeCow(), ford(), milkChute(), cabin interior, air-show crowd, Wisconsin Ollie Day main street); kit/examples/moon-footprints-explainer (shots.js: Moon regolith ground + Earth, boot-print decals, lander ascent, orbiter with beam, meteoroid impact slots, mud meadow with rain)",
    "Meenu": "kid, teal body, red bow, pigtails, blush",
    "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, moustache, bald",
    "Gus": "tall thin adult man, black bowler hat, navy vest with red scarf, moustache, pocket watch (kit project 2026-12-12-sunset-paradox, src/shots.js)",
    "Pip": "kid, purple coat, yellow beanie, red scarf, freckles, carries a sunset-log notebook",
    "Ollie": "cow, cream and fawn patches, ink outline, curved cream horns, pink nose, red neck bell; canvas cut-out with moods neutral/happy/shock/blink/wink (kit/examples/flying-cow-true-story/shots.js makeCow())",
    "Farmer (Ollie story)": "adult man, brown flat cap, mustard shirt, blue overalls, smile with moustache; his wife and two kids appear at the farm (same shots.js)",
-   "props": "ford() three-engine silver Ford Trimotor with spinning props, cow window sprite, door and ramp; milkChute() striped parachute MILK carton; cabin interior with cloud window (flying-cow shots.js)"
+   "props": "ford() three-engine silver Ford Trimotor with spinning props, cow window sprite, door and ramp; milkChute() striped parachute MILK carton; cabin interior with cloud window (flying-cow shots.js)",
+   "Ruby": "kid, yellow raincoat, red beanie with pom-pom, rosy cheeks (kit/examples/moon-footprints-explainer/shots.js)",
+   "Cernan (astronaut)": "white spacesuit, glass bubble helmet and backpack, smiling face; needs the helmet and pack options added to toon.js (kit/examples/moon-footprints-explainer/toon-with-helmet-and-backpack.js)"
   },
   "instagram-facebook-myth": {
    "look": "myth",
