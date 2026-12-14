@@ -344,6 +344,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 48,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-14",
+     "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
+     "instagram_likes": 48,
+     "instagram_comments": 0
     }
    ]
   },
@@ -381,6 +387,12 @@
      "checked": "2026-12-13",
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 78,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-14",
+     "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
+     "instagram_likes": 79,
      "instagram_comments": 0
     }
    ],
@@ -470,6 +482,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 73,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-14",
+     "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
+     "instagram_likes": 74,
+     "instagram_comments": 2
     }
    ]
   },
@@ -547,6 +565,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 34,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-14",
+     "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
+     "instagram_likes": 34,
+     "instagram_comments": 0
     }
    ]
   },
@@ -618,7 +642,14 @@
    ],
    "instagram_media_id": "17916658359659757",
    "facebook_video_id": "3152649841733135",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-14",
+     "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
+     "instagram_likes": 91,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -649,6 +680,41 @@
    ],
    "research_gaps": "Google Trends RSS URL could not be fetched (tool refused); the Trends page for the US showed sports and weather only; top Shorts of the last 7 days search gave only generic pages (pattern only: surprising claim first, a twist, a loop back). Candidate hooks not used: 'One dead bulb used to black out a whole string of Christmas lights.' and 'You breathe out a small cloud every time you exhale.'",
    "variety": "opens on a ground-level close-up of a Moon boot print then Earth; earlier videos opened on a street (sunset), a moon illusion horizon, a cow in a plane window; two settings alternate (garden mud vs Moon) with an orbit view",
+   "stats": []
+  },
+  {
+   "date": "2026-12-14",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 48.9,
+   "voice": "elevenlabs",
+   "generations": 1,
+   "characters": 666,
+   "credits_used": 333,
+   "format": "Malayalam animal-twist Reel (3D Tall Tale look, single narrator Sandhosh): Kunjan the rooster, Appooppan, Ammachi, Appu, Raman, Chechi; project 2026-12-14-rooster-ulka",
+   "topic": "Kunjan the village-alarm rooster mistakes a Geminid meteor flash for sunrise, crows at midnight and wakes the whole lane; the neighbours glare, then see the meteor shower, sit in the yard with kappa and tea and make him a hero; at real dawn Kunjan is asleep and the whole village sleeps until 9",
+   "hook": "ഒരു ഉൽക്ക കാരണം, കുഞ്ഞൻ കോഴി പാതിരാത്രിക്ക് കൂവി!",
+   "cover_text": "പാതിരാത്രിക്ക് / കോഴി കൂവി!",
+   "timely": "Geminid meteor shower peak on the night of 13-14 Dec 2026 (best viewing after midnight)",
+   "sources": [
+    "Geminid meteor shower 2026: peak around 14 Dec (IMO peak about 7:30 pm IST on 14 Dec; best viewing after midnight; crescent Moon sets early) - Madhyamam; Business Today (citing IMO and EarthSky)",
+    "Rooster crowing: Shimmura and Yoshimura 2013 (Nagoya University): roosters crow on an internal clock and respond to light or sound mainly near dawn (Smithsonian Magazine; ScienceDaily). The story is a cartoon: a real rooster would not crow at a meteor at midnight; told as a fun tale, not as fact",
+    "Kerala December scene details (Christmas star lanterns, kappa and tea, puttu): everyday colour, no factual claims"
+   ],
+   "research_gaps": [
+    "Google Trends India RSS could not be fetched (WebFetch permission not granted in this scheduled run)",
+    "Kerala/Malayalam trending-today searches returned only generic Kerala news; the dated hook came from the Geminid peak instead"
+   ],
+   "references": [
+    "Kerala Police AI crow reel (Instagram): 'viewed over one million times' per Onmanorama, 6 Aug 2026; pattern taken: one tiny absurd animal gag plus a one-line moral",
+    "AI cat instrument-switching clip: 'more than six million views on X' per The Daily Guardian; pattern taken: chaos escalating around one animal with an annoyed human witness",
+    "SCMP on China's AI pet dramas: 59 s ginger-cat clip, 'almost 150 million views' per the article; pattern taken: underdog mocked at the start, payoff shock at the end. Platform pages needed sign-in, counts are from the articles"
+   ],
+   "variety": "opens on a night sky and a meteor over a Kerala lane (earlier Reels opened on a monkey in Munnar, a gecko's face, Tirumala hills, a Dwarka road); a village full of neighbours with a sleeping-village payoff and meteor shower overlays",
+   "instagram_media_id": "18613108663070565",
+   "facebook_video_id": "1034695705688684",
    "stats": []
   }
  ],
@@ -705,7 +771,14 @@
    "Kichu": "school boy, orange T-shirt, short black 'crop' hair, warm brown skin, blush",
    "Amma": "mother, magenta striped blouse, hair bun, yellow scarf, warm brown skin, blush",
    "Chikku": "house gecko (palli): olive-beige body with brown spots, cream belly, golden slit-pupil eyes, pink toe pads, long tail; turns orange-red with gritted teeth and steam when furious; chirps with sound arcs",
-   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
+   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL",
+   "Kunjan": "village rooster: orange-gold body, rainbow tail feathers, red comb, round blush cheeks; night cap when asleep, marigold garland when he is the hero",
+   "Appooppan": "grandfather: striped shirt, white scarf, glasses, grey moustache",
+   "Ammachi": "grandmother: cream blouse with yellow apron, grey bun, glasses",
+   "Appu": "small boy: red beanie, blue overalls, red tie, freckles",
+   "Raman": "neighbour: green shirt, yellow cap, moustache",
+   "Chechi": "young woman neighbour: lilac check dress, pink flower in hair",
+   "code_rooster": "project 2026-12-14-rooster-ulka (work folder, not in kit/): src/core/rooster.js (drawRooster, makeRooster) + src/core/village.js (Kerala night-village set with coop, star lanterns, time-of-day presets) + shots.js (23 shots)"
   }
  }
 }
