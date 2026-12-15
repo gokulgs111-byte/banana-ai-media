@@ -1,0 +1,89 @@
+{
+ "title": "രണ്ടു സമയം, രണ്ടും തെറ്റ് (Two times, both wrong)",
+ "voice": "elevenlabs-sandhosh",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bounce",
+ "hook": "ഈ വീട്ടിൽ രണ്ടു സമയമുണ്ട്. രണ്ടും തെറ്റാണ്!",
+ "cover": {
+  "text": "രണ്ടു സമയം,|രണ്ടും തെറ്റ്!"
+ },
+ "sources": [
+  "Original fictional micro-story (Banana Tales lane B): characters and plot invented for this channel.",
+  "Premise check, arithmetic: a clock 10 min fast and a clock 10 min slow show readings whose average is the true time (8:50 and 8:30 average to 8:40).",
+  "Cultural premise (keeping a clock a few minutes fast to avoid being late is a common household habit in India): Scroll.in 'lack of punctuality ... draining your energy' and Daily Dot 'a dad who keeps his clock 10 minutes fast' (a lot of people do this too).",
+  "Timely hook: Kerala Christmas (second terminal) exams run 9-17 Dec 2026 (Careers360 Kerala Christmas exam time table 2026-27)."
+ ],
+ "lines": [
+  {
+   "text": "ഈ വീട്ടിൽ രണ്ടു സമയമുണ്ട്."
+  },
+  {
+   "text": "രണ്ടും തെറ്റാണ്!"
+  },
+  {
+   "text": "അപ്പൂപ്പന്റെ വാച്ച് പത്തു മിനിറ്റ് ഫാസ്റ്റാണ്."
+  },
+  {
+   "text": "അമ്മൂമ്മയുടെ ക്ലോക്ക് പത്തു മിനിറ്റ് സ്ലോയാണ്."
+  },
+  {
+   "text": "അപ്പൂപ്പന് വൈകുന്നത് ഇഷ്ടമല്ല."
+  },
+  {
+   "text": "അമ്മൂമ്മയ്ക്ക് ധൃതി ഇഷ്ടമല്ല."
+  },
+  {
+   "text": "ഇന്ന് ഉണ്ണിയുടെ ക്രിസ്മസ് പരീക്ഷയാണ്."
+  },
+  {
+   "text": "അടുക്കളയിലെ ക്ലോക്കിൽ എട്ടരയേ ആയുള്ളൂ."
+  },
+  {
+   "text": "ഹായ്, ധാരാളം സമയമുണ്ട്!"
+  },
+  {
+   "text": "പക്ഷേ അപ്പൂപ്പന്റെ വാച്ചിൽ ഒമ്പതാകാൻ പത്തു മിനിറ്റ് മാത്രം!"
+  },
+  {
+   "text": "ഉണ്ണി ആകെ കുഴങ്ങി!"
+  },
+  {
+   "text": "ആരുടേതാണ് ശരി?"
+  },
+  {
+   "text": "അപ്പൂപ്പൻ പറഞ്ഞു, എന്റേത്!"
+  },
+  {
+   "text": "അമ്മൂമ്മ പറഞ്ഞു, അല്ല, എന്റേത്!"
+  },
+  {
+   "text": "ഉണ്ണി ഒരു നിമിഷം ആലോചിച്ചു."
+  },
+  {
+   "text": "ഒന്ന് പത്തു കൂടുതൽ, ഒന്ന് പത്തു കുറവ്."
+  },
+  {
+   "text": "അപ്പോൾ ശരിക്കുള്ള സമയം എട്ടേ നാൽപ്പത്!"
+  },
+  {
+   "text": "ഉണ്ണി ഓടി."
+  },
+  {
+   "text": "ബെല്ലടിച്ചതും ഉണ്ണി ക്ലാസ്സിൽ!"
+  },
+  {
+   "text": "അമ്പത് വർഷമായി അവർ സമയത്തെച്ചൊല്ലി വഴക്കിടുന്നു."
+  },
+  {
+   "text": "എന്നിട്ടും ഒരിക്കലും വൈകിയിട്ടില്ല."
+  },
+  {
+   "text": "ഈ വീട്ടിൽ രണ്ടു സമയമുണ്ട്."
+  },
+  {
+   "text": "രണ്ടും തെറ്റാണ്, പക്ഷേ ഒന്നിച്ചാൽ ശരിയാണ്!"
+  }
+ ]
+}

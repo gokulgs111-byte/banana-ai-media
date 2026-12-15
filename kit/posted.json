@@ -50,6 +50,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 13,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -111,6 +118,13 @@
      "youtube_likes": 29,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 5365,
+     "youtube_likes": 29,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -158,6 +172,13 @@
      "youtube_likes": 5,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 520,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ],
    "look": "pre-test"
@@ -206,6 +227,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 10,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -257,6 +285,13 @@
      "youtube_likes": 241,
      "youtube_comments": 2,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 11033,
+     "youtube_likes": 241,
+     "youtube_comments": 2,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -302,6 +337,13 @@
      "youtube_likes": 1,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 328,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -442,6 +484,13 @@
      "youtube_likes": 43,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 10401,
+     "youtube_likes": 43,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -531,6 +580,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 1826,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -608,6 +664,13 @@
      "youtube_likes": 81,
      "youtube_comments": 0,
      "note": "about 12:30 UTC / 18:00 IST; views via YouTube API videos.statistics"
+    },
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 9942,
+     "youtube_likes": 104,
+     "youtube_comments": 0,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
     }
    ]
   },
@@ -680,7 +743,15 @@
    ],
    "research_gaps": "Google Trends RSS URL could not be fetched (tool refused); the Trends page for the US showed sports and weather only; top Shorts of the last 7 days search gave only generic pages (pattern only: surprising claim first, a twist, a loop back). Candidate hooks not used: 'One dead bulb used to black out a whole string of Christmas lights.' and 'You breathe out a small cloud every time you exhale.'",
    "variety": "opens on a ground-level close-up of a Moon boot print then Earth; earlier videos opened on a street (sunset), a moon illusion horizon, a cow in a plane window; two settings alternate (garden mud vs Moon) with an orbit view",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-15",
+     "youtube_views": 11280,
+     "youtube_likes": 251,
+     "youtube_comments": 6,
+     "note": "about 12:35 UTC / 18:05 IST; views via YouTube API videos.statistics"
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -715,6 +786,43 @@
    "variety": "opens on a night sky and a meteor over a Kerala lane (earlier Reels opened on a monkey in Munnar, a gecko's face, Tirumala hills, a Dwarka road); a village full of neighbours with a sleeping-village payoff and meteor shower overlays",
    "instagram_media_id": "18613108663070565",
    "facebook_video_id": "1034695705688684",
+   "stats": []
+  },
+  {
+   "date": "2026-12-15",
+   "track": "youtube",
+   "lang": "ml",
+   "lane": "B",
+   "format": "banana-tale",
+   "look": "3d",
+   "duration_s": 54.3,
+   "voice": "elevenlabs Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation, word timings read straight from the generation words array via kit/voice_eleven.py, matched 89/89",
+   "generations": 1,
+   "characters": 755,
+   "credits_used": 378,
+   "topic": "Two times, both wrong (a Kerala family Banana Tale): Appooppan's wrist watch runs 10 minutes fast and Ammamma's wall clock 10 minutes slow; both think theirs is right. On the morning of Unni's Christmas exam the kitchen clock says 8:30 and Appooppan's watch 8:50; Unni works out +10 and -10 cancel, so the real time is 8:40, runs to school and arrives exactly as the peon rings the bell. After 50 years of arguing about time they have never been late.",
+   "hook": "ഈ വീട്ടിൽ രണ്ടു സമയമുണ്ട്. രണ്ടും തെറ്റാണ്! (This house has two times. Both are wrong!)",
+   "cover_text": "രണ്ടു സമയം, / രണ്ടും തെറ്റ്!",
+   "candidate_hooks": [
+    "അപ്പൂപ്പന്റെ വാച്ച് പത്തു മിനിറ്റ് മുന്നിലാണ്. അമ്മൂമ്മയുടെ ക്ലോക്ക് പത്തു മിനിറ്റ് പിന്നിലും.",
+    "ഈ വീട്ടിൽ രണ്ടു സമയമുണ്ട്. രണ്ടും തെറ്റാണ്! (chosen)",
+    "അപ്പൂപ്പൻ വാച്ച് പത്തു മിനിറ്റ് മുന്നിലാക്കി വെച്ചതിന് ഒരു കാരണമുണ്ട്."
+   ],
+   "title": "വാച്ച് ഫാസ്റ്റ്, ക്ലോക്ക് സ്ലോ, ഉണ്ണിക്ക് പരീക്ഷ | Banana Tales #shorts",
+   "youtube": "hssT22i1Uu4",
+   "timely": "Kerala Christmas (second terminal) exams run 9-17 Dec 2026, so 15 Dec is exam week; Christmas star lanterns are up all over Kerala",
+   "structure": "Kitchen two-shot hook (Ammamma under her pendulum wall clock, Appooppan with the paper) pushing in; two red crosses; watch card 8:50 +10 and wall-clock card 8:30 -10; LATE / RUSH stamps with no-signs; Unni at breakfast under the glowing Christmas star, DEC 15 exam card; Unni reads the kitchen clock 8:30 and relaxes; Appooppan bursts in with the watch at 8:50; dizzy Unni between two dials; three-shot question mark; 'mine!' / 'no, mine!'; light-bulb; +10 -10 = 0 maths card; big golden 8:40; run down the street; school gate with the peon ringing the bell as Unni skids in; classroom board 8:40; 50-years counter; family together with a check; loop back to the opening kitchen; the two dials merge into one 8:40 with a green check",
+   "variety": "Different from the last five YouTube posts (legend cassette Banana Tale, moon illusion, sunset paradox, flying cow, moon footprints): a family-comedy micro-story set in a Kerala kitchen, street and classroom with an arithmetic twist, new cast (Unni, Appooppan, Ammamma, school peon, two classmates) and a two-clock opening shot",
+   "sources": [
+    "Original fiction; the premise is plain arithmetic (+10 and -10 minutes cancel), so there is no factual claim to verify",
+    "Context that people keep clocks and watches deliberately fast (Daily Dot item on a dad who keeps a clock 10 minutes fast; Scroll.in on Indian punctuality)",
+    "Careers360 / Kerala education news: Kerala Christmas exams 9-17 Dec 2026"
+   ],
+   "research_gaps": [
+    "Google Trends India RSS could not be fetched (WebFetch permission not granted; proxy returned 403 to curl)",
+    "Kerala/Malayalam trending-today and top-Shorts searches returned only generic Kerala news and generic pages; the dated hook came from the Kerala Christmas exam week"
+   ],
+   "build": "project 2026-12-15-two-times (kit/examples/two-times-banana-tale: script.json, shots.js, toon-with-crop-and-kasavu.js with the new crop hair and kasavu sari pattern); Malayalam captions one word each; first shot cover with the two red crosses; share copy under 25 MB with the cover on the first 2 frames",
    "stats": []
   }
  ],
@@ -779,6 +887,16 @@
    "Raman": "neighbour: green shirt, yellow cap, moustache",
    "Chechi": "young woman neighbour: lilac check dress, pink flower in hair",
    "code_rooster": "project 2026-12-14-rooster-ulka (work folder, not in kit/): src/core/rooster.js (drawRooster, makeRooster) + src/core/village.js (Kerala night-village set with coop, star lanterns, time-of-day presets) + shots.js (23 shots)"
+  },
+  "3d-banana-tales": {
+   "look": "3d",
+   "code": "kit/examples/two-times-banana-tale (shots.js: LOOK table with unni/appu/amma/peon/kid1/kid2, watchProp, bellProp, xmasStar(), wallClock() pendulum clock, dial() clock/watch overlay, chip/stampWord/slash/tick/crossX/bulb/snail overlays, kitchen + classroom + Kerala street/school-gate sets, track() camera helper); toon-with-crop-and-kasavu.js is the patched src/core/toon.js (adds hat \"crop\" and pattern \"kasavu\")",
+   "Unni": "school boy, white shirt with blue tie, black crop hair with a cowlick, blush (height 1.35); the Banana Tales hero kid",
+   "Appooppan": "grandfather, cream striped shirt, blue scarf, glasses, grey moustache, bald, gold wrist watch that runs 10 minutes fast",
+   "Ammamma": "grandmother, cream kasavu sari (gold border and diagonal pallu), grey bun, glasses, blush, brass pendulum wall clock that runs 10 minutes slow",
+   "School peon": "khaki uniform, cap, black moustache, brass hand bell",
+   "Classmates": "kid1 teal top with red bow; kid2 red top with blue tie (class cameos)",
+   "note": "Banana Tales lane in the 3D look reuses Unni, Appooppan and Ammamma; give every story a new plot"
   }
  }
 }
