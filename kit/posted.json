@@ -392,6 +392,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
      "instagram_likes": 48,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-15",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
+     "instagram_likes": 48,
+     "instagram_comments": 0
     }
    ]
   },
@@ -434,6 +440,12 @@
     {
      "checked": "2026-12-14",
      "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
+     "instagram_likes": 79,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-15",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
      "instagram_likes": 79,
      "instagram_comments": 0
     }
@@ -537,6 +549,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
      "instagram_likes": 74,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-15",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
+     "instagram_likes": 74,
+     "instagram_comments": 2
     }
    ]
   },
@@ -627,6 +645,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
      "instagram_likes": 34,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-15",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
+     "instagram_likes": 34,
+     "instagram_comments": 0
     }
    ]
   },
@@ -711,6 +735,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:30 IST); Zapier cannot read views",
      "instagram_likes": 91,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-15",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
+     "instagram_likes": 92,
+     "instagram_comments": 0
     }
    ]
   },
@@ -786,7 +816,14 @@
    "variety": "opens on a night sky and a meteor over a Kerala lane (earlier Reels opened on a monkey in Munnar, a gecko's face, Tirumala hills, a Dwarka road); a village full of neighbours with a sleeping-village payoff and meteor shower overlays",
    "instagram_media_id": "18613108663070565",
    "facebook_video_id": "1034695705688684",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-15",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
+     "instagram_likes": 50,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -823,6 +860,46 @@
     "Kerala/Malayalam trending-today and top-Shorts searches returned only generic Kerala news and generic pages; the dated hook came from the Kerala Christmas exam week"
    ],
    "build": "project 2026-12-15-two-times (kit/examples/two-times-banana-tale: script.json, shots.js, toon-with-crop-and-kasavu.js with the new crop hair and kasavu sari pattern); Malayalam captions one word each; first shot cover with the two red crosses; share copy under 25 MB with the cover on the first 2 frames",
+   "stats": []
+  },
+  {
+   "date": "2026-12-15",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 53.0,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Goda/Andal = Namitha (YC7kIECPG5vM2RiP22Rd), Perumal/Vishnu = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 5,
+   "characters": 656,
+   "credits_used": 329,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run; project 2026-12-15-andal-garland",
+   "topic": "Andal (Goda) and the garland she wore first: Periyalvar, a priest of the Vishnu temple at Srivilliputhur, finds baby Goda under a tulasi plant; he strings a garland for the Lord daily and she secretly wears it first; when he finds out he stops offering it, then the Lord appears in his dream and asks for the garland Goda wore; she becomes Andal, author of the 30 Tiruppavai verses sung in Dhanu masam",
+   "hook": "ഭഗവാൻ ചോദിച്ചത്, ഒരു പെൺകുട്ടി ആദ്യം അണിഞ്ഞ മാല!",
+   "cover_text": "ആദ്യം അണിഞ്ഞ / മാല",
+   "timely": "Dhanu masam starts Wed 16 Dec 2026 (Sun enters Dhanu 10:29 IST per Hindutone citing Drik Panchang); the 30 Tiruppavai verses are sung through the month",
+   "candidate_hooks": [
+    "ദൈവത്തിന് വേണ്ടത്, ഒരു പെൺകുട്ടി ആദ്യം ചൂടിയ മാല!",
+    "ഭഗവാന് ഏറ്റവും ഇഷ്ടം, ഒരാൾ ആദ്യം ചൂടിയ മാലയാണ്.",
+    "പൂജയ്ക്കുള്ള മാല ആദ്യം ചൂടിയ പെൺകുട്ടി!"
+   ],
+   "sources": [
+    "Live History India: The Legend of Andal (Vishnuchittan/Periyalvar finds baby Kothai under a tulsi plant; she wears the garland first; he stops offering it; Vishnu asks for her garland in a dream; name Soodi-Kodutta-Nachiyar)",
+    "Wikipedia: Srivilliputhur Andal Temple (same story; the Lord asks only for the garland worn by Andal)",
+    "Wikipedia: Tiruppavai (30 verses, Margazhi month)",
+    "Hindutone: Dhanurmasam 2026 (dates; the 30 verses sung at dawn through the month)",
+    "The tale has several versions (names and details differ by retelling); this is the widely told one; caption says so"
+   ],
+   "research_gaps": "Google Trends India RSS could not be fetched (WebFetch refused it twice); Kerala/Malayalam trend searches returned only generic year-in-search pages; a few pages (Wikipedia Andal, exchange4media, decodeinternet) would not load. A claim that Tirumala sings Tiruppavai instead of Suprabhatam in Dhanurmasam was found but its 2026-27 dates were unconfirmed, so it was left out. Thiruvathira and Ayyappa/Sabarimala were considered and dropped (source conflict about the month; contested and sensitive).",
+   "references": [
+    "Dino Mukk (Malayalam AI short film, Instagram): '2.1 million organic views' per Animationxpress ('2.2 million' per Filmibeat); pattern taken: confident documentary-style narration of an imaginative Kerala-rooted premise",
+    "SCMP on a Chinese AI ginger-cat pet drama (59 s): 'almost 150 million views' in the article body (platform not named); pattern taken: underdog is mocked, then a reversal payoff",
+    "The Daily Guardian: AI cat-instruments video, 'more than six million views' (TikTok origin, count cited via X); pattern taken: one consistent character with an escalating gag and a witness's reaction shots. Counts are from the articles, not from the reel pages. No mythology reel with a stated million-view count was found."
+   ],
+   "variety": "opens on a sunburst close-up of the Lord asking, then Goda wearing the jasmine garland and a big 2D garland swinging down; earlier myth Reels opened on Tirumala hills, a Dwarka road, Kailasa; this one has a tulasi courtyard, a night dream with a sleeping priest and a dawn crowd for Dhanu masam",
+   "instagram_media_id": "18121016546037281",
+   "facebook_video_id": "1164914139257530",
    "stats": []
   }
  ],
@@ -871,7 +948,12 @@
    "Parvati (2026-12-13)": "purple sari with gold border, small gold tiara and garland; no own voice",
    "Peacock (2026-12-13)": "blue-green flat cut-out peacock (drawPeacock in src/core/extra.js) with a fan tail, Murugan's mount",
    "Kailasa (2026-12-13)": "kailasaSet in src/core/extra.js: blue-grey snow ground, pale peaks, snowy pines, drifting clouds; golden mango (makeFruit) and spinning globe (makeGlobe) 3D props",
-   "code (2026-12-13)": "project 2026-12-13-jnana-palam: src/core/myth.js patched (MYTH_LOOKS ganesha, murugan, hermit, shiva, parvati; elephant ears, trunk, jata) + new src/core/extra.js (work folder, not in kit/)"
+   "code (2026-12-13)": "project 2026-12-13-jnana-palam: src/core/myth.js patched (MYTH_LOOKS ganesha, murugan, hermit, shiva, parvati; elephant ears, trunk, jata) + new src/core/extra.js (work folder, not in kit/)",
+   "Goda / Andal (2026-12-15)": "girl, brown skin, long black hair with a bun, white jasmine band along the hairline, pink sari with a gold hem, bindi, gold earrings, blush; a big flower garland on her chest when she wears it; voice Namitha YC7kIECPG5vM2RiP22Rd",
+   "Periyalvar (2026-12-15)": "old priest, white hair and moustache with a white fringe beard, kudumi, Vaishnava namam, white dhoti with red hem, tulasi-bead necklace; no character voice (narrator speaks)",
+   "Perumal / Vishnu (2026-12-15)": "blue skin, tall gold kiritam, namam, gold jewels, armbands and earrings, yellow dhoti, pink blush; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "Tulasi (2026-12-15)": "tulasi plant in a brick base with a niche lamp, bushy green leaves and purple flower spikes",
+   "code (2026-12-15)": "project 2026-12-15-andal-garland: src/core/myth.js patched (MYTH_LOOKS goda, periyalvar, perumal; look flags bun, kudumi, beard, jasmine, tulasi, mustCol; state flag wear for the worn garland; MYTH_PROPS.garlandHang; drawTulasi()) (work folder, not in kit/)"
   },
   "instagram-facebook-3d": {
    "look": "3d",
