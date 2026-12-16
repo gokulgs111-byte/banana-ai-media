@@ -440,6 +440,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
      "instagram_likes": 48,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
+     "instagram_likes": 48,
+     "instagram_comments": 0
     }
    ]
   },
@@ -488,6 +494,12 @@
     {
      "checked": "2026-12-15",
      "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
+     "instagram_likes": 79,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 79,
      "instagram_comments": 0
     }
@@ -604,6 +616,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
      "instagram_likes": 74,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
+     "instagram_likes": 74,
+     "instagram_comments": 2
     }
    ]
   },
@@ -707,6 +725,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
      "instagram_likes": 34,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
+     "instagram_likes": 34,
+     "instagram_comments": 0
     }
    ]
   },
@@ -804,6 +828,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
      "instagram_likes": 92,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
+     "instagram_likes": 92,
+     "instagram_comments": 0
     }
    ]
   },
@@ -892,6 +922,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:15 IST); Zapier cannot read views",
      "instagram_likes": 50,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
+     "instagram_likes": 50,
+     "instagram_comments": 0
     }
    ]
   },
@@ -978,7 +1014,14 @@
    "variety": "opens on a sunburst close-up of the Lord asking, then Goda wearing the jasmine garland and a big 2D garland swinging down; earlier myth Reels opened on Tirumala hills, a Dwarka road, Kailasa; this one has a tulasi courtyard, a night dream with a sleeping priest and a dawn crowd for Dhanu masam",
    "instagram_media_id": "18121016546037281",
    "facebook_video_id": "1164914139257530",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-16",
+     "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
+     "instagram_likes": 86,
+     "instagram_comments": 2
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -1016,6 +1059,42 @@
      "note": "about 13:00 UTC / 18:30 IST; views via YouTube API videos.statistics (Zapier raw GET); for the Santa post this is minutes after upload"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 52.2,
+   "voice": "elevenlabs",
+   "generations": 1,
+   "characters": 690,
+   "credits_used": 345,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala kitchen), scheduled daily run; project 2026-12-16-mittu-fish",
+   "topic": "Mittu the orange tabby is blamed for the missing fried fish; the real thief is Appooppan, who pays the cat off with a piece of fish every afternoon while Ammoomma naps; Mittu grows fat and Appooppan thin; when Appooppan has nothing left to give, Mittu yowls, Ammoomma comes running and catches him red-handed; Appooppan gets the broom and Mittu gets a full plate",
+   "hook": "എല്ലാവരും കുറ്റം പറഞ്ഞത് പൂച്ചയെ. പക്ഷേ ശരിക്കുള്ള കള്ളൻ വേറെ ആളായിരുന്നു!",
+   "cover_text": "കള്ളൻ / പൂച്ചയല്ല!",
+   "instagram_media_id": "17915777430605249",
+   "facebook_video_id": "1190667980582343",
+   "timely": "Weak dated hook, said plainly: Dhanu masam starts 2026-12-16 and Christmas week is near (star lanterns and an afternoon nap are set dressing); the story itself is not news-tied but follows the reference pattern (underdog blamed, then a reversal payoff)",
+   "candidate_hooks": [
+    "എല്ലാവരും കുറ്റം പറഞ്ഞത് പൂച്ചയെ. പക്ഷേ ശരിക്കുള്ള കള്ളൻ വേറെ ആളായിരുന്നു! (used)",
+    "ഈ പൂച്ച കള്ളനല്ല. പക്ഷേ ശരിക്കുള്ള കള്ളനെ പൂച്ച ഒറ്റിക്കൊടുത്തു!",
+    "മീൻ വറുത്തത് മോഷ്ടിച്ചത് പൂച്ചയല്ല. അപ്പൂപ്പനാണ്!"
+   ],
+   "sources": [
+    "Original fictional story (no factual claims); captions say it is a story and the characters are fictional"
+   ],
+   "research_gaps": "Google Trends India RSS fetched fine but had no Kerala-specific item (cricket, IPL auction, vehicle rules, loan-waiver protests); Kerala/Malayalam trend searches returned generic pages; the Instagram and TikTok reel pages themselves need sign-in, so every million-view count below comes from an article about the video, not from the reel page.",
+   "references": [
+    "Dino Mukk (Malayalam AI short film, Instagram, Storytellers Union): 'crossing 2.1 million organic views on Instagram' per animationxpress.com; pattern taken: deadpan documentary tone around an absurd premise in a real Kerala setting",
+    "SCMP on China's AI pet dramas, a 59-second AI ginger-cat video: 'almost 150 million views by the time of writing' per the article (platform not named in the text); pattern taken: the mocked underdog gets a reversal payoff",
+    "The Daily Guardian: AI cat switching instruments, 'more than six million views on X' (TikTok origin) per the article; pattern taken: one animal at the centre of the chaos, with an annoyed human witness",
+    "Not used as a reference: atlascloud.ai's Sheru Bhai page cites a third-party report of 9,753,618 views for one AI lion Reel and says a 99.8M claim is not verified"
+   ],
+   "variety": "opens on a daytime low cat's-eye view of Ammoomma scolding, in a mint Kerala kitchen with a yard chase and a window; earlier posts opened on a monkey in Munnar, a gecko close-up at night, a night sky with a meteor, Tirumala hills, a Dwarka road, Kailasa, a sunburst; structure is blame, bribe, betrayal, vindication (the gecko story was lie-and-expose)",
+   "stats": []
   }
  ],
  "look_test": {
@@ -1083,7 +1162,10 @@
    "Appu": "small boy: red beanie, blue overalls, red tie, freckles",
    "Raman": "neighbour: green shirt, yellow cap, moustache",
    "Chechi": "young woman neighbour: lilac check dress, pink flower in hair",
-   "code_rooster": "project 2026-12-14-rooster-ulka (work folder, not in kit/): src/core/rooster.js (drawRooster, makeRooster) + src/core/village.js (Kerala night-village set with coop, star lanterns, time-of-day presets) + shots.js (23 shots)"
+   "code_rooster": "project 2026-12-14-rooster-ulka (work folder, not in kit/): src/core/rooster.js (drawRooster, makeRooster) + src/core/village.js (Kerala night-village set with coop, star lanterns, time-of-day presets) + shots.js (23 shots)",
+   "Mittu": "fat-by-the-end orange tabby cat, cream belly, big round eyes, pink nose; moods neutral/smug/sly/happy/shock/angry/worried/sad/sleep/yowl/hungry; crown pops on at the end (2026-12-16; code: project 2026-12-16-mittu-fish, src/core/cat.js drawCat + Cat class, work folder not in kit/)",
+   "Ammoomma (2026-12-16)": "grandmother: pink body with cream apron, grey bun, glasses, blush (same person as Ammachi, the script says Ammoomma)",
+   "Appooppan (2026-12-16 look)": "striped shirt (tan with brown stripes), white scarf, glasses, grey moustache, bald; same character as the earlier Appooppan"
   },
   "3d-banana-tales": {
    "look": "3d",
