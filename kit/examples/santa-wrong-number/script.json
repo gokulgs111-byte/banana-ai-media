@@ -1,0 +1,83 @@
+{
+ "title": "A Wrong Number Called Santa And An Air Force Colonel Answered",
+ "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU)",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bed",
+ "hook": "In 1955, a child called Santa, and an Air Force colonel answered.",
+ "cover": {
+  "t": 1.2,
+  "text": "WRONG NUMBER|TO SANTA"
+ },
+ "sources": [
+  "NPR, 'NORAD's Santa Tracker Began With A Typo And A Good Sport' (2014): December 1955; a store ad in a Colorado Springs newspaper told children to call Santa; the number printed was Col. Harry Shoup's red hotline at the Continental Air Defense Command, which very few people had; a small child asked 'Is this Santa Claus?'; Shoup first thought it was a joke, then played along and put airmen on the phones; the command tracked 'Santa' on a big glass board; he became known as the 'Santa Colonel'",
+  "Air Force (af.mil), 'NORAD observes 50th anniversary of tracking Santa' (2005): a local Sears store ran a newspaper ad urging children to call Santa on Christmas Eve; the phone number was wrong and children reached Air Force Col. Harry Shoup at the Continental Air Defense Command; he and his troops answered every child's call that night with a report of Santa's location; CONAD kept the practice until 1958, when NORAD was formed and took over",
+  "Smithsonian Magazine, 'How the North American Aerospace Defense Command Got Into the Business of Tracking Santa': 1955 ad with a misprinted number reached CONAD's red phone; Col. Shoup, director of operations, played along; NORAD continued it after 1958; by 2009 volunteers had handled over 70,000 calls from more than 200 countries and territories",
+  "Snopes-style retelling (Colorado Springs newspaper ad, number off by a digit, a child asked 'Is this Santa Claus?'; accounts differ on exactly who called first, so the video says only 'a child'): basic elements consistent across sources",
+  "Stars and Stripes, 1 Dec 2026, and MOAA, 'NORAD Readies for 71st Santa-Tracking Season' (2026): the tradition runs for 71 years; on Dec 24 people worldwide can call 1-877-HI-NORAD to speak with live volunteers; the tracking website went live Dec 1"
+ ],
+ "lines": [
+  {
+   "text": "In 1955, a child called Santa,",
+   "caps": "In 1955, | a child | called | Santa,"
+  },
+  {
+   "text": "and an Air Force colonel answered.",
+   "caps": "and an | Air Force | colonel | answered."
+  },
+  {
+   "text": "A store in Colorado Springs ran a newspaper ad:"
+  },
+  {
+   "text": "Kids, call Santa on his private phone."
+  },
+  {
+   "text": "But the number had a typo."
+  },
+  {
+   "text": "It was the red hotline on the colonel's desk,"
+  },
+  {
+   "text": "in the command that watched the skies for danger."
+  },
+  {
+   "text": "Hardly anyone had that number."
+  },
+  {
+   "text": "Then the red phone rang."
+  },
+  {
+   "text": "A tiny voice asked, is this Santa Claus?"
+  },
+  {
+   "text": "The colonel thought it was a prank."
+  },
+  {
+   "text": "Then he realized the child was serious."
+  },
+  {
+   "text": "So he took a breath, and became Santa."
+  },
+  {
+   "text": "More kids called, so he put airmen on the phones."
+  },
+  {
+   "text": "On Christmas Eve, they told every child where Santa was."
+  },
+  {
+   "text": "In 1958 the command became NORAD, and kept going."
+  },
+  {
+   "text": "Today, volunteers still answer calls every Christmas Eve,"
+  },
+  {
+   "text": "from kids all over the world."
+  },
+  {
+   "text": "A child called Santa, and an Air Force colonel answered.",
+   "caps": "A child | called | Santa, | and an | Air Force | colonel | answered."
+  }
+ ]
+}

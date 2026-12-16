@@ -1,5 +1,5 @@
 {
- "note": "One entry per posted Short. The daily run reads this first (never repeat a topic) and appends to it last.",
+ "note": "One entry per posted Short. The daily run reads this first (never repeat a topic) and appends to it last. pending_youtube = a finished video that could not be posted yet (see its status); post it first when the YouTube/Zapier step works again.",
  "posts": [
   {
    "date": "2026-12-09",
@@ -980,5 +980,49 @@
    "Classmates": "kid1 teal top with red bow; kid2 red top with blue tie (class cameos)",
    "note": "Banana Tales lane in the 3D look reuses Unni, Appooppan and Ammamma; give every story a new plot"
   }
+ },
+ "pending_youtube": {
+  "date": "2026-12-16",
+  "track": "youtube",
+  "lang": "en",
+  "lane": "A",
+  "format": "true-story",
+  "look": "3d",
+  "duration_s": 57.3,
+  "topic": "The wrong number to Santa: in December 1955 a Colorado Springs store's newspaper ad told children to call Santa, but the printed number was the red hotline of Air Force Col. Harry Shoup at the Continental Air Defense Command; a child asked 'Is this Santa Claus?', he played along, put airmen on the phones and gave every caller Santa's location; CONAD became NORAD in 1958 and NORAD Tracks Santa is in its 71st year (live operators on 24 Dec, 1-877-HI-NORAD). Told with a kid, the colonel and airmen as cartoon people; Santa hat pops onto the colonel on 'Santa'; loop back to the opening line.",
+  "hook": "In 1955, a child called Santa, and an Air Force colonel answered.",
+  "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU), Starter plan, eleven_v4; one generation, kit/voice_eleven.py, word timings from the generation (145 of 145 matched)",
+  "characters": 395,
+  "status": "BUILT AND QA'D BUT NOT POSTED. On 2026-12-16 the Zapier connector's sign-in had expired (needs_reconnect), so no YouTube upload was possible. The topic is used: do not make another video on it.",
+  "files": {
+   "video": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-16-santa-wrong-number.mp4",
+   "cover": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-16-santa-wrong-number-cover.jpg",
+   "note": "share copy 1080x1920, 19 MB, cover on the first 2 frames; kept in videos/ on purpose. After posting: git rm both files and move this entry into posts[] with the YouTube id."
+  },
+  "youtube_params": {
+   "title": "A newspaper typo sent kids' Santa calls to a colonel #shorts",
+   "description": "In 1955, a child called Santa, and an Air Force colonel answered.\nThe true story of how a misprinted phone number in a 1955 Colorado Springs newspaper ad sent kids' Santa calls to a military hotline and started the NORAD Tracks Santa tradition.\n#shorts #NORADTracksSanta #Christmas #truestory #history",
+   "tags": [
+    "NORAD Tracks Santa",
+    "Santa Claus",
+    "Christmas",
+    "true story",
+    "1955",
+    "history",
+    "wrong number",
+    "Colonel Harry Shoup"
+   ],
+   "category_id": "27",
+   "privacy_status": "public",
+   "made_for_kids": false,
+   "embeddable": true,
+   "notify_subscribers": true,
+   "default_language": "en",
+   "default_audio_language": "en",
+   "license": "youtube",
+   "thumbnail": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-16-santa-wrong-number-cover.jpg"
+  },
+  "project": "kit/examples/santa-wrong-number (script.json with sources, shots.js)",
+  "timing_note": "Christmas Eve is 24 Dec; the topic is best posted before then."
  }
 }
