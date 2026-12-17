@@ -544,6 +544,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 79,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 79,
+     "instagram_comments": 0
     }
    ],
    "instagram_permalink": "https://www.instagram.com/reel/Dgx0fwPtv61/"
@@ -671,6 +677,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 74,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 74,
+     "instagram_comments": 2
     }
    ]
   },
@@ -787,6 +799,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 34,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 34,
+     "instagram_comments": 0
     }
    ]
   },
@@ -897,6 +915,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 92,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 92,
+     "instagram_comments": 0
     }
    ]
   },
@@ -998,6 +1022,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 50,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 50,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1097,6 +1127,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:47 IST); Zapier cannot read views",
      "instagram_likes": 86,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -1178,7 +1214,14 @@
     "Not used as a reference: atlascloud.ai's Sheru Bhai page cites a third-party report of 9,753,618 views for one AI lion Reel and says a 99.8M claim is not verified"
    ],
    "variety": "opens on a daytime low cat's-eye view of Ammoomma scolding, in a mint Kerala kitchen with a yard chase and a window; earlier posts opened on a monkey in Munnar, a gecko close-up at night, a night sky with a meteor, Tirumala hills, a Dwarka road, Kailasa, a sunburst; structure is blame, bribe, betrayal, vindication (the gecko story was lie-and-expose)",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-17",
+     "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-17",
@@ -1249,12 +1292,11 @@
     "Dino Mukk (Malayalam AI short film, Instagram): 2.1 million organic views per Animationxpress, 28 Mar 2025; pattern taken: one absurd premise told as fact, anchored in a Kerala place"
    ],
    "variety": "opens on a close-up of the king sipping from a gold cup, then Durvasa furious and a fire demon rising (earlier myth Reels opened on Tirumala hills, a Dwarka road, Kailasa, a Vishnu sunburst); new sets: palace hall, Yamuna bank, heaven with Brahma, Shiva and Vishnu; the Sudarshana chakra as a 2D overlay",
-   "posted": false,
-   "status": "MADE BUT NOT POSTED: on 2026-12-17 both Instagram publish_video and Facebook page_video failed twice (and the Instagram new_media read once) with 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons'. Zapier shows both connections as not stale, so they need to be reconnected. The share video and cover stay hosted in videos/ (2026-12-17-ambarisha-sip.mp4 and -cover.jpg) and the caption is saved in pending_instagram_facebook below.",
-   "instagram_media_id": null,
-   "facebook_video_id": null,
-   "stats": [],
-   "stats_note": "No new Instagram likes/comments could be read on 2026-12-17 (the new_media read failed with the same token error); the latest numbers are in the earlier entries."
+   "posted": true,
+   "status": "Posted late on 2026-12-17 (about 23:15 IST) after Goku reconnected the Zapier Instagram (connection 02710442-2022-8113-a0ef-79ea1272019b) and Facebook Pages (027fe940-e565-89d2-9ea3-248ad70931c3) accounts; the first attempts earlier that day failed twice per platform with 'Error validating access token: session invalidated'. Instagram answered 'Video is still processing' once, no duplicate appeared in new_media after 2 minutes, the second call worked.",
+   "instagram_media_id": "18129331690718390",
+   "facebook_video_id": "1218157090778564",
+   "stats": []
   }
  ],
  "look_test": {
@@ -1350,27 +1392,5 @@
    "Classmates": "kid1 teal top with red bow; kid2 red top with blue tie (class cameos)",
    "note": "Banana Tales lane in the 3D look reuses Unni, Appooppan and Ammamma; give every story a new plot"
   }
- },
- "pending_instagram_facebook": {
-  "date": "2026-12-17",
-  "video": "videos/2026-12-17-ambarisha-sip.mp4",
-  "cover": "videos/2026-12-17-ambarisha-sip-cover.jpg",
-  "raw_video_url": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-17-ambarisha-sip.mp4",
-  "instagram": {
-   "selected_api": "InstagramBusinessCLIAPI",
-   "action": "publish_video",
-   "connection_id": "028e14df-8e7c-8b26-8d2d-20c2e2e56262",
-   "instagramPageId": "17841468426629096",
-   "caption": "ഒരു കവിൾ വെള്ളം കുടിച്ചതിന്, മഹർഷി രാജാവിനെ കൊല്ലാൻ നോക്കി!\nഅംബരീഷ രാജാവിന്റെയും ദുർവാസാവ് മഹർഷിയുടെയും ഏകാദശി ഐതിഹ്യം.\nഭാഗവത പുരാണത്തിൽ പറയുന്ന കഥ; ഐതിഹ്യത്തിന് പല പതിപ്പുകളുണ്ട്.\nഡിസംബർ 20-ന് ഏകാദശി.\n\n#malayalam #kerala #ekadashi #ambarisha #durvasa #vishnu #mythology #shorts"
-  },
-  "facebook": {
-   "selected_api": "FacebookV2CLIAPI",
-   "action": "page_video",
-   "connection_id": "0295c680-a09d-8f4b-a29a-f912de022aa0",
-   "page": "1494958823696671",
-   "title": "ഒരു കവിൾ വെള്ളത്തിന്റെ കഥ: അംബരീഷനും ദുർവാസാവും",
-   "description": "ഒരു കവിൾ വെള്ളം കുടിച്ചതിന്, മഹർഷി രാജാവിനെ കൊല്ലാൻ നോക്കി!\nഅംബരീഷ രാജാവിന്റെയും ദുർവാസാവ് മഹർഷിയുടെയും ഏകാദശി ഐതിഹ്യം.\nഭാഗവത പുരാണത്തിൽ പറയുന്ന കഥ; ഐതിഹ്യത്തിന് പല പതിപ്പുകളുണ്ട്.\nഡിസംബർ 20-ന് ഏകാദശി.\n\n#malayalam #kerala #ekadashi #ambarisha #durvasa #vishnu #mythology #shorts"
-  },
-  "note": "Post this once the Instagram and Facebook connections are reconnected, then log the ids in the entry above, git rm the two files in videos/ and delete this object."
  }
 }
