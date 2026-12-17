@@ -1213,6 +1213,48 @@
    "research_gaps": "Google Trends RSS (geo=IN) could not be fetched in this run (WebFetch permission timed out, nobody to approve); Kerala/Malayalam trend and most-viewed-Shorts searches returned only generic pages, so no dated hook and no new pattern evidence beyond the channel's own stats (Malayalam banana-tale 15 Dec: 7.6k views, Malayalam true story and explainer about 10.5k each)",
    "build": "3D Tall Tale look from kit/template-3d-talltale; project 2026-12-17-sunday-antenna, copy in kit/examples/sunday-antenna-banana-tale (script.json, shots.js, toon-with-crop-kasavu-stork.js = two-times toon.js plus a 'stork' legs state: one leg planted, the other folded, S.kick lifts the foot). 24 shots; one Kerala living room (WD.interior, sunset meadow window); live canvas CRT-TV texture with snow/film/title modes; foil sleeve on the antenna appears at the foil line. Software-GL render about 14 min; share copy via the RUNBOOK-3D overlay (cover = first 0.09 s, 23.2 MB). Captions: Malayalam font, one word at a time. Story was first written at 79 words (about 47 s of audio) and extended to 89 words / 725 characters / 50.24 s before the single ElevenLabs generation.",
    "stats": []
+  },
+  {
+   "date": "2026-12-17",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 52.4,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Durvasa = Manikandan (plCCleW96zuIARiGuSeH), Ambarisha = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 6,
+   "characters": 661,
+   "credits_used": 331,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run; project 2026-12-17-ambarisha-sip",
+   "topic": "Ambarisha and Durvasa, the one sip of water (Bhagavata Purana 9.4-9.5): King Ambarisha, a Vishnu devotee keeping the Ekadashi fast, takes a single sip of water to hold his vow while the guest sage Durvasa is late from his bath; Durvasa, furious, creates a fire demon from a lock of hair; Vishnu's Sudarshana chakra burns it and chases the sage; Brahma and Shiva cannot save him, Vishnu tells him to ask the king's forgiveness; Ambarisha calms the chakra and forgives him",
+   "hook": "ഒരു കവിൾ വെള്ളം കുടിച്ചതിന്, മഹർഷി രാജാവിനെ കൊല്ലാൻ നോക്കി!",
+   "cover_text": "ഒരു കവിൾ വെള്ളം / വധശ്രമം!",
+   "timely": "Ekadashi on Sun 20 Dec 2026 (Gita Jayanti / Mokshada Ekadashi per Prokerala and Drik Malayalam calendar; Dhanu masam began 15 Dec); the Ambarisha tale is the classic Ekadashi-vow legend",
+   "candidate_hooks": [
+    "ഒരു കവിൾ വെള്ളം കുടിച്ചതിന്, മഹർഷി രാജാവിനെ കൊല്ലാൻ നോക്കി!",
+    "ഒരു മഹർഷി വിട്ട ഭൂതത്തെ തോൽപ്പിച്ചത് ക്ഷമയാണ്!",
+    "ഏകാദശി വ്രതം ഒരു കവിൾ വെള്ളം കൊണ്ട് രക്ഷിച്ച രാജാവ്!"
+   ],
+   "sources": [
+    "Srimad Bhagavatam 9.4 and 9.5 (Vedabase)",
+    "Wikipedia: Ambarisha (Bhagavata version beats)",
+    "jkyog.org retelling (same beats)",
+    "Hindutone story page (same beats)",
+    "Prokerala / Drik Malayalam calendar (Ekadashi on 20 Dec); the tale has several versions: details that differ between retellings (the king waiting a year, feeding the sage first) were left out and the caption says the legend has several versions"
+   ],
+   "research_gaps": "Google Trends India RSS fetch only returned a stale cached copy dated 2026-10-26 (first attempt refused), so it was not used as today's trends. A hindutone page gave Wed 30 Dec for a Vaikuntha Ekadashi variant that conflicts with 20 Dec, so the caption says only 'Dec 20 Ekadashi'. Ayyappa/Sabarimala avoided (contested). Only two of the three viral reference candidates qualified as million-view examples.",
+   "references": [
+    "Kerala Police AI crow reel (Instagram): 'over one million' views per Onmanorama, 6 Aug 2026; pattern taken: familiar local hook, funny setup, surprise payoff",
+    "Dino Mukk (Malayalam AI short film, Instagram): 2.1 million organic views per Animationxpress, 28 Mar 2025; pattern taken: one absurd premise told as fact, anchored in a Kerala place"
+   ],
+   "variety": "opens on a close-up of the king sipping from a gold cup, then Durvasa furious and a fire demon rising (earlier myth Reels opened on Tirumala hills, a Dwarka road, Kailasa, a Vishnu sunburst); new sets: palace hall, Yamuna bank, heaven with Brahma, Shiva and Vishnu; the Sudarshana chakra as a 2D overlay",
+   "posted": false,
+   "status": "MADE BUT NOT POSTED: on 2026-12-17 both Instagram publish_video and Facebook page_video failed twice (and the Instagram new_media read once) with 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons'. Zapier shows both connections as not stale, so they need to be reconnected. The share video and cover stay hosted in videos/ (2026-12-17-ambarisha-sip.mp4 and -cover.jpg) and the caption is saved in pending_instagram_facebook below.",
+   "instagram_media_id": null,
+   "facebook_video_id": null,
+   "stats": [],
+   "stats_note": "No new Instagram likes/comments could be read on 2026-12-17 (the new_media read failed with the same token error); the latest numbers are in the earlier entries."
   }
  ],
  "look_test": {
@@ -1273,7 +1315,12 @@
    "Periyalvar (2026-12-15)": "old priest, white hair and moustache with a white fringe beard, kudumi, Vaishnava namam, white dhoti with red hem, tulasi-bead necklace; no character voice (narrator speaks)",
    "Perumal / Vishnu (2026-12-15)": "blue skin, tall gold kiritam, namam, gold jewels, armbands and earrings, yellow dhoti, pink blush; voice Jijo gdIFXQafoBmNgijqNJbX",
    "Tulasi (2026-12-15)": "tulasi plant in a brick base with a niche lamp, bushy green leaves and purple flower spikes",
-   "code (2026-12-15)": "project 2026-12-15-andal-garland: src/core/myth.js patched (MYTH_LOOKS goda, periyalvar, perumal; look flags bun, kudumi, beard, jasmine, tulasi, mustCol; state flag wear for the worn garland; MYTH_PROPS.garlandHang; drawTulasi()) (work folder, not in kit/)"
+   "code (2026-12-15)": "project 2026-12-15-andal-garland: src/core/myth.js patched (MYTH_LOOKS goda, periyalvar, perumal; look flags bun, kudumi, beard, jasmine, tulasi, mustCol; state flag wear for the worn garland; MYTH_PROPS.garlandHang; drawTulasi()) (work folder, not in kit/)",
+   "Ambarisha (2026-12-17)": "king, warm brown skin, gold royal crown with red jewel, mustache, red sash with bead garlands, cream dhoti with red hem; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "Durvasa (2026-12-17)": "sage, brown skin, dark hair bun (jata) with gold band, long white beard, rudraksha beads, saffron dhoti and gold sash; angry mood in rage scenes; voice Manikandan plCCleW96zuIARiGuSeH",
+   "Kritya, the fire demon (2026-12-17)": "original design: red-purple chibi demon with flame hair, white horns, fangs, yellow slit eyes and a trident (drawKritya in the project myth.js); no voice",
+   "Vishnu / Brahma / Shiva (2026-12-17)": "Vishnu = blue Balaji-style deity with the Sudarshana chakra as a spiked gold disc overlay; Brahma = golden skin, kiritam, white beard; Shiva = pale blue skin, jata with crescent moon, third eye, rudraksha; no voices (narrator speaks)",
+   "code (2026-12-17)": "project 2026-12-17-ambarisha-sip: src/core/myth.js patched (MYTH_LOOKS ambarisha, durvasa, vishnu, brahma, shiva; look flags rudraksha, thirdEye, beard, jata, moon; MYTH_PROPS cup, staff; drawKritya()); custom sets palace, Yamuna bank, heaven in src/shots.js (work folder, not in kit/)"
   },
   "instagram-facebook-3d": {
    "look": "3d",
@@ -1303,5 +1350,27 @@
    "Classmates": "kid1 teal top with red bow; kid2 red top with blue tie (class cameos)",
    "note": "Banana Tales lane in the 3D look reuses Unni, Appooppan and Ammamma; give every story a new plot"
   }
+ },
+ "pending_instagram_facebook": {
+  "date": "2026-12-17",
+  "video": "videos/2026-12-17-ambarisha-sip.mp4",
+  "cover": "videos/2026-12-17-ambarisha-sip-cover.jpg",
+  "raw_video_url": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-17-ambarisha-sip.mp4",
+  "instagram": {
+   "selected_api": "InstagramBusinessCLIAPI",
+   "action": "publish_video",
+   "connection_id": "028e14df-8e7c-8b26-8d2d-20c2e2e56262",
+   "instagramPageId": "17841468426629096",
+   "caption": "ഒരു കവിൾ വെള്ളം കുടിച്ചതിന്, മഹർഷി രാജാവിനെ കൊല്ലാൻ നോക്കി!\nഅംബരീഷ രാജാവിന്റെയും ദുർവാസാവ് മഹർഷിയുടെയും ഏകാദശി ഐതിഹ്യം.\nഭാഗവത പുരാണത്തിൽ പറയുന്ന കഥ; ഐതിഹ്യത്തിന് പല പതിപ്പുകളുണ്ട്.\nഡിസംബർ 20-ന് ഏകാദശി.\n\n#malayalam #kerala #ekadashi #ambarisha #durvasa #vishnu #mythology #shorts"
+  },
+  "facebook": {
+   "selected_api": "FacebookV2CLIAPI",
+   "action": "page_video",
+   "connection_id": "0295c680-a09d-8f4b-a29a-f912de022aa0",
+   "page": "1494958823696671",
+   "title": "ഒരു കവിൾ വെള്ളത്തിന്റെ കഥ: അംബരീഷനും ദുർവാസാവും",
+   "description": "ഒരു കവിൾ വെള്ളം കുടിച്ചതിന്, മഹർഷി രാജാവിനെ കൊല്ലാൻ നോക്കി!\nഅംബരീഷ രാജാവിന്റെയും ദുർവാസാവ് മഹർഷിയുടെയും ഏകാദശി ഐതിഹ്യം.\nഭാഗവത പുരാണത്തിൽ പറയുന്ന കഥ; ഐതിഹ്യത്തിന് പല പതിപ്പുകളുണ്ട്.\nഡിസംബർ 20-ന് ഏകാദശി.\n\n#malayalam #kerala #ekadashi #ambarisha #durvasa #vishnu #mythology #shorts"
+  },
+  "note": "Post this once the Instagram and Facebook connections are reconnected, then log the ids in the entry above, git rm the two files in videos/ and delete this object."
  }
 }
