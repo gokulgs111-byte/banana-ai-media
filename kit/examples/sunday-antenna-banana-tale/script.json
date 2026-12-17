@@ -1,0 +1,71 @@
+{
+ "title": "ഒറ്റക്കാലിൽ ഞായറാഴ്ച സിനിമ (Sunday movie on one leg)",
+ "voice": "elevenlabs-sandhosh",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bounce",
+ "hook": "ഞായറാഴ്ച സിനിമ തെളിയണമെങ്കിൽ, അപ്പൂപ്പൻ ഒറ്റക്കാലിൽ നിൽക്കണമായിരുന്നു!",
+ "cover": {
+  "text": "ഒറ്റക്കാലിൽ|സിനിമ!"
+ },
+ "sources": [
+  "Original fictional micro-story (Banana Tales lane B): characters and plot invented for this channel.",
+  "Premise check, touching or standing near an indoor TV or radio antenna can change reception because the human body acts as part of the antenna: Scientific American, 'Why does moving your hand ...' (reception changes when a hand moves near an antenna); The Naked Scientists, 'Am I a human TV antenna?'",
+  "Cultural premise: indoor 'rabbit ear' and window antennas, and wrapping aluminium foil on an antenna as a home fix for snowy analogue pictures, are well-known memories of the analogue TV era (Straight Dope boards, 'Why did early TV antennas need so many low-tech modifications?').",
+  "No dated hook was found for today: the Google Trends RSS could not be fetched (WebFetch permission timed out) and Kerala trending searches returned only generic news; evergreen 90s-nostalgia topic, Sunday-movie memory."
+ ],
+ "lines": [
+  {
+   "text": "ഞായറാഴ്ച സിനിമ തെളിയണമെങ്കിൽ, അപ്പൂപ്പൻ ഒറ്റക്കാലിൽ നിൽക്കണമായിരുന്നു!"
+  },
+  {
+   "text": "ഉണ്ണിയുടെ വീട്ടിൽ പടം തുടങ്ങി."
+  },
+  {
+   "text": "പക്ഷേ ടിവിയിൽ മുഴുവൻ മഴ!"
+  },
+  {
+   "text": "അപ്പൂപ്പൻ ആന്റിനയിൽ തൊട്ടു, പടം തെളിഞ്ഞു!"
+  },
+  {
+   "text": "രണ്ടു കാലും നിലത്തു വെച്ചാൽ, മഴ."
+  },
+  {
+   "text": "ഒരു കാൽ പൊക്കിയാൽ, പടം!"
+  },
+  {
+   "text": "അങ്ങനെ രണ്ടു മണിക്കൂർ, അപ്പൂപ്പൻ ഒറ്റക്കാലിൽ!"
+  },
+  {
+   "text": "അമ്മൂമ്മ ചായ കൊടുത്തു, അപ്പൂപ്പൻ ഒറ്റക്കാലിൽ കുടിച്ചു."
+  },
+  {
+   "text": "അയൽക്കാരും വന്നു, എല്ലാവരും സിനിമ കണ്ടു."
+  },
+  {
+   "text": "അപ്പൂപ്പൻ മാത്രം ജനലിലേക്ക് നോക്കി നിന്നു!"
+  },
+  {
+   "text": "ഉണ്ണി ചോദിച്ചു, അപ്പൂപ്പാ, കാൽ വേദനിക്കുന്നില്ലേ?"
+  },
+  {
+   "text": "അപ്പൂപ്പൻ പറഞ്ഞു, പടത്തിന് വേണ്ടി സഹിക്കും!"
+  },
+  {
+   "text": "പിറ്റേ ഞായറാഴ്ച ഉണ്ണി ആന്റിനയിൽ ഒരു ഫോയിൽ ചുറ്റി."
+  },
+  {
+   "text": "പടം തെളിഞ്ഞു, ആരും കാൽ പൊക്കാതെ!"
+  },
+  {
+   "text": "അപ്പൂപ്പൻ ചോദിച്ചു, അപ്പോൾ ഇത്രയും നാൾ?"
+  },
+  {
+   "text": "അമ്മൂമ്മ പറഞ്ഞു, ഞാൻ അന്നേ പറഞ്ഞതല്ലേ!"
+  },
+  {
+   "text": "എങ്കിലും ഇന്നും പടം തുടങ്ങിയാൽ, അപ്പൂപ്പൻ ഒരു കാൽ പൊക്കും!"
+  }
+ ]
+}
