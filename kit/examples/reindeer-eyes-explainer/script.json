@@ -1,0 +1,30 @@
+{
+  "title": "Why Reindeer Eyes Turn Blue In Winter",
+  "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU)",
+  "speed": 1.0,
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bed",
+  "hook": "A reindeer's eyes turn blue every winter.",
+  "cover": { "t": 1.2, "text": "BLUE EYES|IN WINTER" },
+  "sources": [
+    "The Royal Society news release, 'Arctic reindeer have clever adaptation to see through dark winters' (Oct 2013; study by Stokkan et al., Proceedings of the Royal Society B, UCL and University of Tromso, lead Prof. Glen Jeffery): the tapetum lucidum, the reflective layer behind the retina, is golden in summer and deep blue after the winter sunset in reindeer in Tromso, Norway; blue reflects less light out of the eye and scatters more light through the photoreceptors, raising sensitivity in the limited winter light; the team's hypothesis is that wide-open winter pupils raise eye pressure, which squeezes the tapetum and reduces the spacing between collagen fibres, so shorter bluer wavelengths are reflected; 'the first time a colour change of this kind has been shown in mammals'; the sun is below the horizon from late November until late January",
+    "UCL News / The Conversation, Dr Robert Fosbury (UCL Ophthalmology), 'How reindeer eyes transform in winter to give them twilight vision' (5 Jul 2022): reindeer tapetum reflects gold-turquoise in summer and deep blue in winter, structural colour from hexagonally packed collagen fibres; a tapetum gives a brighter but slightly fuzzier image, which helps in dim light where motion and contrast matter more than sharpness; polar winter twilight can last more than a third of the day; the author thinks a pressure change in the eye triggers the switch",
+    "Pubmed 24174115, Stokkan K-A, Folkow L, Dukes J, Neveu M, Hogg C, Siefken S, Dakin SC, Jeffery G, 'Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer', Proc R Soc B 280 (2013); also covered by National Geographic, Science News, NBC News and the Christian Science Monitor in Oct 2013",
+    "Timeliness: Christmas week; the winter solstice is Mon 21 Dec 2026 (PopSci December 2026 skygazing guide)"
+  ],
+  "lines": [
+    { "text": "A reindeer's eyes turn blue every winter.", "caps": "A reindeer's | eyes | turn blue | every winter." },
+    { "text": "In summer, their eyes glow gold, like a cat's." },
+    { "text": "Then, in the far north, the Sun stays below the horizon for weeks." },
+    { "text": "Even noon is only a dim, blue twilight." },
+    { "text": "So a reindeer's pupils open wide, to catch every bit of light." },
+    { "text": "Scientists think that squeezes a mirror at the back of the eye," },
+    { "text": "packing its tiny fibres closer, and the gold turns deep blue." },
+    { "text": "Blue makes the eye more sensitive to dim light." },
+    { "text": "The picture gets fuzzier, but in the dark, movement beats detail." },
+    { "text": "And Christmas falls in that darkest stretch." },
+    { "text": "So yes, a reindeer's eyes really do turn blue every winter.", "gap": 0.3 }
+  ]
+}
