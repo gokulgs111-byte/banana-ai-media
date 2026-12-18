@@ -732,6 +732,12 @@
      "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
      "instagram_likes": 74,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 74,
+     "instagram_comments": 2
     }
    ]
   },
@@ -861,6 +867,12 @@
      "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
      "instagram_likes": 34,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 34,
+     "instagram_comments": 0
     }
    ]
   },
@@ -984,6 +996,12 @@
      "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
      "instagram_likes": 92,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 92,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1098,6 +1116,12 @@
      "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
      "instagram_likes": 50,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 50,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1210,6 +1234,12 @@
      "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -1304,6 +1334,12 @@
      "note": "likes/comments only from Instagram new_media read (about 23:15 IST); Zapier cannot read views",
      "instagram_likes": 19,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1388,7 +1424,14 @@
    "status": "Posted late on 2026-12-17 (about 23:15 IST) after Goku reconnected the Zapier Instagram (connection 02710442-2022-8113-a0ef-79ea1272019b) and Facebook Pages (027fe940-e565-89d2-9ea3-248ad70931c3) accounts; the first attempts earlier that day failed twice per platform with 'Error validating access token: session invalidated'. Instagram answered 'Video is still processing' once, no duplicate appeared in new_media after 2 minutes, the second call worked.",
    "instagram_media_id": "18129331690718390",
    "facebook_video_id": "1218157090778564",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-18",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-18",
@@ -1431,6 +1474,43 @@
      "note": "about 12:32 UTC / 18:02 IST, 11 minutes after upload; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 51.66,
+   "voice": "elevenlabs",
+   "generations": 1,
+   "characters": 710,
+   "credits_used": 355,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala house and yard), scheduled daily run; project 2026-12-18-cake-dog",
+   "topic": "Ammachi's first Christmas cake comes out as hard as a rock (the knife bends, the hammer flies off) and ends up as the door stopper; Kalu, the street dog, steals it at night, bites, licks and buries it all night without a crumb falling, then brings it back to the doorstep with tooth marks; Ammachi laughs; next day a soft cake, Kalu eats the first slice in one gulp and becomes the family's chef-hatted official taster ('pass!' stamp); loop back to the hook with the rock cake as door stopper. Original fiction, caption says it is a made-up story.",
+   "hook": "അമ്മച്ചിയുടെ ക്രിസ്മസ് കേക്ക്, നായ പോലും തിരിച്ചുകൊണ്ടുവന്നു!",
+   "cover_text": "കേക്ക് തിരിച്ചുതന്ന / നായ!",
+   "timely": "Kerala Christmas season: cake baking week before Christmas (dated hook from WebSearch: Kerala Christmas cake / plum cake season)",
+   "candidate_hooks": [
+    "അമ്മച്ചിയുടെ ക്രിസ്മസ് കേക്ക്, നായ പോലും തിരിച്ചുകൊണ്ടുവന്നു!",
+    "ക്രിസ്മസ് കേക്ക് മോഷ്ടിച്ച നായ, രാത്രി അത് തിരിച്ചുവച്ചു!",
+    "കേക്കിന് കല്ലിനേക്കാൾ കട്ടി! ആരു തിന്നും?"
+   ],
+   "sources": [
+    "Original fiction (no myth or fact claims); research notes only for the Kerala Christmas-cake season hook"
+   ],
+   "research_gaps": "Google Trends India RSS via WebFetch returned a stale copy dated 2026-10-26 (Spanish football items), so it was not used as today's trends; the dated hook came from WebSearch. vuela.ai page gave only a channel total, so it was not counted as a million-view reference.",
+   "references": [
+    "Dino Mukk (Malayalam AI short film, Instagram reel): 'recently surpassing 2.2 million organic views' per Filmibeat (page text, not the reel page); pattern taken: straight-faced Kerala-specific absurd premise told in Malayalam",
+    "Kerala Police AI crow reel (Instagram @kerala_police): 'viewed over one million times' per Onmanorama, 6 Aug 2026 (no exact figure shown); pattern taken: an animal doing a reckless human thing, the joke lands at the end",
+    "AI ginger-cat underdog drama (RedNote, 59 s; SCMP page inconsistent: headline '100 million', body 'almost 150 million' views); pattern taken: underdog mocked first, reversal payoff at the end"
+   ],
+   "variety": "opens on a close-up of Kalu the dog trotting with a tooth-marked rock cake (earlier animal Reels opened on a kitchen, a coop and a study room); new animal (street dog), new set (porch yard day and night, kitchen), twist = the dog returns the stolen cake and becomes the family taster",
+   "posted": true,
+   "status": "Posted about 19:55 IST on 2026-12-18 with connections 02710442-2022-8113-a0ef-79ea1272019b (Instagram) and 027fe940-e565-89d2-9ea3-248ad70931c3 (Facebook). Facebook accepted at once; Instagram answered 'Video is still processing' once, no duplicate appeared in new_media after 2 minutes, the second call worked.",
+   "instagram_media_id": "18126057289983633",
+   "facebook_video_id": "1836135567664372",
+   "stats": []
   }
  ],
  "look_test": {
@@ -1514,7 +1594,12 @@
    "code_rooster": "project 2026-12-14-rooster-ulka (work folder, not in kit/): src/core/rooster.js (drawRooster, makeRooster) + src/core/village.js (Kerala night-village set with coop, star lanterns, time-of-day presets) + shots.js (23 shots)",
    "Mittu": "fat-by-the-end orange tabby cat, cream belly, big round eyes, pink nose; moods neutral/smug/sly/happy/shock/angry/worried/sad/sleep/yowl/hungry; crown pops on at the end (2026-12-16; code: project 2026-12-16-mittu-fish, src/core/cat.js drawCat + Cat class, work folder not in kit/)",
    "Ammoomma (2026-12-16)": "grandmother: pink body with cream apron, grey bun, glasses, blush (same person as Ammachi, the script says Ammoomma)",
-   "Appooppan (2026-12-16 look)": "striped shirt (tan with brown stripes), white scarf, glasses, grey moustache, bald; same character as the earlier Appooppan"
+   "Appooppan (2026-12-16 look)": "striped shirt (tan with brown stripes), white scarf, glasses, grey moustache, bald; same character as the earlier Appooppan",
+   "look (2026-12-18)": "3d; project 2026-12-18-cake-dog (work folder, not in kit/): src/core/pet.js (drawDog, Pet class, makeCake, kitchenTable, oven, nightify) + shots.js (29 shots)",
+   "Kalu": "street dog: fur #D99A52 with brown patches, cream chest, red kerchief, floppy ears; chef's hat (toque) in the last scenes",
+   "Ammachi (2026-12-18 look)": "grandmother: pink apron, grey bun, glasses, blush (same person as Ammachi/Ammoomma)",
+   "Appooppan (2026-12-18 look)": "check shirt, flat cap, glasses, moustache",
+   "Appu (2026-12-18 look)": "small boy: red beanie, yellow top, on a 0.45 m stool in the kitchen"
   },
   "3d-banana-tales": {
    "look": "3d",
