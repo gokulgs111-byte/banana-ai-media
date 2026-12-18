@@ -1422,7 +1422,15 @@
     "Timeliness: Christmas week; the winter solstice is Mon 21 Dec 2026 (PopSci December 2026 skygazing guide)"
    ],
    "research_gaps": "Trends RSS gave a stale copy; Shorts pattern came from a vidIQ hooks article only (visual plus text plus spoken hook in the first second, one idea, loop ending). The tapetum mechanism is worded as 'Scientists think' because it is the leading explanation from the 2013 UCL / Tromso study, not a settled fact",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-18",
+     "youtube_views": 84,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:32 UTC / 18:02 IST, 11 minutes after upload; views via YouTube API videos.statistics (Zapier raw GET)"
+    }
+   ]
   }
  ],
  "look_test": {
