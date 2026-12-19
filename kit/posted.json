@@ -1065,6 +1065,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 92,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-19",
+     "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
+     "instagram_likes": 92,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1192,6 +1198,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 50,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-19",
+     "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
+     "instagram_likes": 50,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1317,6 +1329,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-19",
+     "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -1424,6 +1442,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 19,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-19",
+     "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1521,6 +1545,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-19",
+     "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1608,7 +1638,14 @@
    "status": "Posted about 19:55 IST on 2026-12-18 with connections 02710442-2022-8113-a0ef-79ea1272019b (Instagram) and 027fe940-e565-89d2-9ea3-248ad70931c3 (Facebook). Facebook accepted at once; Instagram answered 'Video is still processing' once, no duplicate appeared in new_media after 2 minutes, the second call worked.",
    "instagram_media_id": "18126057289983633",
    "facebook_video_id": "1836135567664372",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-19",
+     "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-19",
@@ -1655,6 +1692,47 @@
      "note": "about 12:42 UTC / 18:12 IST, about a minute after upload (uploadStatus 'uploaded', still processing)"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 56.9,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Queen = Namitha (YC7kIECPG5vM2RiP22Rd), Manikandan = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 6,
+   "characters": 762,
+   "credits_used": 382,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run; project 2026-12-19-ayyappa-tiger-milk",
+   "topic": "Ayyappa legend, the tiger's milk (Kerala Tourism, London Ayyappan Temple, Wikipedia, Onmanorama): King Rajasekhara of Pandalam finds an infant with a golden bell on his neck by the Pampa and names him Manikandan; a scheming minister has the queen feign illness, the physician says only tigress milk can cure her; Manikandan goes alone into the forest and returns riding a tigress with tigers around him; the king bows in remorse and Manikandan asks him to build a temple at Sabarimala; devotees still call 'Swamiye Saranam Ayyappa'. Avoided: Mahishi, Vavar, the arrow, the women-entry controversy.",
+   "hook": "പുലിപ്പാൽ തേടിപ്പോയ ഒരു കുട്ടി, തിരിച്ചുവന്നത് പുലിപ്പുറത്ത്!",
+   "cover_text": "പുലിപ്പുറത്ത് / മണികണ്ഠൻ!",
+   "candidate_hooks": [
+    "പുലിപ്പാൽ തേടിപ്പോയ ഒരു കുട്ടി, തിരിച്ചുവന്നത് പുലിപ്പുറത്ത്!",
+    "കഴുത്തിൽ പൊൻമണിയുള്ള ഒരു കുഞ്ഞ്… രാജാവ് പമ്പയുടെ തീരത്ത് കണ്ടെത്തി",
+    "പുലിപ്പാൽ കിട്ടുമോ? ഒരു കുട്ടി കാട്ടിൽ പോയി"
+   ],
+   "timely": "Sabarimala Mandala season (began Vrischikam 1 = 17 Nov 2026; the caption names the season, not a date because the Mandala Pooja date was only 'expected' in non-official sources)",
+   "variety": "opens on the little boy walking away into a dusk jungle seen from behind (earlier myth Reels opened on Tirumala hills, a Dwarka road, Kailasa, a Vishnu sunburst, a king sipping a cup); new original tiger cut-out (drawTiger in the project src/core/ayy.js), new sets: Pampa river bank, palace hall, dark jungle, Sabarimala gopuram; three voices narrator + queen + Manikandan",
+   "sources": [
+    "Kerala Tourism, Sabarimala mythology",
+    "London Ayyappan Temple, The Sacred Story",
+    "Wikipedia, Ayyappan",
+    "Onmanorama, Pandalam royals and Ayyappa myths (the legend has several versions; the caption says so)"
+   ],
+   "references": [
+    "Kerala Police AI crow reel (Instagram): 'viewed over one million times' per Onmanorama, 6 Aug 2026; pattern taken: a funny animal in a Kerala setting with a one-line moral",
+    "Dino Mukk (Malayalam AI satirical documentary, Instagram): 'surpassing 2.2 million organic views' per FilmiBeat 2025; pattern taken: an absurd premise told deadpan in a real Kerala place",
+    "Chinese AI pet drama, ginger cat, 59 s (Facebook/short video): 'almost 150 million views' in the SCMP article body (headline says 100 million); pattern taken: underdog mocked, then a reversal payoff"
+   ],
+   "research_gaps": "Google Trends India RSS showed only cricket and national items, nothing Kerala-specific; no million-view AI mythology reel with a view count shown on the page itself was found, so the three references above are animal/story reels read from news articles, not from the reel pages. Ayyappa was avoided on 2026-12-17 as contested (women-entry issue); today's script tells only the childhood legend with no politics.",
+   "instagram_media_id": "18029021900924528",
+   "facebook_video_id": "1830357064850075",
+   "stats": [],
+   "posted": true,
+   "status": "Posted 2026-12-19 about 19:57 IST. Instagram answered 'Video is still processing' on the first call; new_media showed no new post after about 2 minutes, the second call worked. Facebook accepted at the first call. One ElevenLabs generation per block (6 blocks); block 5 showed the platform's own 'concurrency limit, retrying' message and finished, charged once."
   }
  ],
  "look_test": {
@@ -1723,7 +1801,14 @@
    "Durvasa (2026-12-17)": "sage, brown skin, dark hair bun (jata) with gold band, long white beard, rudraksha beads, saffron dhoti and gold sash; angry mood in rage scenes; voice Manikandan plCCleW96zuIARiGuSeH",
    "Kritya, the fire demon (2026-12-17)": "original design: red-purple chibi demon with flame hair, white horns, fangs, yellow slit eyes and a trident (drawKritya in the project myth.js); no voice",
    "Vishnu / Brahma / Shiva (2026-12-17)": "Vishnu = blue Balaji-style deity with the Sudarshana chakra as a spiked gold disc overlay; Brahma = golden skin, kiritam, white beard; Shiva = pale blue skin, jata with crescent moon, third eye, rudraksha; no voices (narrator speaks)",
-   "code (2026-12-17)": "project 2026-12-17-ambarisha-sip: src/core/myth.js patched (MYTH_LOOKS ambarisha, durvasa, vishnu, brahma, shiva; look flags rudraksha, thirdEye, beard, jata, moon; MYTH_PROPS cup, staff; drawKritya()); custom sets palace, Yamuna bank, heaven in src/shots.js (work folder, not in kit/)"
+   "code (2026-12-17)": "project 2026-12-17-ambarisha-sip: src/core/myth.js patched (MYTH_LOOKS ambarisha, durvasa, vishnu, brahma, shiva; look flags rudraksha, thirdEye, beard, jata, moon; MYTH_PROPS cup, staff; drawKritya()); custom sets palace, Yamuna bank, heaven in src/shots.js (work folder, not in kit/)",
+   "Manikandan / Ayyappan (2026-12-19)": "blue skin, tall gold kiritam, golden bell on a thread at the neck (look flag bell), yellow dhoti, gold jewels; as a baby in a cloth and as a small boy in a yellow dhoti; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "King Rajasekhara of Pandalam (2026-12-19)": "warm brown skin, gold royal crown, cream dhoti with red hem, bead garlands, tears when sad; no own voice (narrator)",
+   "Queen of Pandalam (2026-12-19)": "purple sari with gold diamonds, red bindi, gold crown with red jewel, jewellery; feigns illness lying down; voice Namitha YC7kIECPG5vM2RiP22Rd",
+   "Minister (2026-12-19)": "dark skin, red turban, thick moustache, grey striped dhoti, arms crossed, sly half-closed eyes; no voice",
+   "Tiger / tigress (2026-12-19)": "original flat orange cut-out tiger with ink outline, black stripes, cream belly, front-facing cute head; moods neutral/happy/angry/roar; the tigress carries the boy seated behind her body (drawTiger in the project src/core/ayy.js)",
+   "Devotees (2026-12-19)": "five bald and topknot figures in black shirts and yellow dhotis seen from behind; no voice",
+   "code (2026-12-19)": "project 2026-12-19-ayyappa-tiger-milk: src/core/myth.js patched (look flag bell), new src/core/ayy.js (drawTiger), src/core/mythworld.js appended (riverSet, jungleSet, palaceSet) (work folder, not in kit/)"
   },
   "instagram-facebook-3d": {
    "look": "3d",
