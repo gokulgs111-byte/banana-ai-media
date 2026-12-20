@@ -1274,6 +1274,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
      "instagram_likes": 50,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-20",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 50,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1412,6 +1418,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-20",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -1532,6 +1544,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
      "instagram_likes": 19,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-20",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1642,6 +1660,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-20",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 37,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1742,6 +1766,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:55 IST); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-20",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1835,7 +1865,14 @@
    "research_gaps": "Google Trends India RSS showed only cricket and national items, nothing Kerala-specific; no million-view AI mythology reel with a view count shown on the page itself was found, so the three references above are animal/story reels read from news articles, not from the reel pages. Ayyappa was avoided on 2026-12-17 as contested (women-entry issue); today's script tells only the childhood legend with no politics.",
    "instagram_media_id": "18029021900924528",
    "facebook_video_id": "1830357064850075",
-   "stats": [],
+   "stats": [
+    {
+     "checked": "2026-12-20",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
+    }
+   ],
    "posted": true,
    "status": "Posted 2026-12-19 about 19:57 IST. Instagram answered 'Video is still processing' on the first call; new_media showed no new post after about 2 minutes, the second call worked. Facebook accepted at the first call. One ElevenLabs generation per block (6 blocks); block 5 showed the platform's own 'concurrency limit, retrying' message and finished, charged once."
   },
@@ -1884,6 +1921,44 @@
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 48.3,
+   "voice": "elevenlabs",
+   "generations": 1,
+   "characters": 702,
+   "credits_used": 351,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Christmas stage, classroom and Kerala village), scheduled daily run; project 2026-12-20-duck-attendance",
+   "topic": "Meenu's home duck Kwakku sneaks into her school bag; at roll call the bag answers 'quack', the teacher laughs and adds him to the register as no. 41; he never misses a day, even walks to school alone when Meenu is on leave; at the Christmas celebration the headmaster (Santa cap) gives him the full-attendance certificate; Meenu is embarrassed and Kwakku gives her an egg; next day the Christmas holiday starts but nobody told him, so he stands at the locked gate at 8 AM saying 'present!'; loop back to the hook. Original fiction, caption says it is a made-up story.",
+   "hook": "സ്കൂളിൽ ഫുൾ അറ്റൻഡൻസ് കിട്ടിയത്, ഒരു താറാവിന്!",
+   "cover_text": "ഫുൾ അറ്റൻഡൻസ് / താറാവിന്!",
+   "timely": "Kerala school Christmas celebrations (18 Dec) and Christmas vacation 18-27 Dec, schools reopen 28 Dec 2026 (pw.live and xylemlearning.com 'Kerala Christmas exam timetable 2026' agree)",
+   "candidate_hooks": [
+    "സ്കൂളിൽ ഫുൾ അറ്റൻഡൻസ് കിട്ടിയത്, ഒരു താറാവിന്!",
+    "ക്രിസ്മസ് അവധിയായത് അവനോട് ആരും പറഞ്ഞില്ല!",
+    "ഒരു ദിവസം പോലും സ്കൂൾ മുടക്കാത്ത കുട്ടി, ഒരു താറാവാണ്!"
+   ],
+   "sources": [
+    "Original fiction (no myth or fact claims); research only for the Kerala school Christmas calendar hook"
+   ],
+   "research_gaps": "Google Trends India RSS could not be read (WebFetch was refused twice, PROVENANCE_REQUIRED), so today's trends were not used; Kerala trend searches gave only generic news. The dated hook is a holiday-week hook, not breaking news. All three view counts below were read from news article text, not from the reel pages themselves.",
+   "references": [
+    "Kerala Police AI crow reel (Instagram): 'viewed over one million times' per Onmanorama, 6 Aug 2026 (no exact figure shown); pattern taken: a funny animal doing a human thing in a Kerala setting, the joke lands at the end",
+    "AI macaw-and-cake TikTok clip: 'over 91 million views and 2 million comments' per an AOL article; pattern taken: the animal's reaction is the hook and the last beat surprises",
+    "AI cat-instruments clip: 'more than six million views' on X (TikTok origin) per The Daily Guardian (no exact figure); pattern taken: one animal with an annoyed human witness"
+   ],
+   "variety": "opens on a cold-open Christmas stage with the headmaster in a Santa cap and the duck holding a certificate (earlier animal Reels opened on a kitchen, a coop, a study room and a dog with a rock cake); new animal (duck), new sets (stage, classroom, village road and school gate), new shape: stowaway then routine, then outdoes the human, then locked gate on the holiday",
+   "cast_note": "see cast['instagram-facebook-3d'] Kwakku, Meenu (school), Teacher, Headmaster, classmates",
+   "posted": true,
+   "status": "Posted about 20:15 IST on 2026-12-20 with connections 02710442-2022-8113-a0ef-79ea1272019b (Instagram) and 027fe940-e565-89d2-9ea3-248ad70931c3 (Facebook). Facebook accepted at once; Instagram answered 'Video is still processing' once, no duplicate appeared in new_media after 2 minutes, the second call worked.",
+   "instagram_media_id": "18120521171147844",
+   "facebook_video_id": "29905403442478289",
+   "stats": []
   }
  ],
  "look_test": {
@@ -1982,7 +2057,13 @@
    "Kalu": "street dog: fur #D99A52 with brown patches, cream chest, red kerchief, floppy ears; chef's hat (toque) in the last scenes",
    "Ammachi (2026-12-18 look)": "grandmother: pink apron, grey bun, glasses, blush (same person as Ammachi/Ammoomma)",
    "Appooppan (2026-12-18 look)": "check shirt, flat cap, glasses, moustache",
-   "Appu (2026-12-18 look)": "small boy: red beanie, yellow top, on a 0.45 m stool in the kitchen"
+   "Appu (2026-12-18 look)": "small boy: red beanie, yellow top, on a 0.45 m stool in the kitchen",
+   "Kwakku": "school duck: fat cream egg-shaped body, orange bill and webbed feet, three-feather tuft, rosy cheeks, red school tie with blue stripes; moods neutral/happy/shock/proud/sad/strain/sleep/sly; holds a certificate or an egg at his wing tip",
+   "Meenu (school)": "schoolgirl: navy pinafore, white collar, red hair bow, dark hair cap with fringe and pigtails, warm brown skin, blush; sick/sleepy variant with yellow beanie, lilac pyjamas and salmon scarf",
+   "Teacher": "class teacher: mustard sari-style top, cream scarf, dark hair bun, round glasses, holds the open attendance register",
+   "Headmaster": "headmaster: white shirt, dark-red vest, blue tie, Santa cap, white moustache, glasses",
+   "Classmates": "six kids in assorted colours, caps, bows, beanie, flower; warm skin tones",
+   "code_duck": "project 2026-12-20-duck-attendance (work folder, not in kit/): src/core/duck.js (drawDuck, Duck class with a 768 px sheet, CERT and EGG props), toon.js patched with hat 'santa' and a hair cap for 'bow' and 'bun', captions.js patched to keep Malayalam in caps, mix.py quack and clap effects"
   },
   "3d-banana-tales": {
    "look": "3d",
