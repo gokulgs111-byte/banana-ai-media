@@ -1459,6 +1459,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-21",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -1592,6 +1598,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 19,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-21",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1715,6 +1727,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 37,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-21",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 38,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1828,6 +1846,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-21",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1934,6 +1958,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 68,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-21",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
     }
    ],
    "posted": true,
@@ -2028,7 +2058,14 @@
    "status": "Posted about 20:15 IST on 2026-12-20 with connections 02710442-2022-8113-a0ef-79ea1272019b (Instagram) and 027fe940-e565-89d2-9ea3-248ad70931c3 (Facebook). Facebook accepted at once; Instagram answered 'Video is still processing' once, no duplicate appeared in new_media after 2 minutes, the second call worked.",
    "instagram_media_id": "18120521171147844",
    "facebook_video_id": "29905403442478289",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-21",
+     "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-21",
@@ -2073,6 +2110,48 @@
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 51.0,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Matsya the fish = Jijo (gdIFXQafoBmNgijqNJbX), King Manu / Satyavrata = Pranav (JIvJh3EXj64IfmuvX7gI); Starter plan, eleven_v4",
+   "generations": 6,
+   "characters": 634,
+   "credits_used": 318,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run; project 2026-12-21-matsya-fish",
+   "topic": "Matsya avatar legend (Bhagavata Purana 8.24, Shatapatha Brahmana, Matsya Purana): King Satyavrata (Manu) finds a tiny fish in his cupped hands that begs for protection from bigger fish; he keeps it in a pot, a well, a lake, the sea as it outgrows each; the fish reveals he is Vishnu and warns of a flood in seven days; the king boards a great boat with seeds and the seven sages, the serpent Vasuki is the rope tied to the fish's horn, the fish tows them through the storm. Loop back to the hook (tiny kindness saves the world). Told as 'the Purana says', the caption notes the legend has several versions.",
+   "hook": "കൈക്കുമ്പിളിൽ വന്ന ഒരു കുഞ്ഞു മീൻ, ലോകത്തെ രക്ഷിച്ചു!",
+   "cover_text": "കുഞ്ഞു മീൻ / ലോകം രക്ഷിച്ചു!",
+   "candidate_hooks": [
+    "കൈക്കുമ്പിളിൽ വന്ന ഒരു കുഞ്ഞു മീൻ, ലോകത്തെ രക്ഷിച്ചു!",
+    "ആ കുഞ്ഞു മീൻ ഒരു രാത്രി കൊണ്ട് കുടത്തിനേക്കാൾ വളർന്നു!",
+    "ഒരു കുഞ്ഞു മീൻ മനുഷ്യനോട് സഹായം ചോദിച്ചു, പിന്നെ അത് കടലിനോളം വളർന്നു!"
+   ],
+   "timely": "Matsya Dwadashi (Margashirsha Shukla Dwadashi) falls on 20-21 Dec 2026 depending on the listing (Drik Panchang, hindu-blog.com); right after Mokshada/Vaikuntha Ekadashi and Gita Jayanti on 20 Dec; Dhanu masam. The caption says 'this week's Matsya Dwadashi' and gives no exact date because the sources differ.",
+   "sources": [
+    "Bhagavata Purana 8.24 (vedabase.io)",
+    "Wikipedia, Matsya (Shatapatha Brahmana 1.8.1, Matsya Purana)",
+    "The Mythology Project, Manu, Matsya and the great flood",
+    "Drik Panchang and hindu-blog.com (Matsya Dwadashi, Dec 2026)"
+   ],
+   "references": [
+    "Kerala Police AI crow reel (Instagram): 'viewed over one million times' per Onmanorama, 6 Aug 2026 (read from the article, not the reel page); pattern taken: a funny animal in a Kerala setting with a surprise payoff",
+    "DinoMukku, 60-s AI video by The Storytellers Union, Kochi (Instagram): 'over a million views' per keralatechnology.com (article text); pattern taken: one absurd premise told deadpan in a real Kerala setting",
+    "AI cat playing instruments: 'more than six million views on X' per thedailyguardian.com (article text); pattern taken: an escalating animal gag (here: the fish outgrowing pot, well, lake, sea)"
+   ],
+   "research_gaps": "Google Trends India RSS could not be read (WebFetch refused it twice, PROVENANCE_REQUIRED). No million-view AI mythology reel that shows its own view count on a public page was found, so all three reference counts come from news article text, not from the reel pages.",
+   "variety": "opens on a macro of cupped hands holding a tiny glowing fish against the dusk sky (earlier myth Reels opened on hills, a road, Kailasa, a Vishnu sunburst, a king with a cup, a boy walking into a jungle); new original sets and props (pot, well, lake, sea, boat, globe, serpent rope); shape = growth gag (pot, well, lake, sea) then reveal then flood tow; the last shot loops back to the hands and the globe",
+   "cast_note": "see cast['instagram-facebook-myth'] entries dated 2026-12-21 (Manu, Matsya, the sages, the dark fish, boat, Vasuki)",
+   "posted": "facebook-only",
+   "status": "Facebook accepted at the first call about 20:15 IST on 2026-12-21 (connection 027fe940-e565-89d2-9ea3-248ad70931c3). Instagram answered 'Video is still processing' on both calls (second call about 2 minutes later, new_media showed no new post in between and again at about 20:20 IST), so by the two-failures rule Instagram was skipped; nothing was posted there for 2026-12-21.",
+   "instagram_media_id": null,
+   "facebook_video_id": "1836640910974361",
+   "stats": []
   }
  ],
  "look_test": {
@@ -2151,7 +2230,13 @@
    "Minister (2026-12-19)": "dark skin, red turban, thick moustache, grey striped dhoti, arms crossed, sly half-closed eyes; no voice",
    "Tiger / tigress (2026-12-19)": "original flat orange cut-out tiger with ink outline, black stripes, cream belly, front-facing cute head; moods neutral/happy/angry/roar; the tigress carries the boy seated behind her body (drawTiger in the project src/core/ayy.js)",
    "Devotees (2026-12-19)": "five bald and topknot figures in black shirts and yellow dhotis seen from behind; no voice",
-   "code (2026-12-19)": "project 2026-12-19-ayyappa-tiger-milk: src/core/myth.js patched (look flag bell), new src/core/ayy.js (drawTiger), src/core/mythworld.js appended (riverSet, jungleSet, palaceSet) (work folder, not in kit/)"
+   "code (2026-12-19)": "project 2026-12-19-ayyappa-tiger-milk: src/core/myth.js patched (look flag bell), new src/core/ayy.js (drawTiger), src/core/mythworld.js appended (riverSet, jungleSet, palaceSet) (work folder, not in kit/)",
+   "Manu / King Satyavrata (2026-12-21)": "king, warm brown skin, gold royal crown, white beard and moustache, hair bun, cream dhoti with red hem and bead garlands; voice Pranav JIvJh3EXj64IfmuvX7gI",
+   "Matsya, the golden fish (2026-12-21)": "original flat cut-out fish, golden-orange with a small crown and a single horn, kind eyes; starts tiny and glowing in cupped hands, grows to giant size in the tow scenes (drawFish in the project src/core/matsya.js); voice Jijo gdIFXQafoBmNgijqNJbX (Matsya speaks as Vishnu)",
+   "Seven sages (2026-12-21)": "seven small seated figures in saffron and white with beards and hair buns (look 'sage' variants), on the boat; no voices",
+   "Dark hungry fish (2026-12-21)": "original dark blue-grey fish with big teeth that threatens the small one in the river; no voice",
+   "Boat and Vasuki (2026-12-21)": "wooden boat with a curved prow and a sail (drawBoat); the serpent Vasuki is a green-gold serpent used as the tow rope tied to the fish's horn (serpent2D)",
+   "code (2026-12-21)": "project 2026-12-21-matsya-fish: src/core/myth.js patched (look flags bun, beard; looks manu, sage), new src/core/matsya.js (drawFish, drawHands, drawPot, drawWell, drawBoat, drawGlobe, drawMoon, drawLotus, serpent2D, waterSet) (work folder, not in kit/)"
   },
   "instagram-facebook-3d": {
    "look": "3d",
