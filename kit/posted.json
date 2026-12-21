@@ -2147,9 +2147,9 @@
    "research_gaps": "Google Trends India RSS could not be read (WebFetch refused it twice, PROVENANCE_REQUIRED). No million-view AI mythology reel that shows its own view count on a public page was found, so all three reference counts come from news article text, not from the reel pages.",
    "variety": "opens on a macro of cupped hands holding a tiny glowing fish against the dusk sky (earlier myth Reels opened on hills, a road, Kailasa, a Vishnu sunburst, a king with a cup, a boy walking into a jungle); new original sets and props (pot, well, lake, sea, boat, globe, serpent rope); shape = growth gag (pot, well, lake, sea) then reveal then flood tow; the last shot loops back to the hands and the globe",
    "cast_note": "see cast['instagram-facebook-myth'] entries dated 2026-12-21 (Manu, Matsya, the sages, the dark fish, boat, Vasuki)",
-   "posted": "facebook-only",
-   "status": "Facebook accepted at the first call about 20:15 IST on 2026-12-21 (connection 027fe940-e565-89d2-9ea3-248ad70931c3). Instagram answered 'Video is still processing' on both calls (second call about 2 minutes later, new_media showed no new post in between and again at about 20:20 IST), so by the two-failures rule Instagram was skipped; nothing was posted there for 2026-12-21.",
-   "instagram_media_id": null,
+   "posted": true,
+   "status": "Facebook accepted at the first call about 20:11 IST on 2026-12-21 (connection 027fe940-e565-89d2-9ea3-248ad70931c3). In the scheduled run Instagram answered 'Video is still processing' on both calls and was skipped under the two-failures rule. Goku then asked in the session to post it to Instagram: the files were hosted again, the first call at about 22:55 IST answered 'Video is still processing', the second call at about 22:57 IST (after about 2.5 minutes) worked and returned media id 17902160922614246 (connection 02710442-2022-8113-a0ef-79ea1272019b).",
+   "instagram_media_id": "17902160922614246",
    "facebook_video_id": "1836640910974361",
    "stats": []
   }
