@@ -1,0 +1,26 @@
+{
+  "title": "Why one dead bulb darkens a string of Christmas lights (and why some stay lit)",
+  "voice": "elevenlabs-sandhosh",
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "ഒരു ബൾബ് പോയാൽ ക്രിസ്മസ് ലൈറ്റ് മുഴുവൻ കെടും. പക്ഷേ ചിലത് കെടില്ല!",
+  "cover": { "text": ["ഒരു ബൾബ് പോയി,", "ബാക്കി കത്തി!"] },
+  "sources": [
+    "HowStuffWorks, 'How Christmas Lights Work' (mini-lights are wired in series along one electrical path; when a filament blows it creates an open circuit and the whole strand goes dark; each 2.5 V mini-bulb has a shunt wire wrapped around the two posts with a coating that has fairly high resistance until the filament fails, then the current heating the shunt burns off the coating and current bypasses the dead filament so the rest stays lit)",
+    "US Department of Energy, 'How do holiday lights work' (in a pure series circuit one blown filament opens the circuit and every light goes out; a shunt is a small wire under each filament coated with an insulating substance; when the filament burns out its heat melts the coating and the shunt carries the current so the rest of the series stays lit; LED strings generally do not use shunts)",
+    "Straight Dope message board thread 'Why do all the Xmas lights go out??' (same series and shunt explanation; shunts do sometimes fail, and a loose or missing bulb also breaks the series)",
+    "Context: Kerala Christmas season is on (The Week, 21 Nov 2026: Christmas season has begun early in Kochi and Thiruvananthapuram); the video says only 'some bulbs' have a hidden wire, so it makes no claim about LED strings"
+  ],
+  "lines": [
+    { "text": "ഒരു ബൾബ് പോയാൽ ക്രിസ്മസ് ലൈറ്റ് മുഴുവൻ കെടും. പക്ഷേ ചിലത് കെടില്ല!" },
+    { "text": "ടീന ലൈറ്റ് തൂക്കി, സ്വിച്ചിട്ടു. ഒന്നും കത്തിയില്ല!" },
+    { "text": "ബൾബുകൾ ഒന്നിനു പിറകെ ഒന്നായി. കറന്റിന് ഒറ്റ വഴി മാത്രം." },
+    { "text": "ഒരു ഫിലമെന്റ് പൊട്ടിയാൽ ആ വഴി മുറിയും." },
+    { "text": "പക്ഷേ ചില ബൾബിനുള്ളിൽ ഒരു കമ്പി ഒളിച്ചിരിപ്പുണ്ട്." },
+    { "text": "ഫിലമെന്റ് പൊട്ടുമ്പോൾ ആ കമ്പിയുടെ പൂശ് കരിയും. കറന്റ് അതിലൂടെ പോകും." },
+    { "text": "അപ്പച്ചൻ അത്തരം ലൈറ്റ് എടുത്തു. ഒരു ബൾബ് മാത്രം ഇരുട്ടിൽ!" },
+    { "text": "അതുകൊണ്ട് ഒരു ബൾബ് പോയാലും ചില ക്രിസ്മസ് ലൈറ്റ് കെടില്ല!" }
+  ]
+}

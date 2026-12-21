@@ -766,6 +766,13 @@
      "youtube_likes": 43,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 10488,
+     "youtube_likes": 43,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list ml explainer, day 10 after upload"
     }
    ]
   },
@@ -921,6 +928,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 1834,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list en explainer, day 9 after upload"
     }
    ]
   },
@@ -1064,6 +1078,13 @@
      "youtube_likes": 110,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 10732,
+     "youtube_likes": 110,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list ml true-story, day 8 after upload"
     }
    ]
   },
@@ -1208,6 +1229,13 @@
      "youtube_likes": 279,
      "youtube_comments": 6,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 18023,
+     "youtube_likes": 279,
+     "youtube_comments": 6,
+     "note": "YouTube Data API videos.list en explainer, day 7 after upload"
     }
    ]
   },
@@ -1353,6 +1381,13 @@
      "youtube_likes": 58,
      "youtube_comments": 2,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 8839,
+     "youtube_likes": 58,
+     "youtube_comments": 2,
+     "note": "YouTube Data API videos.list ml Banana Tale, day 6 after upload"
     }
    ]
   },
@@ -1489,6 +1524,13 @@
      "youtube_likes": 66,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 3510,
+     "youtube_likes": 66,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list en true-story, day 5 after upload"
     }
    ]
   },
@@ -1606,6 +1648,13 @@
      "youtube_likes": 188,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 21783,
+     "youtube_likes": 192,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list ml Banana Tale, day 4 after upload"
     }
    ]
   },
@@ -1722,6 +1771,13 @@
      "youtube_likes": 14,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 1188,
+     "youtube_likes": 14,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list en explainer, day 3 after upload"
     }
    ]
   },
@@ -1825,6 +1881,13 @@
      "youtube_likes": 12,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 2182,
+     "youtube_likes": 16,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list ml explainer, day 2 after upload"
     }
    ]
   },
@@ -1919,6 +1982,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
+    },
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 1042,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "YouTube Data API videos.list en true-story, day 1 after upload"
     }
    ]
   },
@@ -1959,6 +2029,50 @@
    "instagram_media_id": "18120521171147844",
    "facebook_video_id": "29905403442478289",
    "stats": []
+  },
+  {
+   "date": "2026-12-21",
+   "track": "youtube",
+   "lang": "ml",
+   "lane": "A",
+   "format": "explainer",
+   "look": "3d",
+   "duration_s": 32.3,
+   "voice": "elevenlabs Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation; word timings from the generation words array via kit/voice_eleven.py, matched 61/61",
+   "generations": 1,
+   "characters": 448,
+   "credits_used": 224,
+   "topic": "Why one dead bulb darkens a whole string of Christmas lights, and why some strings stay lit: mini bulbs are wired in series (one path for the current), a broken filament opens the circuit, but some bulbs hide a coated shunt wire that burns its coating off and carries the current past the dead filament. Told in Kerala Christmas season with Teena and Appachan hanging lights on the porch; says only 'some bulbs' and makes no claim about LED strings (description notes LED strings work differently)",
+   "hook": "ഒരു ബൾബ് പോയാൽ ക്രിസ്മസ് ലൈറ്റ് മുഴുവൻ കെടും. പക്ഷേ ചിലത് കെടില്ല!",
+   "cover_text": "ഒരു ബൾബ് പോയി, / ബാക്കി കത്തി!",
+   "title": "ഒരു ബൾബ് പോയാൽ ലൈറ്റ് കെടുന്നത് എന്തുകൊണ്ട്? Christmas lights #shorts",
+   "youtube": "FR3D2rbNRe0",
+   "cast": "Teena (kid, mustard body, red beanie, green scarf, blush and freckles) and Appachan (green check shirt, brown cap, moustache); cartoon cut-outs in a 3D night Kerala porch with star lanterns, palms and two light strands, plus 2D series-circuit and bulb cross-section diagrams",
+   "timely": "Kerala Christmas season, 4 days before 25 Dec: star lanterns and light strings are going up now (The Week, 21 Nov 2026 context). Rejected as hooks: winter solstice (done 12-12 and 12-20), Cold Moon (Moon topics done 12-11 and 12-14), Ursids (washed out by moon), Gaganyaan G1 (pushed to Feb 2027)",
+   "candidate_hooks": [
+    "ഒരു ബൾബ് പോയാൽ ക്രിസ്മസ് ലൈറ്റ് മുഴുവൻ കെടും. പക്ഷേ ചിലത് കെടില്ല! (used)",
+    "ഒരു ബൾബ് പോയി. ലൈറ്റ് മുഴുവൻ കെട്ടു.",
+    "ഈ ബൾബിനുള്ളിൽ ഒരു ഒളിച്ചുവെച്ച കമ്പിയുണ്ട്."
+   ],
+   "sources": [
+    "HowStuffWorks, 'How Christmas Lights Work': mini bulbs in series, one path for current; a broken filament opens the circuit; a shunt in the bulb carries current past a failed filament",
+    "US Department of Energy, 'How do holiday lights work': series wiring and the shunt that bypasses a burnt-out filament",
+    "Straight Dope thread on the shunt wire's coating burning off when the filament fails (supporting detail)",
+    "Context only: The Week (21 Nov 2026) on the Kerala Christmas season"
+   ],
+   "research_gaps": "Google Trends RSS could not be fetched (WebFetch permission not answered, curl blocked by the proxy). The 'top Shorts of the last 7 days' search returned only generic pages, so only the pattern was used (surprising claim first, one twist, loop back to the first line).",
+   "variety": "New cast (Teena and Appachan) and new setting (night Kerala porch) versus the last five posts; opens on a macro of a glowing bulb string going dark; two 2D diagram segments (series circuit loop, bulb cross-section); structure is problem -> mechanism -> hidden fix -> loop back, with no repeat of the thermometer, mirror, reindeer, Santa or Banana Tale shot orders",
+   "structure": "8 lines, 17 shots: macro strand dies and goes dark (hook); macro second strand with one dark bulb and a ring; Teena hangs lights; switch close-up; shock; series circuit pops in with current dots; 'ഒറ്റ വഴി' chip; filament snaps and the loop opens; bulb cross-section; hidden wire label; filament snap; coating chars; current bypass; Appachan with a shunt-type strand and one dark bulb; macro dark bulb ring; wide celebrate; macro loop with sparkles",
+   "build": "kit/examples/xmas-lights-explainer (script.json, shots.js); software GL render at res 0.6, 438 s; two rounds of lighting fixes (night lighting, macro depth of field)",
+   "stats": [
+    {
+     "checked": "2026-12-21",
+     "youtube_views": 0,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "minutes after upload (uploadStatus uploaded, still processing)"
+    }
+   ]
   }
  ],
  "look_test": {
@@ -2001,7 +2115,10 @@
    },
    "Meenu (Munnar frost)": "kid, teal body, red beanie with a pompom, yellow scarf, blush (kit project 2026-12-19-munnar-frost, src/shots.js)",
    "Appooppan (Munnar frost)": "grandfather with an orange beanie, blue scarf, cream striped shirt, glasses, moustache; holds a hand thermometer",
-   "props (Munnar frost)": "Stevenson-screen thermometer shelter on legs, MUNNAR sign board, tea-terrace valley with a terrain-height function, macro frosty grass blades, cold-air puff sprites, 2D thermometer/heat-wave/cold-cloud/crystal overlays (2026-12-19-munnar-frost/src/shots.js)"
+   "props (Munnar frost)": "Stevenson-screen thermometer shelter on legs, MUNNAR sign board, tea-terrace valley with a terrain-height function, macro frosty grass blades, cold-air puff sprites, 2D thermometer/heat-wave/cold-cloud/crystal overlays (2026-12-19-munnar-frost/src/shots.js)",
+   "Teena (Christmas lights)": "kid, mustard body, red beanie, green scarf, blush and freckles, height 1.3 (kit/examples/xmas-lights-explainer shots.js LOOK.teena)",
+   "Appachan (Christmas lights)": "grandfather, green check shirt, brown cap, moustache (kit/examples/xmas-lights-explainer shots.js LOOK.appa)",
+   "props (Christmas lights)": "light strands with 21 colour bulbs (setBulb/lightsAll/lightsOff), 2D series-circuit and bulb cross-section diagrams (drawCircuit, drawSection), wall switch, star lanterns, coil prop; night grading via setSky"
   },
   "instagram-facebook-myth": {
    "look": "myth",
