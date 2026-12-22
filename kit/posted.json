@@ -1514,6 +1514,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -1660,6 +1666,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 19,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1796,6 +1808,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 38,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 38,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1922,6 +1940,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2041,6 +2065,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 68,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
     }
    ],
    "posted": true,
@@ -2148,6 +2178,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:20 IST); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2242,7 +2278,14 @@
    "status": "Facebook accepted at the first call about 20:11 IST on 2026-12-21 (connection 027fe940-e565-89d2-9ea3-248ad70931c3). In the scheduled run Instagram answered 'Video is still processing' on both calls and was skipped under the two-failures rule. Goku then asked in the session to post it to Instagram: the files were hosted again, the first call at about 22:55 IST answered 'Video is still processing', the second call at about 22:57 IST (after about 2.5 minutes) worked and returned media id 17902160922614246 (connection 02710442-2022-8113-a0ef-79ea1272019b).",
    "instagram_media_id": "17902160922614246",
    "facebook_video_id": "1836640910974361",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-22",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 51,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-22",
@@ -2290,6 +2333,45 @@
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 45.0,
+   "voice": "elevenlabs",
+   "generations": 1,
+   "characters": 637,
+   "credits_used": 325,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala kitchen and living room), scheduled daily run; project 2026-12-22-parrot-cooker",
+   "topic": "Pachu, the pet parrot, copies the pressure-cooker whistle. Amma's house rule is 'three whistles, then gas off'. Pachu whistles one-two-three from his cage, Amma switches the gas off, the rice is half-cooked and Achan blames the cooker. Amma covers the cage with a checked towel; that evening the whole family is watching a Christmas film in the living room, the real cooker whistles and nobody hears, then Pachu whistles 1-2-3 from under the towel, everyone runs in and the rice is saved. Loop: this house has two cookers, one steel and one parrot. Original fiction, caption says it is a made-up story.",
+   "hook": "ഈ വീട്ടിൽ വിസിൽ അടിക്കുന്നത് കുക്കറല്ല, ഒരു തത്തയാണ്!",
+   "cover_text": "കുക്കറല്ല / തത്തയാണ്!",
+   "timely": "Christmas (Fri 25 Dec 2026) is 3 days away: the story's evening is a family Christmas film on TV, with star lanterns. No school-holiday date claimed (2026 vacation dates not confirmed).",
+   "candidate_hooks": [
+    "ഈ വീട്ടിൽ വിസിൽ അടിക്കുന്നത് കുക്കറല്ല, ഒരു തത്തയാണ്!",
+    "മൂന്ന് വിസിൽ കഴിഞ്ഞാൽ ഗ്യാസ് ഓഫ്, തത്തയും ഇത് പഠിച്ചു!",
+    "ക്രിസ്മസ് നക്ഷത്രം തിന്ന ആട് (not scripted)"
+   ],
+   "sources": [
+    "Original fiction (no myth or fact claims). Context only: parrots mimic household sounds (NPR 2022 on the Scientific Reports parrot-mimicry survey); Indian cooks time pressure-cooker dishes by counting whistles and counts vary (TTK Prestige / Wonderchef guides, Onmanorama); 'three whistles' is just Amma's own house rule in the story."
+   ],
+   "research_gaps": "Google Trends India RSS could not be read (WebFetch was refused twice, PROVENANCE_REQUIRED), so today's trends were not used; the dated hook is Christmas in 3 days, not breaking news. All view counts below were read from news article text, not from the reel pages themselves.",
+   "references": [
+    "AI ginger-cat pet drama (platform not named in the text; RedNote in the image credit), SCMP article: body text says 'almost 150 million views' while its headline says 100 million; 59 s; pattern taken: a humble animal in human situations gets a rags-to-riches reversal payoff",
+    "AI parrot clip on TikTok (@parrot_mimzo), AOL article: 'over 91 million views and 2 million comments' (the article judges it AI-generated); pattern taken: one dramatic animal reaction in an ordinary kitchen scene",
+    "Kerala Police AI crow reel, Onmanorama: 'viewed over one million times' (no exact figure shown); pattern taken: a short Kerala-flavoured AI animal gag with a punchline",
+    "Dino Mukk (Malayalam AI mockumentary, Filmibeat): 'recently surpassing 2.2 million organic views' (platform not stated); pattern taken: deadpan narration of an absurd premise treated as normal"
+   ],
+   "variety": "Opening shot is a quiet pressure cooker with the whistle heard but not explained (earlier openers were animals or people); the animal's imitation causes the problem and the twist is that the real cooker whistles unheard while the covered parrot saves dinner; two sets (kitchen, living room) and a counting 1-2-3 gag; no human character repeats an earlier cast member's look.",
+   "cast_note": "Pachu (rose-ringed parakeet), Amma (pink, bun, apron), Achan (teal check shirt, moustache); drawn in src/critters.js of the project folder",
+   "posted": "2026-12-22T19:58 IST",
+   "status": "posted",
+   "instagram_media_id": "18006440091014987",
+   "facebook_video_id": "1175366601888628",
+   "stats": []
   }
  ],
  "look_test": {
@@ -2403,7 +2485,11 @@
    "Teacher": "class teacher: mustard sari-style top, cream scarf, dark hair bun, round glasses, holds the open attendance register",
    "Headmaster": "headmaster: white shirt, dark-red vest, blue tie, Santa cap, white moustache, glasses",
    "Classmates": "six kids in assorted colours, caps, bows, beanie, flower; warm skin tones",
-   "code_duck": "project 2026-12-20-duck-attendance (work folder, not in kit/): src/core/duck.js (drawDuck, Duck class with a 768 px sheet, CERT and EGG props), toon.js patched with hat 'santa' and a hair cap for 'bow' and 'bun', captions.js patched to keep Malayalam in caps, mix.py quack and clap effects"
+   "code_duck": "project 2026-12-20-duck-attendance (work folder, not in kit/): src/core/duck.js (drawDuck, Duck class with a 768 px sheet, CERT and EGG props), toon.js patched with hat 'santa' and a hair cap for 'bow' and 'bun', captions.js patched to keep Malayalam in caps, mix.py quack and clap effects",
+   "look (2026-12-22)": "3d; project 2026-12-22-parrot-cooker (work folder, not in kit/): src/critters.js (Parrot class + drawParrot, makeCage, makeCloth, makeCooker, makeStove, xmasStar, bananaBunch, jar, ricePlate) + toon.js (santa-slippers superset) + shots.js (25 shots: Kerala kitchen and living room with a TV film canvas texture)",
+   "Pachu": "pet parrot (rose-ringed parakeet): bright green body, red hooked beak, pink-and-black neck ring, teal tail, blush cheeks; lives in a gold dome cage; moods neutral happy shock sly sulk angry proud whistle; whistles in a rising-falling glide, sound arcs and music notes float out",
+   "Amma (2026-12-22 look)": "mother: pink body with cream apron, black hair bun, blush",
+   "Achan": "father: teal check shirt with cream collar, moustache; angry finger-wagging when blaming the cooker"
   },
   "3d-banana-tales": {
    "look": "3d",
