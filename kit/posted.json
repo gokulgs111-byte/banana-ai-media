@@ -467,6 +467,13 @@
      "youtube_likes": 241,
      "youtube_comments": 2,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 11046,
+     "youtube_likes": 241,
+     "youtube_comments": 2,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, Tall Tale 3D (first 3D look test; the template's example story re-voiced with ElevenLabs))"
     }
    ]
   },
@@ -554,6 +561,13 @@
      "youtube_likes": 1,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 336,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, Banana Tales micro-story (Legend look, first lane-B video; Banana mascot cast drawn by src/core/tale.js))"
     }
    ]
   },
@@ -773,6 +787,13 @@
      "youtube_likes": 43,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list ml explainer, day 10 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 10490,
+     "youtube_likes": 43,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, Malayalam lane-A explainer (3D look): Meenu and Appooppan do the chickpea test on the rising Moon at a Kerala dusk yard; POV shots, time-lapse moonrise, brain and calendar overlays; loop back to the opening shot)"
     }
    ]
   },
@@ -935,6 +956,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list en explainer, day 9 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 1841,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, English lane-A explainer (3D look): Gus and Pip on a dusk main street log the sunset time; calendar, notebook-log, clock-day vs sun-day cards, sliding-noon strip, tug-of-war between shrinking days and sliding noon; loop back to the opening street at the shortest day)"
     }
    ]
   },
@@ -1085,6 +1113,13 @@
      "youtube_likes": 110,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list ml true-story, day 8 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 10746,
+     "youtube_likes": 111,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, true-story)"
     }
    ]
   },
@@ -1236,6 +1271,13 @@
      "youtube_likes": 279,
      "youtube_comments": 6,
      "note": "YouTube Data API videos.list en explainer, day 7 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 18031,
+     "youtube_likes": 279,
+     "youtube_comments": 6,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, explainer)"
     }
    ]
   },
@@ -1388,6 +1430,13 @@
      "youtube_likes": 58,
      "youtube_comments": 2,
      "note": "YouTube Data API videos.list ml Banana Tale, day 6 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 8843,
+     "youtube_likes": 58,
+     "youtube_comments": 2,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, banana-tale)"
     }
    ]
   },
@@ -1537,6 +1586,13 @@
      "youtube_likes": 66,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list en true-story, day 5 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 3513,
+     "youtube_likes": 66,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, true-story)"
     }
    ]
   },
@@ -1667,6 +1723,13 @@
      "youtube_likes": 192,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list ml Banana Tale, day 4 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 22041,
+     "youtube_likes": 192,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, banana-tale)"
     }
    ]
   },
@@ -1796,6 +1859,13 @@
      "youtube_likes": 14,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list en explainer, day 3 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 1188,
+     "youtube_likes": 14,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, explainer)"
     }
    ]
   },
@@ -1912,6 +1982,13 @@
      "youtube_likes": 16,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list ml explainer, day 2 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 2266,
+     "youtube_likes": 16,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, explainer)"
     }
    ]
   },
@@ -2019,6 +2096,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list en true-story, day 1 after upload"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 1053,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang en, true-story)"
     }
    ]
   },
@@ -2108,6 +2192,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
+    },
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 4807,
+     "youtube_likes": 30,
+     "youtube_comments": 0,
+     "note": "about 12:40 UTC / 18:10 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, explainer)"
     }
    ]
   },
@@ -2152,6 +2243,53 @@
    "instagram_media_id": "17902160922614246",
    "facebook_video_id": "1836640910974361",
    "stats": []
+  },
+  {
+   "date": "2026-12-22",
+   "track": "youtube",
+   "lang": "en",
+   "lane": "B",
+   "format": "banana-tale",
+   "look": "3d",
+   "duration_s": 61.5,
+   "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU), Starter plan, eleven_v4; one generation (67.2 s), sped up 1.12x with ffmpeg atempo to 60.0 s; word timings from creative_transcribe_audio (eleven_scribe_v1, 0 credits) via kit/voice_eleven.py, matched 162/162",
+   "generations": 1,
+   "characters": 906,
+   "credits_used": 453,
+   "topic": "Original Banana Tales micro-story (Kerala Christmas): every Christmas Eve Appooppan says he is going to buy a newspaper and ten minutes later Santa knocks (church-drama coat, crooked cotton beard, Appooppan's blue squeaky slippers); Unni (kid) spots the slippers in two seconds and plays along for three years, asking Santa where Appooppan is and always hearing he went to buy a newspaper; this year Santa forgets the line and says Santa has to, um, buy a newspaper; Unni lasts one second, both fall on the floor laughing. Last line loops to the hook: Unni never told, Santa told on himself. Fiction, no facts to verify.",
+   "hook": "Unni knew Santa was his grandfather, and he never told.",
+   "cover_text": "SANTA WAS / GRANDPA!",
+   "title": "He knew Santa was his grandfather | Banana Tales #shorts",
+   "youtube": "AXXrVX_kZ14",
+   "cast": "Unni (school kid, white shirt, blue tie, crop hair), Appooppan (cream striped shirt, blue scarf, glasses, grey moustache, blue slippers), Santa = Appooppan in a red coat with white fur strip, black belt and gold buckle, cotton beard and santa hat, blue squeaky slippers (new look added to the 3d-banana-tales cast); night Kerala hall with star lantern, Christmas tree, woven mat, door, 2D overlays (TOP SECRET stamp, clock, slipper icon, stopwatch, sleigh route, NEWS SHOP CLOSED sign, SECRET KEPT / BUSTED stamps)",
+   "candidate_hooks": [
+    "Unni knew Santa was his grandfather, and he never told. (used)",
+    "Santa had one problem: his slippers squeaked.",
+    "Every Christmas Eve, Santa came right after Appooppan went to buy a newspaper."
+   ],
+   "timely": "Christmas Eve is Thursday 24 Dec 2026, two days after this post, in the Kerala Christmas season (star lanterns, church dramas). No stronger dated hook found. Lane B is Banana Tales today, so the topic is an original story rather than a trend.",
+   "sources": [
+    "Original fiction by this channel (no external facts); Kerala context: church Christmas dramas, star lanterns, newspaper-reading grandfathers",
+    "Premise 'a child pretends to believe in Santa while knowing it is a relative' is a common holiday trope; this plot, the squeaky slippers, the running newspaper gag and the 'Santa told on himself' ending are original"
+   ],
+   "references": [
+    "Pattern only (no copying): comedy shorts that open on a surprising claim and loop back to the first line; Banana Tale ml 12-17 antenna story (22,041 views, ml) and ml 12-15 watch story (8,843 views, ml) as the lane-B baseline"
+   ],
+   "research_gaps": "Google Trends RSS could not be fetched (WebFetch PROVENANCE_REQUIRED). Search for top Shorts of the last 7 days returned only generic pages, so only the pattern was used.",
+   "variety": "New set (night Kerala hall with a doorway, tree and star lantern) versus the antenna living room (12-17); Santa/Christmas content but fiction and a family-comedy beat, not a true story (12-16 Santa wrong number) or explainer; opens on Unni smirking with Santa behind in soft focus; structure = hook claim -> ritual (newspaper) -> clue (slippers) -> three years of playing along -> Santa forgets the line -> both crack up -> loop back to 'never told'.",
+   "structure": "17 lines, 33 shots: hook two-shot with TOP SECRET stamp; wide hall; Appooppan leaves; clock race; Santa at the door; costume close-ups; legs-only slipper reveal with red ring; stopwatch 2 s; shining eyes; North Pole sleigh route; squeak close-ups; YEAR 2 / YEAR 3 gags; NEWS SHOP CLOSED sign; Santa freezes; door escape; Unni cracks (stopwatch 1 s); both laugh on the floor; SECRET KEPT / BUSTED stamps",
+   "build": "kit/examples/santa-slippers-banana-tale (script.json, shots.js, toon-with-santa-slippers.js, mix-with-squeak-knock.py); software GL render at res 0.6, 818 s; first contact sheet was black because the shot helper never blitted the GL canvas, then fixed; second round: bloom 0.35 to 0.12, off-white beard, wider two-shots",
+   "posted": true,
+   "status": "Posted public via Zapier YouTubeV4CLIAPI upload_video at about 12:42 UTC / 18:12 IST on 2026-12-22 with the cover as thumbnail; first call succeeded; made_for_kids false, default language en.",
+   "stats": [
+    {
+     "checked": "2026-12-22",
+     "youtube_views": 0,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "minutes after upload (uploadStatus uploaded, still processing)"
+    }
+   ]
   }
  ],
  "look_test": {
@@ -2275,7 +2413,9 @@
    "Ammamma": "grandmother, cream kasavu sari (gold border and diagonal pallu), grey bun, glasses, blush, brass pendulum wall clock that runs 10 minutes slow",
    "School peon": "khaki uniform, cap, black moustache, brass hand bell",
    "Classmates": "kid1 teal top with red bow; kid2 red top with blue tie (class cameos)",
-   "note": "Banana Tales lane in the 3D look reuses Unni, Appooppan and Ammamma; give every story a new plot"
+   "note": "Banana Tales lane in the 3D look reuses Unni, Appooppan and Ammamma; give every story a new plot",
+   "Santa (Appooppan in costume)": "red coat with white fur strip, black belt and gold buckle, santa hat, off-white cotton beard that tilts crooked, Appooppan's blue squeaky slippers; added 2026-12-22 for the Santa-slippers Banana Tale (see kit/examples/santa-slippers-banana-tale)",
+   "Appooppan (2026-12-22 story)": "same cream striped shirt, blue scarf, glasses, grey moustache; plus blue slippers with a squeaky left foot (running gag)"
   }
  }
 }
