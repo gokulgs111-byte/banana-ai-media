@@ -1714,6 +1714,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 19,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 19,
+     "instagram_comments": 0
     }
    ]
   },
@@ -1863,6 +1869,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 38,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 38,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2002,6 +2014,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2134,6 +2152,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 68,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
     }
    ],
    "posted": true,
@@ -2254,6 +2278,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2361,6 +2391,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 51,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 51,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2455,7 +2491,14 @@
    "status": "posted",
    "instagram_media_id": "18006440091014987",
    "facebook_video_id": "1175366601888628",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-23",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-23",
@@ -2500,6 +2543,48 @@
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 50.9,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), King Yadu = Pranav (JIvJh3EXj64IfmuvX7gI), Dattatreya = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4",
+   "generations": 6,
+   "characters": 681,
+   "credits_used": 342,
+   "format": "Malayalam multi-voice myth Reel (Myth look), scheduled daily run; project 2026-12-23-dattatreya-gurus",
+   "topic": "Datta Jayanti: Dattatreya's 24 teachers (Bhagavata Purana 11.7-11.9). King Yadu meets the happy, laughing, roaming Dattatreya and asks who his guru is and why he is so happy; Dattatreya says he has 24 teachers, one lesson from each: the python (be content with what comes), the honeybee (take only a little from each flower), the arrow-maker so absorbed in his work that he did not notice a king's procession pass, the child (laugh without worrying). Yadu bows: the guru is not one person, it is the whole world. Loop back to the hook (python, bee and child as a sage's teachers). Told as 'the legend says'; the caption notes the legend has several versions.",
+   "hook": "പെരുമ്പാമ്പും തേനീച്ചയും ഒരു കുഞ്ഞും, ഒരു സന്യാസിയുടെ ഗുരുക്കന്മാരായി!",
+   "cover_text": "ഇരുപത്തിനാല് / ഗുരുക്കന്മാർ",
+   "candidate_hooks": [
+    "പെരുമ്പാമ്പും തേനീച്ചയും ഒരു കുഞ്ഞും, ഒരു സന്യാസിയുടെ ഗുരുക്കന്മാരായി!",
+    "ഗുരുവില്ലാത്ത ഈ സന്യാസി പഠിച്ചത് ഇരുപത്തിനാല് ഗുരുക്കന്മാരിൽ നിന്ന്!",
+    "ഇന്ന് ദത്ത ജയന്തി: ഇരുപത്തിനാല് ഗുരുക്കന്മാരുടെ കഥ."
+   ],
+   "timely": "Datta Jayanti (Margashirsha Purnima) falls on Wed 23 Dec 2026 (prokerala.com and hindutone.com; some places observe it a day earlier or later). Thiruvathira was rejected (dates and legends contested) and the Anasuya / three-babies tale was rejected as sensitive.",
+   "sources": [
+    "Srimad Bhagavatam 11.7-11.9 (python 11.8.1-4, honeybee 11.8.9-12, arrow-maker 11.9.11-13, child 11.9.3-4), as summarised by vedicfeed.com and amarchitrakatha.com",
+    "Wikipedia, 'Dattatreya' (24 gurus table; Datta Jayanti in Margashirsha)",
+    "Divine Life Society (dlshq.org), 'Dattatreya' (Yadu asks the happy roaming sage the secret of his happiness)",
+    "prokerala.com 'Dattatreya Jayanti 2026' and hindutone.com 'Datta Jayanti 2026' for the date. The bangle-girl lesson was skipped because the sources differ."
+   ],
+   "research_gaps": "Google Trends India RSS could not be read (WebFetch refused, PROVENANCE_REQUIRED) and the Kerala trend search was generic, so only the dated hook (Datta Jayanti) was used. The exchange4media 'Bhagwan Ji in car' page could not be fetched; the oneindia page said only 'millions of views', so it was not counted as a million-view reference. Reference view counts were read from article text, not from the reel pages.",
+   "references": [
+    "Dino Mukk (Malayalam AI short film, Instagram), animationxpress.com: '2.1 million organic views' (FilmiBeat says 2.2 million); pattern taken: a deadpan, absurd premise told in Malayalam",
+    "Kerala Police AI crow reel (Instagram), Onmanorama 6 Aug 2026: 'viewed over one million times' (no exact figure shown); pattern taken: a funny animal in a Kerala setting with the joke landing at the end",
+    "'Bandar Apna Dost' AI monkey YouTube channel, IBTimes: '2.07 billion views' (a channel total, not one video); pattern taken: simple AI-visual storytelling that works in Shorts"
+   ],
+   "variety": "opens on a happy cartoon python close-up with the first spoken line, then a bee, a child, the sage walking and a sunburst of all four (earlier myth Reels opened on hills, a road, Kailasa, a Vishnu sunburst, a king with a cup, a boy walking into a jungle, cupped hands holding a fish); shape = hook of three odd teachers, the king asks, the sage answers with a '24' stamp, three lesson vignettes plus the arrow-maker/procession gag, the king bows, loop back to the hook at dusk; new original art: bearded jata sage, young King Yadu, python, bee, flowers, arrow-maker, soldiers",
+   "cast_note": "see cast['instagram-facebook-myth'] entries dated 2026-12-23 (Dattatreya, Yadu, child, arrow-maker, python, bee)",
+   "posted": true,
+   "status": "Facebook accepted at the first call about 19:44 IST on 2026-12-23 (connection 027fe940-e565-89d2-9ea3-248ad70931c3). Instagram answered 'Video is still processing' on the first call; after about 2 minutes new_media showed no new post, the second call about 19:46 IST returned media id 18114973403192003 (connection 02710442-2022-8113-a0ef-79ea1272019b). Hosted files in videos/ removed about 10 minutes after both were accepted.",
+   "instagram_media_id": "18114973403192003",
+   "facebook_video_id": "1800231534378312",
+   "stats": []
   }
  ],
  "look_test": {
@@ -2584,7 +2669,10 @@
    "Seven sages (2026-12-21)": "seven small seated figures in saffron and white with beards and hair buns (look 'sage' variants), on the boat; no voices",
    "Dark hungry fish (2026-12-21)": "original dark blue-grey fish with big teeth that threatens the small one in the river; no voice",
    "Boat and Vasuki (2026-12-21)": "wooden boat with a curved prow and a sail (drawBoat); the serpent Vasuki is a green-gold serpent used as the tow rope tied to the fish's horn (serpent2D)",
-   "code (2026-12-21)": "project 2026-12-21-matsya-fish: src/core/myth.js patched (look flags bun, beard; looks manu, sage), new src/core/matsya.js (drawFish, drawHands, drawPot, drawWell, drawBoat, drawGlobe, drawMoon, drawLotus, serpent2D, waterSet) (work folder, not in kit/)"
+   "code (2026-12-21)": "project 2026-12-21-matsya-fish: src/core/myth.js patched (look flags bun, beard; looks manu, sage), new src/core/matsya.js (drawFish, drawHands, drawPot, drawWell, drawBoat, drawGlobe, drawMoon, drawLotus, serpent2D, waterSet) (work folder, not in kit/)",
+   "Dattatreya (2026-12-23)": "sage with a tall jata bun and two side locks, long black beard, three white ash lines on the forehead, rudraksha bead swags, saffron dhoti with a rust hem, no crown; laughs while walking; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "King Yadu (2026-12-23)": "young king with a gold royal crown, moustache, gold hoop earrings and jewels, red sash, white dhoti with a red hem; startled then amazed; voice Pranav JIvJh3EXj64IfmuvX7gI",
+   "Child, arrow-maker, python and bee (2026-12-23)": "child in a red dhoti with a gold hem arms up laughing; arrow-maker (cowherd look) with a red turban and white sash, an arrow in hand, a king's procession of three red-turbaned soldiers; flat cut-out python (round green head, spots, red forked tongue, coils) and a yellow-black bee with big eyes and clear wings, pink and yellow and purple flowers; no spoken lines; project 2026-12-23-dattatreya-gurus: src/core/myth.js patched (work folder, not in kit/): looks sage, yadu, child; flags jata, beard, ash, beads; src/core/datta.js drawPython/drawBee/drawFlower"
   },
   "instagram-facebook-3d": {
    "look": "3d",
