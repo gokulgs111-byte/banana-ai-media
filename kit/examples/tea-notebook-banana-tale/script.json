@@ -1,0 +1,64 @@
+{
+  "title": "Appooppan never paid for his tea (Banana Tales)",
+  "voice": "elevenlabs-roaming-parks",
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "For forty years, Appooppan has never paid for his morning tea.",
+  "cover": {
+    "text": "NEVER PAID|FOR TEA?"
+  },
+  "sources": [
+    "Original fictional micro-story (Banana Tales lane B): characters, plot and jokes invented for this channel; no factual claim is made.",
+    "Arithmetic used in the story: 40 years x 365 days = 14,600 teas; 14,600 x 10 rupees = 1,46,000 rupees (one lakh forty six thousand).",
+    "Setting context only: Kerala tea shop (chaya kada) culture and the Kerala Christmas season (star lanterns); Christmas Eve is Thursday 24 Dec 2026."
+  ],
+  "lines": [
+    {
+      "text": "For forty years, Appooppan has never paid for his morning tea."
+    },
+    {
+      "text": "Fourteen thousand six hundred teas, all written in Kuttan's notebook.",
+      "caps": "Fourteen thousand | six hundred | teas, | all written | in Kuttan's | notebook."
+    },
+    {
+      "text": "Then his grandson Unni came home for Christmas. He loves maths."
+    },
+    {
+      "text": "Ten rupees a tea. That is one lakh forty six thousand rupees!",
+      "caps": "Ten rupees | a tea. | That is | one lakh | forty six thousand | rupees!"
+    },
+    {
+      "text": "Appooppan! You owe this shop a fortune!"
+    },
+    {
+      "text": "Appooppan just sipped his tea."
+    },
+    {
+      "text": "So Unni marched to the counter with the bill."
+    },
+    {
+      "text": "Kuttan listened. Then he opened the notebook to the very first page."
+    },
+    {
+      "text": "It said: Appooppan gave me five hundred rupees to start this shop."
+    },
+    {
+      "text": "Nobody else believed in me. His tea is free, forever."
+    },
+    {
+      "text": "Unni read it twice. Then he looked at his bill."
+    },
+    {
+      "text": "Fourteen thousand six hundred teas. That is a lot of thank you.",
+      "caps": "Fourteen thousand | six hundred | teas. | That is | a lot of | thank you."
+    },
+    {
+      "text": "Unni tore up the bill, very slowly."
+    },
+    {
+      "text": "Forty years on, Kuttan says he is still not done paying back."
+    }
+  ]
+}
