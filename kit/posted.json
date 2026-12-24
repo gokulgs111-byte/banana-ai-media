@@ -1938,6 +1938,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 38,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 39,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2090,6 +2096,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2235,6 +2247,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 68,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
     }
    ],
    "posted": true,
@@ -2368,6 +2386,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2488,6 +2512,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 51,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 51,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2595,6 +2625,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 35,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2689,7 +2725,14 @@
    "status": "Facebook accepted at the first call about 19:44 IST on 2026-12-23 (connection 027fe940-e565-89d2-9ea3-248ad70931c3). Instagram answered 'Video is still processing' on the first call; after about 2 minutes new_media showed no new post, the second call about 19:46 IST returned media id 18114973403192003 (connection 02710442-2022-8113-a0ef-79ea1272019b). Hosted files in videos/ removed about 10 minutes after both were accepted.",
    "instagram_media_id": "18114973403192003",
    "facebook_video_id": "1800231534378312",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-24",
+     "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 49,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-24",
@@ -2740,6 +2783,46 @@
      "note": "about 12:53 UTC / 18:23 IST, 11 minutes after upload; uploadStatus processed, privacy public, madeForKids false, duration 59 s"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 44.8,
+   "voice": "elevenlabs",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation, word timings read straight from the generation words array via kit/voice_eleven.py, matched 78/78",
+   "generations": 1,
+   "characters": 635,
+   "credits_used": 317.5,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala porch, shop interior and night yard), scheduled daily run; project 2026-12-24-star-goat",
+   "topic": "The goat who ate the Christmas star (original made-up story for Christmas Eve): Minnu the kid goat eats the paper star Appu spent a week making; the shop has sold out of stars; Appooppan hangs the bare bamboo frame on a pole anyway and the neighbours laugh; then the Christmas Eve full moon rises and Appu nudges the pole until the moon sits exactly in the middle of the frame; the neighbours photograph 'the best star on the road'; Minnu stares at the moon, licks her lips and hops on a crate: after the star, she is going for the moon. The alignment is a framing trick (Appu moves the pole), never a claim about the real moon's size.",
+   "hook": "ക്രിസ്മസ് നക്ഷത്രം തിന്നത് ഒരു ആടാണ്!",
+   "cover_text": "നക്ഷത്രം തിന്നത് / ഒരു ആട്!",
+   "candidate_hooks": [
+    "ക്രിസ്മസ് നക്ഷത്രം തിന്നത് ഒരു ആടാണ്!",
+    "ഈ വർഷത്തെ ഏറ്റവും വലിയ ചന്ദ്രൻ, ഒരു ആട് തിന്ന നക്ഷത്രത്തിനുള്ളിൽ!",
+    "ആട് നക്ഷത്രം തിന്നു, ചന്ദ്രൻ ആ കൂട്ടിൽ ഇരുന്നു!"
+   ],
+   "timely": "Christmas Eve in Kerala, and the 24 Dec 2026 full moon is the closest supermoon of 2026 (Space.com: peak illumination 01:28 UTC, moon 356,740 km away; Sky at Night: closest approach 08:30 UTC, 'the biggest, brightest full Moon of 2026'). Sky at Night says the size difference is essentially imperceptible to the eye, so neither the script nor the caption claims the moon looks visibly bigger; the script says 'the biggest full moon of the year' only. 'today moon' was also a Google Trends India topic (5K+).",
+   "sources": [
+    "Original fiction (animal twist); no real person, deity or belief involved",
+    "Space.com, December 2026 full Moon / supermoon (peak 01:28 UTC 24 Dec, 356,740 km)",
+    "BBC Sky at Night Magazine, December 2026 full Moon (closest approach 08:30 UTC, size difference essentially imperceptible)"
+   ],
+   "references": [
+    "SCMP: China's AI pet dramas, 59-second ginger-cat clip on RedNote (platform per the image credit; the article headline says 100 million and the body says almost 150 million views; read from the article text, not the platform page); pattern taken: a humble animal in a human situation gets a rags-to-riches reversal",
+    "The Daily Guardian: AI cat switching instruments, 'more than six million views on X' (TikTok origin), read from the article text; pattern taken: one chaotic animal with an annoyed human witness",
+    "Dino Mukk (Malayalam AI mockumentary): 'surpassing 2.2 million organic views' per animationxpress, bizzbuzz and filmibeat (they give 2.1 to 2.2 million), read from article text; pattern taken: deadpan narration of an absurd premise in a real Kerala setting"
+   ],
+   "research_gaps": "WebFetch refused the Google Trends India RSS (PROVENANCE_REQUIRED); read https://trends.google.com/trending?geo=IN through a search result instead. The reel pages themselves need a sign-in, so none of the three reference view counts was read from a platform counter; all come from news article text.",
+   "variety": "opens on an extreme close-up of the goat chewing a red paper scrap with the half-eaten star behind (earlier animal Reels opened on a monkey, a gecko, a rooster, a cat, a dog, a duck, a parrot); new set of a porch at golden hour, a shop with an empty star rack, and a dusk-to-night yard with a bamboo pole; shape = loss, clever reframe, then the real moon completes the frame, last shot loops back to the goat and the star",
+   "cast_note": "Minnu (kid goat), Appu, Appooppan, Raman, Chechi, shopkeeper; see cast['instagram-facebook-3d'] entries dated 2026-12-24",
+   "status": "Posted about 19:50 IST on 2026-12-24. Facebook accepted at the first call (connection 027fe940-e565-89d2-9ea3-248ad70931c3). Instagram answered 'Video is still processing' on the first call; after about 2 min and a new_media check (no new post), the second call published it (connection 02710442-2022-8113-a0ef-79ea1272019b). Hosted mp4 and cover removed from videos/ after about 10 min.",
+   "instagram_media_id": "18133915894912792",
+   "facebook_video_id": "2400281764073159",
+   "stats": []
   }
  ],
  "look_test": {
@@ -2860,7 +2943,13 @@
    "look (2026-12-22)": "3d; project 2026-12-22-parrot-cooker (work folder, not in kit/): src/critters.js (Parrot class + drawParrot, makeCage, makeCloth, makeCooker, makeStove, xmasStar, bananaBunch, jar, ricePlate) + toon.js (santa-slippers superset) + shots.js (25 shots: Kerala kitchen and living room with a TV film canvas texture)",
    "Pachu": "pet parrot (rose-ringed parakeet): bright green body, red hooked beak, pink-and-black neck ring, teal tail, blush cheeks; lives in a gold dome cage; moods neutral happy shock sly sulk angry proud whistle; whistles in a rising-falling glide, sound arcs and music notes float out",
    "Amma (2026-12-22 look)": "mother: pink body with cream apron, black hair bun, blush",
-   "Achan": "father: teal check shirt with cream collar, moustache; angry finger-wagging when blaming the cooker"
+   "Achan": "father: teal check shirt with cream collar, moustache; angry finger-wagging when blaming the cooker",
+   "Minnu": "kid goat (2026-12-24): cream body with brown patches, brown sideways ears, short thick pale horns, pointed goatee, red collar with a gold bell, amber eyes with slit pupils; moods neutral happy sly shock sad proud sleep hungry; chews paper, rears up on hind legs, hops on a crate",
+   "code_goat (2026-12-24)": "project 2026-12-24-star-goat (work folder, not in kit/): src/critters.js (drawGoat, Goat class, StarBoard = bamboo star frame with bite-away paper panels, makeMoon, moonBehind, starField, palm, bambooPole, ledStar, starRack, phoneProp) + toon.js (santa-slippers superset) + captions.js patch (keeps Malayalam letters when matching caption words) + shots.js (26 shots)",
+   "Appu (2026-12-24 look)": "small boy: red beanie, blue overalls over a yellow top, red tie, freckles (same as earlier Appu)",
+   "Appooppan (2026-12-24 look)": "tan striped shirt, white scarf, glasses, grey moustache, bald (same as earlier Appooppan)",
+   "Shopkeeper (2026-12-24)": "shopkeeper: orange shirt, dark cap, cream apron, moustache, glasses; stands behind the counter",
+   "Raman / Chechi (2026-12-24 look)": "neighbours: Raman green shirt, yellow cap, moustache; Chechi lilac check dress with a pink flower (same as earlier)"
   },
   "3d-banana-tales": {
    "look": "3d",
