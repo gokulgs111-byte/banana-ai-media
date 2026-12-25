@@ -92,6 +92,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 22,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, inside-out what-happens-if explainer)"
     }
    ],
    "look": "pre-test"
@@ -195,6 +202,13 @@
      "youtube_likes": 29,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 5439,
+     "youtube_likes": 29,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, user-requested cartoon story (no burned captions))"
     }
    ],
    "look": "pre-test"
@@ -284,6 +298,13 @@
      "youtube_likes": 5,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 525,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, legend explainer (English because ElevenLabs plan is free; edge-tts Andrew))"
     }
    ],
    "look": "pre-test"
@@ -374,6 +395,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:50 UTC / 18:20 IST on 2026-12-20; views via YouTube API videos.statistics (Zapier raw GET)"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 15,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, user-requested cartoon vocabulary song (burned-in Malayalam subtitles))"
     }
    ]
   },
@@ -481,6 +509,13 @@
      "youtube_likes": 241,
      "youtube_comments": 2,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 11046,
+     "youtube_likes": 241,
+     "youtube_comments": 2,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, Tall Tale 3D (first 3D look test; the template's example story re-voiced with ElevenLabs))"
     }
    ]
   },
@@ -582,6 +617,13 @@
      "youtube_likes": 1,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 337,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, Banana Tales micro-story (Legend look, first lane-B video; Banana mascot cast drawn by src/core/tale.js))"
     }
    ]
   },
@@ -822,6 +864,13 @@
      "youtube_likes": 42,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 10510,
+     "youtube_likes": 42,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, Malayalam lane-A explainer (3D look): Meenu and Appooppan do the chickpea test on the rising Moon at a Kerala dusk yard; POV shots, time-lapse moonrise, brain and calendar overlays; loop back to the opening shot)"
     }
    ]
   },
@@ -1005,6 +1054,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 1845,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, English lane-A explainer (3D look): Gus and Pip on a dusk main street log the sunset time; calendar, notebook-log, clock-day vs sun-day cards, sliding-noon strip, tug-of-war between shrinking days and sliding noon; loop back to the opening street at the shortest day)"
     }
    ]
   },
@@ -1176,6 +1232,13 @@
      "youtube_likes": 111,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 10748,
+     "youtube_likes": 111,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, true-story)"
     }
    ]
   },
@@ -1348,6 +1411,13 @@
      "youtube_likes": 279,
      "youtube_comments": 6,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 18033,
+     "youtube_likes": 279,
+     "youtube_comments": 6,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, explainer)"
     }
    ]
   },
@@ -1521,6 +1591,13 @@
      "youtube_likes": 58,
      "youtube_comments": 2,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 8852,
+     "youtube_likes": 58,
+     "youtube_comments": 2,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, banana-tale)"
     }
    ]
   },
@@ -1697,6 +1774,13 @@
      "youtube_likes": 66,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 3519,
+     "youtube_likes": 66,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, true-story)"
     }
    ]
   },
@@ -1860,6 +1944,13 @@
      "youtube_likes": 192,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 22089,
+     "youtube_likes": 192,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, banana-tale)"
     }
    ]
   },
@@ -2028,6 +2119,13 @@
      "youtube_likes": 14,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 1189,
+     "youtube_likes": 14,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, explainer)"
     }
    ]
   },
@@ -2183,6 +2281,13 @@
      "youtube_likes": 16,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 2336,
+     "youtube_likes": 16,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, explainer)"
     }
    ]
   },
@@ -2329,6 +2434,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 1060,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, true-story)"
     }
    ]
   },
@@ -2457,6 +2569,13 @@
      "youtube_likes": 36,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 6612,
+     "youtube_likes": 36,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, explainer)"
     }
    ]
   },
@@ -2579,6 +2698,13 @@
      "youtube_likes": 7,
      "youtube_comments": 1,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 1034,
+     "youtube_likes": 7,
+     "youtube_comments": 1,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, banana-tale)"
     }
    ]
   },
@@ -2682,6 +2808,13 @@
      "youtube_likes": 9,
      "youtube_comments": 0,
      "note": "YouTube Data API videos.list via Zapier, about 12:42 UTC / 18:12 IST"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 1593,
+     "youtube_likes": 11,
+     "youtube_comments": 0,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, true-story)"
     }
    ]
   },
@@ -2781,6 +2914,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 12:53 UTC / 18:23 IST, 11 minutes after upload; uploadStatus processed, privacy public, madeForKids false, duration 59 s"
+    },
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 1394,
+     "youtube_likes": 21,
+     "youtube_comments": 1,
+     "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, banana-tale)"
     }
    ]
   },
@@ -2823,6 +2963,51 @@
    "instagram_media_id": "18133915894912792",
    "facebook_video_id": "2400281764073159",
    "stats": []
+  },
+  {
+   "date": "2026-12-25",
+   "track": "youtube",
+   "lang": "ml",
+   "lane": "A",
+   "format": "explainer",
+   "look": "3d",
+   "duration_s": 33.9,
+   "voice": "elevenlabs Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation (flow WKNgMYGQB2V3Ci8kSAlW); word timings from the generation words array via kit/voice_eleven.py, matched 56/56",
+   "generations": 1,
+   "characters": 437,
+   "credits_used": 218.5,
+   "topic": "Why blue is the hardest colour in New Year's Eve fireworks: each colour comes from a metal (strontium red, sodium yellow, barium green, copper blue); heat excites the electrons and they give out light; copper blue only shows in a narrow temperature window, too hot or too cool and it washes out. Told as a night-beach story with Nandu and Chechi waiting for the blue shell. No temperatures or recipes given.",
+   "hook": "ന്യൂ ഇയർ വെടിക്കെട്ടിൽ ഏറ്റവും പ്രയാസമുള്ള നിറം നീലയാണ്.",
+   "cover_text": "ഏറ്റവും പ്രയാസം|നീല നിറം",
+   "title": "വെടിക്കെട്ടിൽ നീല നിറം പ്രയാസം എന്തുകൊണ്ട്? Blue fireworks #shorts",
+   "youtube": "R2I2n18gUOw",
+   "candidate_hooks": [
+    "ന്യൂ ഇയർ വെടിക്കെട്ടിൽ ഏറ്റവും പ്രയാസമുള്ള നിറം നീലയാണ്. (used)",
+    "വെടിക്കെട്ടിലെ ഓരോ നിറവും ഒരു ലോഹമാണ്.",
+    "അടുക്കളയിലെ ഉപ്പ് വെടിക്കെട്ടിൽ മഞ്ഞ നിറമാകും (rejected: loosely accurate)"
+   ],
+   "cast": "Nandu (kid, orange body, blue cap, cream scarf, blush) and Chechi (older sister, purple body, dark bun, yellow scarf, glasses); cartoon cut-outs on a night Kerala beach with palms, a lantern barge and a crowd of silhouettes; particle-burst fireworks; 2D overlays: colour swatches, element tiles (Sr, Na, Ba, Cu), atom diagram with an electron jump, and a vertical heat gauge with a narrow blue zone. Code: kit/examples/firework-blue-explainer (shots.js)",
+   "timely": "New Year's Eve (31 Dec) is six days away, so the fireworks-colour question is seasonal. Google Trends India RSS refused and the stored Trends page was stale, so no live Kerala trend was used. Rejected: Earth perihelion on 3 Jan 2027, Moon/sun/season topics already posted in December.",
+   "sources": [
+    "PBS NOVA, The science of fireworks (red strontium/lithium, yellow sodium, green barium, blue copper; blue hardest, copper compound washes out to white if too hot)",
+    "USGS, What minerals produce the colors in fireworks? (Sr red, Na yellow, Ba green, Cu blue)",
+    "Northeastern University News, The science behind fireworks (copper salt needs a very precise temperature; too hot or too cool and the colour washes out)"
+   ],
+   "research_gaps": "Google Trends India RSS via WebFetch was refused (PROVENANCE_REQUIRED) and the Trends page found by search was a stale copy dated 23 Oct, so no live Trends data was used. The most-viewed-Shorts search returned only generic pages, so only the known pattern was applied (surprising specific claim first, one twist, loop back to the first line).",
+   "variety": "New cast (Nandu, Chechi) and new setting (night beach, crowd, palms, particle fireworks) versus the last five YouTube posts (frost in Munnar, Rjukan mirrors, Christmas lights on a porch, Santa slippers tale, Jingle Bells in space, tea notebook tale); two diagram-led chemistry beats (element tiles, atom, heat gauge); structure is claim -> colours appear but blue does not -> metals -> copper -> narrow heat window -> blue finally blooms -> loop back to the opening claim and framing.",
+   "structure": "9 lines, 15 shots: wide beach and colour swatches (hook); red/yellow/green bloom; blue fizzles to white; Nandu asks; Chechi explains colours come from metals; atom diagram with electron jump; Sr, Na, Ba tiles over bursts; Cu tile; heat gauge too hot and too cool; gauge exact; big blue burst with the kids cheering; loop to the opening framing with sparkles",
+   "build": "kit/examples/firework-blue-explainer (script.json, shots.js); software GL render at res 0.6, 338 s; two rounds of fixes (sky wash, white faces, faint bursts, caption overlap, tile text overflow)",
+   "posted": "about 18:00 IST on 2026-12-25",
+   "status": "Posted public via Zapier youtube_upload_video at the first call (thumbnail accepted; uploadStatus uploaded, madeForKids false, defaultLanguage and defaultAudioLanguage ml, duration PT34S). Hosted mp4 and cover removed from videos/ after about 10 min.",
+   "stats": [
+    {
+     "checked": "2026-12-25",
+     "youtube_views": 0,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "minutes after upload (uploadStatus uploaded, still processing)"
+    }
+   ]
   }
  ],
  "look_test": {
@@ -2964,6 +3149,13 @@
    "Appooppan (2026-12-22 story)": "same cream striped shirt, blue scarf, glasses, grey moustache; plus blue slippers with a squeaky left foot (running gag)",
    "Kuttan": "tea-shop owner (chaya kada), cream shirt, green apron, red towel around the neck, black crop hair, black moustache, blush; added 2026-12-24 for the tea-notebook Banana Tale (see kit/examples/tea-notebook-banana-tale)",
    "Appooppan (2026-12-24 story)": "same cream striped shirt, blue scarf, glasses, grey moustache, blue slippers; has had free tea at Kuttan's shop for 40 years (Kuttan's notebook: Appooppan gave him Rs 500 in 1986 to start the shop)"
+  },
+  "3d-firework-blue": {
+   "look": "3d",
+   "code": "kit/examples/firework-blue-explainer (shots.js: night beach set with palms, lantern barge and crowd silhouettes; burst() particle fireworks; swatches, element tile(), drawAtom(), gauge() overlays)",
+   "Nandu": "kid, orange body, blue cap, cream scarf, blush (height 1.25)",
+   "Chechi": "older sister, purple body, dark bun, yellow scarf, glasses (height 1.6)",
+   "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
   }
  }
 }

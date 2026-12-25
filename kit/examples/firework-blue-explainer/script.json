@@ -1,0 +1,50 @@
+{
+ "title": "Why blue is the hardest colour in New Year fireworks",
+ "voice": "elevenlabs-sandhosh",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bounce",
+ "hook": "ന്യൂ ഇയർ വെടിക്കെട്ടിൽ ഏറ്റവും പ്രയാസമുള്ള നിറം നീലയാണ്.",
+ "cover": {
+  "text": [
+   "ഏറ്റവും പ്രയാസം",
+   "നീല നിറം"
+  ]
+ },
+ "sources": [
+  "PBS NOVA, 'The science of fireworks' (red from strontium and lithium, orange from calcium, yellow from sodium, green from barium; blue is a copper-based colour; heat excites electrons in the metal atoms and when they fall back they release light; blue is the hardest because the copper compound burns at a very high temperature and must be brought out without overheating, or it washes out to white)",
+  "USGS, 'What minerals produce the colors in fireworks?' (red = strontium, yellow = sodium, green = barium, blue = copper; orange = strontium + sodium; silvery white = titanium/zirconium/magnesium alloys)",
+  "Northeastern University News, 'The science behind fireworks' (metal salts heated, electrons jump to higher energy and release light as they fall back; the copper salt needs a very precise temperature to emit blue, if it burns too hot or too cool the colour washes out to a lighter blue)",
+  "Context: New Year's Eve is Thursday 31 Dec 2026, six days from the posting date (25 Dec 2026). The story of Nandu and his sister is an original cartoon framing; the video states no temperatures and no recipes."
+ ],
+ "lines": [
+  {
+   "text": "ന്യൂ ഇയർ വെടിക്കെട്ടിൽ ഏറ്റവും പ്രയാസമുള്ള നിറം നീലയാണ്."
+  },
+  {
+   "text": "ചുവപ്പും മഞ്ഞയും പച്ചയും വിരിഞ്ഞു. നീല മാത്രം വന്നില്ല."
+  },
+  {
+   "text": "നന്ദു ചോദിച്ചു, നീല എവിടെ?"
+  },
+  {
+   "text": "ഓരോ നിറവും ഓരോ ലോഹത്തിൽ നിന്നാണ്. ചൂടാകുമ്പോൾ അത് വെളിച്ചം വിടും."
+  },
+  {
+   "text": "സ്ട്രോൺഷ്യം ചുവപ്പ്, സോഡിയം മഞ്ഞ, ബേരിയം പച്ച."
+  },
+  {
+   "text": "നീലയ്ക്ക് വേണ്ടത് ചെമ്പാണ്."
+  },
+  {
+   "text": "പക്ഷേ ചൂട് അല്പം കൂടിയാലും കുറഞ്ഞാലും നീല മങ്ങിപ്പോകും."
+  },
+  {
+   "text": "ചൂട് കൃത്യമായാൽ മാത്രം ആകാശത്ത് നീല വിരിയും."
+  },
+  {
+   "text": "അതുകൊണ്ടാണ് ന്യൂ ഇയർ വെടിക്കെട്ടിൽ നീല ഏറ്റവും പ്രയാസം."
+  }
+ ]
+}
