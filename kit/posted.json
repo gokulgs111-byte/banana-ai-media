@@ -3090,7 +3090,7 @@
    "instagram_media_id": "17891334648505217",
    "facebook_video_id": "1231903722739350",
    "posted": {
-    "instagram": "posted by hand at the user's request about 20:35 IST: publish_video kept answering 'Video is still processing' (3 calls), so the Reel was published through the Graph API on the same Zapier connection (media container 17929644519280888, waited for FINISHED, then media_publish)",
+    "instagram": "posted by hand at the user's request 22:42 IST (17:12 UTC): publish_video kept answering 'Video is still processing' (3 calls), so the Reel was published through the Graph API on the same Zapier connection (media container 17929644519280888, waited for FINISHED, then media_publish)",
     "facebook": "accepted by Zapier page_video (id 1231903722739350)"
    },
    "status": "facebook posted; instagram posted (late, via Graph API container)",
