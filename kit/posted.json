@@ -3087,13 +3087,13 @@
    "structure": "hook (slip of tongue, six months) > tapas and Brahma > gods' fear > Saraswati on the tongue > the wish for sleep (Kumbhakarna's own voice) > Ravana pleads, Brahma's six months and one day (Brahma's own voice) > drums and elephants > he wakes and eats > Tiruppavai tenth verse in Dhanu masam > loop back to the hook",
    "cast": "Kumbhakarna, Ravana, Brahma, Saraswati, devas, gopikas, elephants, drums, feast: see cast['instagram-facebook-myth']",
    "build": "software-GL render 1320 frames at 24 fps, res 0.6, about 9.5 min; 40 shots; share copy 19.9 MB with the cover on the first frames",
-   "instagram_media_id": null,
+   "instagram_media_id": "17891334648505217",
    "facebook_video_id": "1231903722739350",
    "posted": {
-    "instagram": "NOT posted: publish_video answered 'Video is still processing' twice (about 2 min apart, new_media showed no new post between the calls, and none 10 min later); skipped per the two-failures rule. The mp4 and cover stay in videos/ (see pending_instagram)",
+    "instagram": "posted by hand at the user's request about 20:35 IST: publish_video kept answering 'Video is still processing' (3 calls), so the Reel was published through the Graph API on the same Zapier connection (media container 17929644519280888, waited for FINISHED, then media_publish)",
     "facebook": "accepted by Zapier page_video (id 1231903722739350)"
    },
-   "status": "facebook posted; instagram not posted (see posted.instagram)",
+   "status": "facebook posted; instagram posted (late, via Graph API container)",
    "stats": []
   }
  ],
@@ -3252,19 +3252,5 @@
    "Chechi": "older sister, purple body, dark bun, yellow scarf, glasses (height 1.6)",
    "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
   }
- },
- "pending_instagram": {
-  "date": "2026-12-25",
-  "reason": "Instagram publish_video answered 'Video is still processing' on two calls; skipped per the two-failures rule",
-  "video": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-25-kumbhakarna-sleep.mp4",
-  "cover": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-25-kumbhakarna-sleep-cover.jpg",
-  "params": {
-   "selected_api": "InstagramBusinessCLIAPI",
-   "action": "publish_video",
-   "connection_id": "02710442-2022-8113-a0ef-79ea1272019b",
-   "instagramPageId": "17841468426629096",
-   "caption": "ഒരു നാക്കുപിഴ കാരണം, കുംഭകർണ്ണൻ ആറു മാസം ഉറങ്ങി!\nഐതിഹ്യം പറയുന്നു: വരം ചോദിക്കാൻ വന്ന കുംഭകർണ്ണന്റെ നാവിൽ ദേവി സരസ്വതി ഇരുന്നു.\nധനുമാസ പുലരിയിൽ പാടുന്ന തിരുപ്പാവൈയുടെ പത്താം പാട്ടിലും ഈ ഉറക്കത്തിന്റെ പേരുണ്ട്.\nഈ ഐതിഹ്യത്തിന് പല പതിപ്പുകൾ ഉണ്ട്; വാൽമീകി രാമായണത്തെ ആസ്പദമാക്കിയ ഒരു പതിപ്പാണിത്.\n\n#malayalam #kerala #കുംഭകർണ്ണൻ #kumbhakarna #ramayana #brahma #dhanumasam #shorts"
-  },
-  "note": "Facebook already has this video (id 1231903722739350). After posting to Instagram, git rm the two files in videos/ and delete this object."
  }
 }
