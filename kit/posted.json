@@ -2200,6 +2200,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2358,6 +2364,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 68,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
     }
    ],
    "posted": true,
@@ -2504,6 +2516,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2637,6 +2655,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 51,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 51,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2757,6 +2781,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 35,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 35,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2864,6 +2894,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:50 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 49,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 49,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2962,7 +2998,14 @@
    "status": "Posted about 19:50 IST on 2026-12-24. Facebook accepted at the first call (connection 027fe940-e565-89d2-9ea3-248ad70931c3). Instagram answered 'Video is still processing' on the first call; after about 2 min and a new_media check (no new post), the second call published it (connection 02710442-2022-8113-a0ef-79ea1272019b). Hosted mp4 and cover removed from videos/ after about 10 min.",
    "instagram_media_id": "18133915894912792",
    "facebook_video_id": "2400281764073159",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-25",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 9,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-25",
@@ -3008,6 +3051,50 @@
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 55.0,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Kumbhakarna = Manikandan (plCCleW96zuIARiGuSeH), Brahma = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4; 5 blocks, one generation each, word counts matched 27/5/12/6/38",
+   "generations": 5,
+   "characters": 714,
+   "credits_used": 357,
+   "format": "Malayalam mythology Reel (myth look: flat cut-outs in 3D hill, night and gopuram sets), multi-voice cast; scheduled daily run; project 2026-12-25-kumbhakarna-sleep",
+   "topic": "Kumbhakarna: one slip of the tongue, six months of sleep. Told as 'the legend says': Kumbhakarna does tapas, Brahma appears, the gods fear he will harm the world and call Saraswati who sits on his tongue, he asks for sleep instead of a great boon, Ravana pleads and Brahma grants six months asleep and one day awake; to wake him in the war a thousand drums sound and elephants walk over him, then he eats a mountain of food; the Tiruppavai tenth verse (sung in Dhanu masam dawns) asks a sleeping girl whether Kumbhakarna gave her his sleep.",
+   "hook": "ഒരു നാക്കുപിഴ കാരണം, കുംഭകർണ്ണൻ ആറു മാസം ഉറങ്ങി!",
+   "cover_text": "ആറു മാസം / ഉറക്കം!",
+   "candidate_hooks": [
+    "ഒരു നാക്കുപിഴ കാരണം, കുംഭകർണ്ണൻ ആറു മാസം ഉറങ്ങി!",
+    "ആറു മാസം ഉറങ്ങിയ ഒരാളെ ഉണർത്താൻ ആനകൾ വേണ്ടിവന്നു!",
+    "ഇന്നത്തെ തിരുപ്പാവൈ പാട്ടിൽ കുംഭകർണ്ണന്റെ ഉറക്കം!"
+   ],
+   "timely": "Dhanu masam (Malayalam month) dawn season: the tenth Tiruppavai verse, sung in Dhanurmasam, asks the sleeping girl whether Kumbhakarna gave her his sleep (25 Dec 2026 = day 9 of Dhanu masam per hindu-blog.com panchang). Also Christmas Day, a holiday sleep-in. Nothing mythology-related was trending on Google Trends India (sk83 lottery, '25 December', bullion rates).",
+   "sources": [
+    "Valmiki Ramayana, Uttara Kanda ch. 10 (wisdomlib): Sarasvati enters his mouth, he asks to sleep for many years",
+    "Wikipedia 'Kumbhakarna': popular retelling, Ravana asks for relief, six months asleep at a time",
+    "Valmiki Ramayana, Yuddha Kanda sarga 61 v.28 (sanskritdocuments.org): six months asleep, one day awake",
+    "Valmiki Ramayana, Yuddha Kanda sarga 60 (sanskritdocuments.org): drums, a thousand elephants, a huge feast",
+    "Tiruppavai verse 10 (Wikipedia/bharatpedia 'Thiruppavai'; vimshine blog commentary)",
+    "Versions differ; told as 'the legend says' and the caption says there are several versions"
+   ],
+   "research_gaps": "Google Trends India RSS was refused by WebFetch (PROVENANCE_REQUIRED); used trends.google.com/trending?geo=IN instead. The reference examples' view counts were read from news articles about the videos, not from the social pages themselves.",
+   "variety": "opens on an extreme close-up of the hero asleep on his feet (snore, Zzz), pulls back to the lying giant, then a three-voice story across four sets (day hills, dusk hills, night hills, gopuram dawn)",
+   "structure": "hook (slip of tongue, six months) > tapas and Brahma > gods' fear > Saraswati on the tongue > the wish for sleep (Kumbhakarna's own voice) > Ravana pleads, Brahma's six months and one day (Brahma's own voice) > drums and elephants > he wakes and eats > Tiruppavai tenth verse in Dhanu masam > loop back to the hook",
+   "cast": "Kumbhakarna, Ravana, Brahma, Saraswati, devas, gopikas, elephants, drums, feast: see cast['instagram-facebook-myth']",
+   "build": "software-GL render 1320 frames at 24 fps, res 0.6, about 9.5 min; 40 shots; share copy 19.9 MB with the cover on the first frames",
+   "instagram_media_id": null,
+   "facebook_video_id": "1231903722739350",
+   "posted": {
+    "instagram": "NOT posted: publish_video answered 'Video is still processing' twice (about 2 min apart, new_media showed no new post between the calls, and none 10 min later); skipped per the two-failures rule. The mp4 and cover stay in videos/ (see pending_instagram)",
+    "facebook": "accepted by Zapier page_video (id 1231903722739350)"
+   },
+   "status": "facebook posted; instagram not posted (see posted.instagram)",
+   "stats": []
   }
  ],
  "look_test": {
@@ -3095,7 +3182,15 @@
    "code (2026-12-21)": "project 2026-12-21-matsya-fish: src/core/myth.js patched (look flags bun, beard; looks manu, sage), new src/core/matsya.js (drawFish, drawHands, drawPot, drawWell, drawBoat, drawGlobe, drawMoon, drawLotus, serpent2D, waterSet) (work folder, not in kit/)",
    "Dattatreya (2026-12-23)": "sage with a tall jata bun and two side locks, long black beard, three white ash lines on the forehead, rudraksha bead swags, saffron dhoti with a rust hem, no crown; laughs while walking; voice Jijo gdIFXQafoBmNgijqNJbX",
    "King Yadu (2026-12-23)": "young king with a gold royal crown, moustache, gold hoop earrings and jewels, red sash, white dhoti with a red hem; startled then amazed; voice Pranav JIvJh3EXj64IfmuvX7gI",
-   "Child, arrow-maker, python and bee (2026-12-23)": "child in a red dhoti with a gold hem arms up laughing; arrow-maker (cowherd look) with a red turban and white sash, an arrow in hand, a king's procession of three red-turbaned soldiers; flat cut-out python (round green head, spots, red forked tongue, coils) and a yellow-black bee with big eyes and clear wings, pink and yellow and purple flowers; no spoken lines; project 2026-12-23-dattatreya-gurus: src/core/myth.js patched (work folder, not in kit/): looks sage, yadu, child; flags jata, beard, ash, beads; src/core/datta.js drawPython/drawBee/drawFlower"
+   "Child, arrow-maker, python and bee (2026-12-23)": "child in a red dhoti with a gold hem arms up laughing; arrow-maker (cowherd look) with a red turban and white sash, an arrow in hand, a king's procession of three red-turbaned soldiers; flat cut-out python (round green head, spots, red forked tongue, coils) and a yellow-black bee with big eyes and clear wings, pink and yellow and purple flowers; no spoken lines; project 2026-12-23-dattatreya-gurus: src/core/myth.js patched (work folder, not in kit/): looks sage, yadu, child; flags jata, beard, ash, beads; src/core/datta.js drawPython/drawBee/drawFlower",
+   "Kumbhakarna (2026-12-25)": "violet skin, gold royal crown, white horns, small fangs, big mustache, fat body, red sash with bead garlands, red dhoti with gold hem; voice Manikandan plCCleW96zuIARiGuSeH; the giant version is the same card drawn at 4.6 m and tipped onto its side (state flag lie)",
+   "Ravana (2026-12-25)": "blue skin, royal crown, mustache, horns, four small extra heads behind the main head, dark red sash and dhoti; no own voice (narrator speaks)",
+   "Brahma (2026-12-25)": "gold skin, kiritam crown, long white beard, white dhoti with gold hem, white sash, sunburst behind him; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "Saraswati (2026-12-25)": "pale skin, white sari, tiara, long black hair, lotus in hand; no own voice",
+   "Devas (2026-12-25)": "three small gods with kiritam crowns and no namam: blue, gold and green skin (deva1, deva2, deva3); no own voices",
+   "Gopikas (2026-12-25)": "girls in a neela-style sari look without crown or nose ring, in orange, green, gold, red and purple saris, carrying diyas; the sleeping friend wears purple",
+   "Elephants, drums and feast (2026-12-25)": "Kerala-style tuskers with grey bodies, red saddle cloth with gold fringe and gold forehead plate (drawElephant); three big war drums with gold-banded rims and two sticks (drawDrum); a rice mountain with laddus, bananas and pots on a banana leaf (drawFeast)",
+   "code (2026-12-25)": "project 2026-12-25-kumbhakarna-sleep: src/core/myth.js patched (MYTH_LOOKS kumbha, ravana, brahma, saraswati, deva1-3; flags heads, horns, beard, fangs), fx.js font stack now includes NotoML (Malayalam stamps), new src/core/kumbha.js (drawElephant, drawDrum, drawFeast, iconCrown, iconBed, iconMoon, iconSun, bubble, zzz, headIcon, sleepWave) (work folder, not in kit/). The lie flag pivots at card y=520, so a lying card's body centre sits 72 px left of the card centre; hill terrain is about 0.21 m above y=0"
   },
   "instagram-facebook-3d": {
    "look": "3d",
@@ -3157,5 +3252,19 @@
    "Chechi": "older sister, purple body, dark bun, yellow scarf, glasses (height 1.6)",
    "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL"
   }
+ },
+ "pending_instagram": {
+  "date": "2026-12-25",
+  "reason": "Instagram publish_video answered 'Video is still processing' on two calls; skipped per the two-failures rule",
+  "video": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-25-kumbhakarna-sleep.mp4",
+  "cover": "https://raw.githubusercontent.com/gokulgs111-byte/banana-ai-media/main/videos/2026-12-25-kumbhakarna-sleep-cover.jpg",
+  "params": {
+   "selected_api": "InstagramBusinessCLIAPI",
+   "action": "publish_video",
+   "connection_id": "02710442-2022-8113-a0ef-79ea1272019b",
+   "instagramPageId": "17841468426629096",
+   "caption": "ഒരു നാക്കുപിഴ കാരണം, കുംഭകർണ്ണൻ ആറു മാസം ഉറങ്ങി!\nഐതിഹ്യം പറയുന്നു: വരം ചോദിക്കാൻ വന്ന കുംഭകർണ്ണന്റെ നാവിൽ ദേവി സരസ്വതി ഇരുന്നു.\nധനുമാസ പുലരിയിൽ പാടുന്ന തിരുപ്പാവൈയുടെ പത്താം പാട്ടിലും ഈ ഉറക്കത്തിന്റെ പേരുണ്ട്.\nഈ ഐതിഹ്യത്തിന് പല പതിപ്പുകൾ ഉണ്ട്; വാൽമീകി രാമായണത്തെ ആസ്പദമാക്കിയ ഒരു പതിപ്പാണിത്.\n\n#malayalam #kerala #കുംഭകർണ്ണൻ #kumbhakarna #ramayana #brahma #dhanumasam #shorts"
+  },
+  "note": "Facebook already has this video (id 1231903722739350). After posting to Instagram, git rm the two files in videos/ and delete this object."
  }
 }
