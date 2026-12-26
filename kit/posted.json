@@ -2475,6 +2475,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 68,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 68,
+     "instagram_comments": 2
     }
    ],
    "posted": true,
@@ -2634,6 +2640,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2780,6 +2792,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 51,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 51,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2913,6 +2931,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 35,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 35,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3033,6 +3057,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 49,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 49,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3144,6 +3174,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 9,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 9,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3241,7 +3277,14 @@
     "facebook": "accepted by Zapier page_video (id 1231903722739350)"
    },
    "status": "facebook posted; instagram posted (late, via Graph API container)",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-26",
+     "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 75,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-26",
@@ -3279,6 +3322,51 @@
    "research_gaps": "Google Trends RSS unreachable; the Shorts pattern came from web search snippets only. Distances rounded: 91.4 million miles perihelion, 94.5 million aphelion, difference about 3.1 million miles ('a little over 3%'). The video's orbit drawing is exaggerated and labelled NOT TO SCALE.",
    "variety": "Differs from the earlier 'earliest sunset' explainer (Dec 12): different opening (a snowy hill with a smiling Sun and a kid with a thought bubble), real space shots with two Earths, a split-screen finish, and a different claim and twist.",
    "notes": "Run disclosure: one stray 'rm -rf review/f' was run on the run's own empty scratch folder (rule says no rm -rf); nothing of value deleted."
+  },
+  {
+   "date": "2026-12-26",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 41.3,
+   "voice": "elevenlabs",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation, word timings read straight from the generation words array via kit/voice_eleven.py, matched 75/75",
+   "generations": 1,
+   "characters": 576,
+   "credits_used": 288,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala main street, with original side-profile pigeon cut-outs), scheduled daily run; project 2026-12-26-pigeon-queue",
+   "topic": "The pigeons who started the queue (original made-up story): Gopi chettan's tea stall has no morning customers, so he scatters wheat for the pigeons; Pappu the pigeon brings ten friends who line up neatly; a passer-by sees a queue, asks what is sold, nobody knows, he joins anyway; the line grows, Gopi sells out; the shop next door pours out a bigger heap of wheat, the pigeons and the crowd move over; the twist: Gopi's biggest expense is now the pigeons' salary (Pappu holds a salary envelope). Loops back to the hook.",
+   "hook": "ഈ ചായക്കടയിൽ ആദ്യം ക്യൂ നിന്നത്, പ്രാവുകളാണ്!",
+   "cover_text": "പ്രാവുകളുടെ / ക്യൂ!",
+   "candidate_hooks": [
+    "ഈ ചായക്കടയിൽ ആദ്യം ക്യൂ നിന്നത്, പ്രാവുകളാണ്!",
+    "പ്രാവുകളുടെ ക്യൂ കണ്ട്, ആളുകളും ക്യൂ നിന്നു!",
+    "ഒരു പ്രാവ് കാരണം, ചായക്കടയിൽ ക്യൂ!"
+   ],
+   "timely": "Weak, said honestly: no dated hook was found for 26 Dec. Light year-end tie: Cochin Carnival 2026 runs to 1 Jan (Onmanorama, 7 and 17 Dec) so shop footfall and queues are on people's minds. Google Trends India RSS could not be read (WebFetch refused, PROVENANCE_REQUIRED); Kerala trends came only from generic news listing pages.",
+   "sources": [
+    "Original fiction (animal twist); no real person, deity or belief involved",
+    "Reference-pattern research only (nothing copied): see references"
+   ],
+   "references": [
+    "Kerala Police AI crow reel (Instagram), Onmanorama 6 Aug 2026: 'over one million' views (no exact figure shown; read from article text); pattern taken: an absurd animal surprise lands before the message",
+    "Ginger-cat underdog-to-millionaire AI video by 'Ansheng', 59 s, NewsBytes citing SCMP: 'nearly 150 million views by early June' as that page cites it (article text, not a platform counter); pattern taken: a humble animal with a small-to-big reversal arc",
+    "AI pet comedy reel (corgi vs Siamese cat arguing over sushi), vvideo.co case study: '35 million views across TikTok and Instagram Reels in 48 hours', 47 s, 3D stylised look (third-party blog, treated cautiously); pattern taken: tiny stakes plus a human-like argument"
+   ],
+   "research_gaps": "Google Trends India RSS refused by WebFetch (PROVENANCE_REQUIRED). The reel pages themselves need a sign-in, so all three reference view counts come from article or blog text, not from a platform counter. A Sheru Bhai AI lion page (9,753,618 views per a third-party report; a 99.8M figure unverified) was not counted.",
+   "variety": "opens on a row of pigeons queuing on a tea-stall floor (earlier animal Reels opened on a parrot in a kitchen, a goat on a porch, a duck in a school bag); street shop-queue setting with a crowd, a rival shop and a salary envelope twist; new original art: side-profile pigeon cut-outs (src/pigeon.js), Gopi chettan, the rival shopkeeper, queue crowd",
+   "structure": "hook (pigeons queue first) > empty stall > wheat for pigeons > Pappu brings friends > a man asks what is sold, nobody knows, joins > queue grows, sold out > rival pours bigger wheat heap, pigeons and crowd move > twist: the pigeons' salary > loop back to the hook",
+   "cast_note": "see cast['instagram-facebook-3d'] entries dated 2026-12-26 (Gopi chettan, Pappu and pigeons, rival shopkeeper, queue crowd)",
+   "build": "software-GL render 992 frames at 24 fps, res 0.6, about 9 min; 25 shots; share copy 15.1 MB with the cover on the first frames",
+   "instagram_media_id": "18173320624487531",
+   "facebook_video_id": "1172882799041190",
+   "posted": {
+    "facebook": "accepted by Zapier page_video at the first call about 19:44 IST (id 1172882799041190)",
+    "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call about 19:46 IST returned media id 18173320624487531"
+   },
+   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted",
+   "stats": []
   }
  ],
  "look_test": {
@@ -3413,7 +3501,13 @@
    "Appu (2026-12-24 look)": "small boy: red beanie, blue overalls over a yellow top, red tie, freckles (same as earlier Appu)",
    "Appooppan (2026-12-24 look)": "tan striped shirt, white scarf, glasses, grey moustache, bald (same as earlier Appooppan)",
    "Shopkeeper (2026-12-24)": "shopkeeper: orange shirt, dark cap, cream apron, moustache, glasses; stands behind the counter",
-   "Raman / Chechi (2026-12-24 look)": "neighbours: Raman green shirt, yellow cap, moustache; Chechi lilac check dress with a pink flower (same as earlier)"
+   "Raman / Chechi (2026-12-24 look)": "neighbours: Raman green shirt, yellow cap, moustache; Chechi lilac check dress with a pink flower (same as earlier)",
+   "look (2026-12-26)": "3d Tall Tale street (WD.mainStreet with custom shop list; GOPI TEA on the right, ROYAL TEA on the left), flat ink-outlined cut-outs; code project 2026-12-26-pigeon-queue (work folder, not in kit/): src/pigeon.js drawPigeon()/Pigeon class (side-profile pigeon, moods neutral/happy/smug/shock/angry/sad/worried/sleep, peck, wing, walk, fly, salary envelope, scarf)",
+   "Gopi chettan": "tea-stall owner, flat cut-out in a flat cap and green apron, moustache; moods bored, shock, shrug, laugh, worry (sweat); serves vadas and tea",
+   "Pappu": "the pigeon leader: blue-grey body with a red neck band (scarf), orange eye; brings ten friends; holds the salary envelope ('ശമ്പളം') in the twist",
+   "Pigeons (Pappu's friends)": "ten side-profile pigeons, blue-grey with a green-purple neck sheen, orange eyes, pink feet; queue in a neat row",
+   "Rival shopkeeper (Royal Tea)": "blue-jacketed shopkeeper in a dark hat and bow tie who pours a bigger heap of wheat from a sack",
+   "Queue crowd": "8 flat cut-out people (man in a boater hat with glasses and moustache, yellow top; others in blue, teal, pink, hats) who join any queue they see"
   },
   "3d-banana-tales": {
    "look": "3d",
