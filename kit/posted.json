@@ -99,6 +99,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, inside-out what-happens-if explainer)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 22,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ],
    "look": "pre-test"
@@ -209,6 +216,13 @@
      "youtube_likes": 29,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, user-requested cartoon story (no burned captions))"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 5439,
+     "youtube_likes": 28,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ],
    "look": "pre-test"
@@ -305,6 +319,13 @@
      "youtube_likes": 5,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, legend explainer (English because ElevenLabs plan is free; edge-tts Andrew))"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 525,
+     "youtube_likes": 5,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ],
    "look": "pre-test"
@@ -402,6 +423,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, user-requested cartoon vocabulary song (burned-in Malayalam subtitles))"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 15,
+     "youtube_likes": 0,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -516,6 +544,13 @@
      "youtube_likes": 241,
      "youtube_comments": 2,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, Tall Tale 3D (first 3D look test; the template's example story re-voiced with ElevenLabs))"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 11046,
+     "youtube_likes": 241,
+     "youtube_comments": 2,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -624,6 +659,13 @@
      "youtube_likes": 1,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, Banana Tales micro-story (Legend look, first lane-B video; Banana mascot cast drawn by src/core/tale.js))"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 337,
+     "youtube_likes": 1,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -871,6 +913,13 @@
      "youtube_likes": 42,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, Malayalam lane-A explainer (3D look): Meenu and Appooppan do the chickpea test on the rising Moon at a Kerala dusk yard; POV shots, time-lapse moonrise, brain and calendar overlays; loop back to the opening shot)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 10512,
+     "youtube_likes": 42,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -1061,6 +1110,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, English lane-A explainer (3D look): Gus and Pip on a dusk main street log the sunset time; calendar, notebook-log, clock-day vs sun-day cards, sliding-noon strip, tug-of-war between shrinking days and sliding noon; loop back to the opening street at the shortest day)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 1845,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -1239,6 +1295,13 @@
      "youtube_likes": 111,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, true-story)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 10749,
+     "youtube_likes": 111,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -1418,6 +1481,13 @@
      "youtube_likes": 279,
      "youtube_comments": 6,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, explainer)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 18033,
+     "youtube_likes": 279,
+     "youtube_comments": 6,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -1598,6 +1668,13 @@
      "youtube_likes": 58,
      "youtube_comments": 2,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, banana-tale)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 8852,
+     "youtube_likes": 58,
+     "youtube_comments": 2,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -1781,6 +1858,13 @@
      "youtube_likes": 66,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, true-story)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 3520,
+     "youtube_likes": 66,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -1951,6 +2035,13 @@
      "youtube_likes": 192,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, banana-tale)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 22091,
+     "youtube_likes": 192,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2126,6 +2217,13 @@
      "youtube_likes": 14,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, explainer)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 1189,
+     "youtube_likes": 14,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2294,6 +2392,13 @@
      "youtube_likes": 16,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, explainer)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 2337,
+     "youtube_likes": 16,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2453,6 +2558,13 @@
      "youtube_likes": 19,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, true-story)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 1060,
+     "youtube_likes": 19,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2594,6 +2706,13 @@
      "youtube_likes": 36,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, explainer)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 6669,
+     "youtube_likes": 36,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2729,6 +2848,13 @@
      "youtube_likes": 7,
      "youtube_comments": 1,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, banana-tale)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 1042,
+     "youtube_likes": 7,
+     "youtube_comments": 1,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2845,6 +2971,13 @@
      "youtube_likes": 11,
      "youtube_comments": 0,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang ml, true-story)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 1709,
+     "youtube_likes": 11,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -2957,6 +3090,13 @@
      "youtube_likes": 21,
      "youtube_comments": 1,
      "note": "about 17:50 IST; YouTube Data API videos.list via Zapier raw GET (lang en, banana-tale)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 1405,
+     "youtube_likes": 21,
+     "youtube_comments": 1,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -3049,6 +3189,13 @@
      "youtube_likes": 0,
      "youtube_comments": 0,
      "note": "minutes after upload (uploadStatus uploaded, still processing)"
+    },
+    {
+     "checked": "2026-12-26",
+     "youtube_views": 3189,
+     "youtube_likes": 6,
+     "youtube_comments": 0,
+     "note": "about 12:25 UTC / 17:55 IST; views via YouTube API videos.statistics (Zapier raw GET)"
     }
    ]
   },
@@ -3095,6 +3242,43 @@
    },
    "status": "facebook posted; instagram posted (late, via Graph API container)",
    "stats": []
+  },
+  {
+   "date": "2026-12-26",
+   "track": "youtube",
+   "lang": "en",
+   "lane": "A",
+   "format": "explainer",
+   "look": "3d",
+   "duration_s": 42.42,
+   "voice": "elevenlabs Roaming Parks - Expressive Narrator (Hi6oWB3tMcfAzi309iAU), Starter plan, eleven_v4; one generation (flow sbU23XJGtNGATFc2sFyT); word timings from the generation words array via kit/voice_eleven.py, matched 106/106",
+   "generations": 1,
+   "characters": 610,
+   "credits_used": 305,
+   "topic": "Why Earth is closest to the Sun in the middle of winter: perihelion is around 3 January (about 91.4 million miles, 147.1 million km; the 2027 perihelion is on 3 Jan, 2 Jan evening in the Americas), about 3 million miles closer than in July (aphelion 5 July 2027, about 94.5 million miles), yet July is hot and January freezes in the north, so distance does not make the seasons: Earth's axis is tilted about 23 degrees; in January the north leans away (slanted light, short days) while Australia leans toward the Sun; same distance, opposite seasons; loop back to the opening line",
+   "hook": "Earth is closest to the Sun in the middle of winter.",
+   "cover_text": "SUN IS CLOSEST / IN WINTER",
+   "title": "Why Is Earth Closest to the Sun in Winter? #shorts",
+   "youtube": "-zJvDTJ6p6w",
+   "cast": "Mia (kid in a red coat, yellow scarf and blue beanie) and Leo (teal-striped tee, orange visor, ice cream) with a cartoon Sun and two cartoon Earths (blue beanie on the north pole) in a 3D snowy meadow, a summer meadow, a beach and a navy space set; 2D overlays (calendar, ruler, tags, thermometers, tilt badge, split screen)",
+   "timely": "Perihelion is on 3 January 2027, a week after this post (the Sun is closest to Earth in the depth of northern winter), and it busts the classic 'seasons come from distance' myth. The Google Trends RSS URL was blocked (PROVENANCE_REQUIRED, twice), so the daily trending page was used instead: US trends were all sports and entertainment, nothing science. The best English performers on this channel are 'what happens to...' explainers (Moon footprints 18k views).",
+   "candidate_hooks": [
+    "Earth is closest to the Sun in the middle of winter. (used)",
+    "Next week, Earth is closest to the Sun all year, in the middle of winter.",
+    "Winter happens when we're closest to the Sun. Yes, really."
+   ],
+   "structure": "11 lines, 20 shots: hook (Mia in snow, smiling Sun above, thought bubble); space with JAN 3 calendar and the 91 MILLION MILES ruler (NOT TO SCALE) and a CLOSEST tag; pan to the July Earth, +3 MILLION MILES; hot July meadow with a rising thermometer, snowy January with a falling thermometer; DISTANCE crossed out, TILT stamp as the Earth leans, 23 degree badge; north leans AWAY arrow, slanted light shafts and a low sun, sunset time-lapse; Australia pin leaning TOWARD the Sun, Leo at the beach with ice cream; split screen SAME DISTANCE FROM THE SUN (Mia in snow over Leo at the beach); loop back to the opening snow shot with a winking Sun, crane up, THE TILT stamp",
+   "sources": [
+    "EarthSky, 'Earth comes closest to the sun every year in early January' (earthsky.org)",
+    "timeanddate.com, perihelion and aphelion dates (timeanddate.com/astronomy/perihelion-aphelion-solstice.html)",
+    "Space.com, 'What is perihelion?' (space.com/what-is-perihelion)",
+    "Scientific American, 'Earth's aphelion isn't the reason for the seasons'",
+    "National Geographic, 'What is perihelion?' (Earth's orbit)",
+    "qazinform.com, 2027 perihelion on 3 January at 147,104,592 km"
+   ],
+   "research_gaps": "Google Trends RSS unreachable; the Shorts pattern came from web search snippets only. Distances rounded: 91.4 million miles perihelion, 94.5 million aphelion, difference about 3.1 million miles ('a little over 3%'). The video's orbit drawing is exaggerated and labelled NOT TO SCALE.",
+   "variety": "Differs from the earlier 'earliest sunset' explainer (Dec 12): different opening (a snowy hill with a smiling Sun and a kid with a thought bubble), real space shots with two Earths, a split-screen finish, and a different claim and twist.",
+   "notes": "Run disclosure: one stray 'rm -rf review/f' was run on the run's own empty scratch folder (rule says no rm -rf); nothing of value deleted."
   }
  ],
  "look_test": {
