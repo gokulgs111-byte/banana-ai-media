@@ -2758,6 +2758,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 33,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 33,
+     "instagram_comments": 0
     }
    ]
   },
@@ -2917,6 +2923,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 51,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 51,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3063,6 +3075,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 35,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 35,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3196,6 +3214,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 49,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 49,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3320,6 +3344,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 9,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 9,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3430,6 +3460,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 75,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 75,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3522,7 +3558,14 @@
     "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call about 19:46 IST returned media id 18173320624487531"
    },
    "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted",
-   "stats": []
+   "stats": [
+    {
+     "checked": "2026-12-27",
+     "note": "likes/comments only from Instagram new_media read (about 20:10 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-27",
@@ -3556,6 +3599,53 @@
     "Daily Sabah: employers must pay, banks no interest, last to see the sunset, now among the first",
     "Wikipedia, 'Time in Samoa': skipped Fri 30 Dec 2011, UTC+13 now"
    ],
+   "stats": []
+  },
+  {
+   "date": "2026-12-27",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 57.1,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL); Shabari = Solly Rajan (n4fEDQwxuAjplyp0aJy4); Rama = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4; 5 blocks, one generation each, never retried by me (the ElevenLabs server retried three blocks itself on its concurrency limit); word counts matched 89/89 through kit/voice_cast_eleven.py build",
+   "generations": 5,
+   "characters": 729,
+   "credits_used": 364.5,
+   "format": "Malayalam myth Reel (myth look, kit/template-myth, multi-voice: narrator plus Shabari and Rama), scheduled daily run; project 2026-12-27-shabari-sabarimala",
+   "topic": "Shabari and Rama at Pampa: why Sabarimala is called \"Sabari's hill\" (the legend says). Shabari, an old woman in the forest by Pampa, was told by her guru that Rama would come; for years she tasted each berry so Rama got only sweet ones; Lakshmana frowns at tasted fruit, Rama says nothing is sweeter than fruit given with love; the hill is said to carry her name. Told as \"the legend says\"; the caption states that the tasting detail is from later retellings (not Valmiki) and that the legend has several versions.",
+   "hook": "ശബരിമലയ്ക്ക് ആ പേര് കിട്ടിയത്, പഴം രുചിച്ചുനോക്കിയ ഒരു മുത്തശ്ശി കാരണം!",
+   "cover_text": "ശബരിമലയുടെ പേര് / ഈ മുത്തശ്ശി!",
+   "candidate_hooks": [
+    "ശബരിമലയ്ക്ക് ആ പേര് കിട്ടിയത്, പഴം രുചിച്ചുനോക്കിയ ഒരു മുത്തശ്ശി കാരണം!",
+    "ഭഗവാന് കൊടുക്കുന്ന പഴങ്ങൾ, ഒരു മുത്തശ്ശി ആദ്യം രുചിച്ചുനോക്കി!",
+    "ശബരിമലയുടെ പേര് ഒരു മുത്തശ്ശിയുടെ പേരാണ്!"
+   ],
+   "timely": "Sabarimala Mandala Pooja is on Sun 27 Dec 2026 (temple closes that night, reopens 30 Dec; hindu-blog.com Sabarimala 2026-27 calendar, hindutone.com Mandala Pooja 2026). Google Trends India RSS could not be read (WebFetch refused, PROVENANCE_REQUIRED); no mythology topic was found trending today, so the dated hook is the festival day. The video itself names no date; the caption says \"ഇന്ന് ശബരിമലയിൽ മണ്ഡലപൂജ\".",
+   "sources": [
+    "Valmiki Ramayana, Aranya Kanda sarga 74 (sanskritdocuments.org): Shabari, an aged ascetic and disciple of the sages of Matanga, lives in a hermitage on the western moorland of Lake Pampa; her teachers told her Rama would come; she washes the feet of Rama and Lakshmana, offers water and forest fruits she gathered for him. Valmiki does not mention her tasting the fruits.",
+    "Wikipedia, 'Shabari': later retellings add that she tasted each berry and kept the sweet ones; Lakshmana objects; Rama accepts them with love.",
+    "HinduTone, 'Shabari in the Ramayana': the tasting of the berries is NOT in Valmiki or the Ramcharitmanas but in later devotional, folk and popular retellings.",
+    "Wikipedia, 'Sabarimala (place)' and 'Sabarimala Temple', Business Insider India: Sabarimala is said to mean 'the hill of Sabari', after the devotee Shabari of the Ramayana; told as 'the legend says' because the Pampa of Valmiki and the identification with Kerala's Sabarimala are traditions."
+   ],
+   "references": [
+    "Dino Mukk, Malayalam AI short film by Storytellers Union (Instagram): Filmibeat 'recently surpassing 2.2 million organic views' (28 Mar 2025) and AnimationXpress '2.1 million organic views on Instagram'; both read from article text, not from the reel page; pattern taken: a deadpan, believable premise told in a real Kerala setting with plain documentary-style narration",
+    "'Bandar Apna Dost' AI monkey YouTube Shorts channel: IBTimes '2.07 billion views' as a CHANNEL total (not one video, article text); pattern taken: simple, warm AI visual storytelling that fits the Shorts format",
+    "Kerala Police AI crow reel (Instagram), Onmanorama 6 Aug 2026: 'over one million' (article text; carried over from the 2026-12-26 entry, not re-fetched today); pattern taken: an absurd animal surprise lands before the message"
+   ],
+   "research_gaps": "Google Trends India RSS refused by WebFetch (PROVENANCE_REQUIRED); the trends page that loaded was a stale 2026-10-23 copy. Reel pages themselves need a sign-in, so every reference view count comes from article text, not from a platform counter. No million-view AI mythology reel with an on-page count was found. A \"Bhagwan ji in car\" page said only \"millions of views\" and was not counted.",
+   "variety": "opens on a macro of a leaf bowl of berries pulling back to the old woman's face (earlier myth Reels opened on a hill and temple, a sleeping giant, a sage, a fish and a pot); new original cut-outs: Shabari (old, white bun, wrinkles), Rama (blue, jata crown, bow), Lakshmana, the guru; new sets: Pampa hut, berry bush, river, green hill with a golden shrine and 18 steps in day, dusk and night",
+   "structure": "hook (the name came from a grandmother who tasted fruit) > the legend: Shabari by Pampa > the guru said Rama would come > years of waiting > she tastes each berry for Rama > Rama and Lakshmana arrive > Shabari speaks (own voice) > Lakshmana frowns at tasted fruit > Rama answers (own voice) > Rama eats happily > the hill carries her name > loop back to the hook (her love became a mountain's name)",
+   "cast_note": "see cast['instagram-facebook-myth'] entries dated 2026-12-27 (Shabari, Rama, Lakshmana, Guru, Pampa sets, code)",
+   "build": "software-GL render 1370 frames at 24 fps, res 0.6, 615 s; 32 shots (S00a-S13c); share copy 21.9 MB with the cover on the first frames; audio -14.1 LUFS",
+   "instagram_media_id": "18160051570498714",
+   "facebook_video_id": "1222956766839293",
+   "posted": {
+    "facebook": "accepted by Zapier page_video at the first call (id 1222956766839293)",
+    "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call (about 20:09 IST) returned media id 18160051570498714; the live caption was read back and matches the saved caption"
+   },
+   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted",
    "stats": []
   }
  ],
@@ -3652,7 +3742,13 @@
    "Devas (2026-12-25)": "three small gods with kiritam crowns and no namam: blue, gold and green skin (deva1, deva2, deva3); no own voices",
    "Gopikas (2026-12-25)": "girls in a neela-style sari look without crown or nose ring, in orange, green, gold, red and purple saris, carrying diyas; the sleeping friend wears purple",
    "Elephants, drums and feast (2026-12-25)": "Kerala-style tuskers with grey bodies, red saddle cloth with gold fringe and gold forehead plate (drawElephant); three big war drums with gold-banded rims and two sticks (drawDrum); a rice mountain with laddus, bananas and pots on a banana leaf (drawFeast)",
-   "code (2026-12-25)": "project 2026-12-25-kumbhakarna-sleep: src/core/myth.js patched (MYTH_LOOKS kumbha, ravana, brahma, saraswati, deva1-3; flags heads, horns, beard, fangs), fx.js font stack now includes NotoML (Malayalam stamps), new src/core/kumbha.js (drawElephant, drawDrum, drawFeast, iconCrown, iconBed, iconMoon, iconSun, bubble, zzz, headIcon, sleepWave) (work folder, not in kit/). The lie flag pivots at card y=520, so a lying card's body centre sits 72 px left of the card centre; hill terrain is about 0.21 m above y=0"
+   "code (2026-12-25)": "project 2026-12-25-kumbhakarna-sleep: src/core/myth.js patched (MYTH_LOOKS kumbha, ravana, brahma, saraswati, deva1-3; flags heads, horns, beard, fangs), fx.js font stack now includes NotoML (Malayalam stamps), new src/core/kumbha.js (drawElephant, drawDrum, drawFeast, iconCrown, iconBed, iconMoon, iconSun, bubble, zzz, headIcon, sleepWave) (work folder, not in kit/). The lie flag pivots at card y=520, so a lying card's body centre sits 72 px left of the card centre; hill terrain is about 0.21 m above y=0",
+   "Shabari (2026-12-27)": "warm brown skin (#B9835C), white-grey hair in a bun, pale sand sari (#D9C9A3), no bindi, drawn wrinkles (old flag), carries a leaf bowl of berries and tastes them; voice Solly Rajan n4fEDQwxuAjplyp0aJy4",
+   "Rama (2026-12-27)": "blue skin (#5AA7C9), black matted-hair (jata) crown, earrings, cream dhoti with brown hem and sash, carries a bow; voice Jijo gdIFXQafoBmNgijqNJbX",
+   "Lakshmana (2026-12-27)": "warm tan skin (#E3B170), black jata crown, earrings, cream dhoti with a green sash, carries a bow; no voice of his own (the narrator tells his frown)",
+   "Guru / sage (2026-12-27)": "brown skin, white jata hair and white mustache, cream dhoti with orange hem and sash; seen only in the narrated promise that Rama will come; no voice",
+   "Pampa sets (2026-12-27)": "Pampa hut (hut, hutFar, hutBack placements), berry bush, river mesh, green hill with an 18-step golden shrine (hillTemple, lit at dusk and night with glow sprites), Malayalam 'ശബരിമല' stamp, small pilgrim cut-outs on the steps",
+   "code (2026-12-27)": "project 2026-12-27-shabari-sabarimala (work folder, not in kit/): src/core/myth.js patched (MYTH_LOOKS shabari, rama, lakshmana, guru; props bow, stick, berry, berries; crowns jata and bun; drawWrinkles; devotee skirt colour from L.pants; new 'late' array so state.front:true redraws the hand and held prop in FRONT of the head, which fixes a berry hidden behind the face); src/shots.js with helpers hut, bush, riverMesh, hillTemple(s, lit), mlStamp, glAt, pilgrims. Lesson: arms are drawn before the head, so any hand-to-mouth pose needs front:true; keep the hut far in close-up backgrounds."
   },
   "instagram-facebook-3d": {
    "look": "3d",
