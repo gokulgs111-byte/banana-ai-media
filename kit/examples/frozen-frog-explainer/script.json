@@ -1,0 +1,35 @@
+{
+  "title": "What Happens When A Frog Freezes Solid",
+  "voice": "elevenlabs Roaming Parks",
+  "speed": 1.0,
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "This frog is frozen solid, and its heart has stopped.",
+  "cover": { "t": 1.1, "text": "FROZEN SOLID|NO HEARTBEAT" },
+  "sources": [
+    "US National Park Service, Gates of the Arctic, 'Biological Miracle' (wood frogs freeze solid for up to eight months a year; no muscle movement, no heartbeat, no breathing; the liver makes large amounts of glucose that flushes into every cell, a syrupy sugar solution that keeps the cells from freezing; in spring the frog thaws from the inside out, the heart starts first, and finally the legs move)",
+    "National Geographic, 'Antifreeze-Like Blood Lets Frogs Freeze and Thaw With Winter's Whims' (no beating heart or brain activity while frozen; liver makes large amounts of glucose that keeps cells from losing water; nucleating proteins make the water outside the cells freeze first; in the lab the ice thaws in about 20 minutes and the heart restarts 20 to 30 minutes later)",
+    "PBS NOVA, 'Frozen Frogs: Expert Q&A' with Jon Costanzo (the heart stops completely as ice forms; the arrest can be tolerated for many days and perhaps months; ice forms only outside the cells; glucose, made by the liver, reduces ice formation and protects the cells)",
+    "AMNH, 'Frog Antifreeze' (the wood frog can survive with 65 percent of the water in its body frozen); University of Colorado, A&S Magazine on wood frogs (about 70 percent of body water freezes, the heart stops and blood stops flowing, frogs were kept frozen for over four weeks in experiments, the heart starts again on thawing); Wildlife Conservation Society blog (up to about two thirds of a wood frog's body water can turn to ice and it still wakes in spring); The Conversation (up to two thirds frozen; Alaskan frogs survived -16 C)",
+    "Wording kept to what at least two sources say: up to about two thirds of the body water becomes ice; the heart stops and there is no breathing; the liver floods the cells with sugar (glucose) that works like antifreeze; the ice stays outside the cells; frozen for weeks to months; on thawing the heart restarts first and the legs move last"
+  ],
+  "lines": [
+    { "text": "This frog is frozen solid, and its heart has stopped.", "caps": "This frog | is *frozen | *solid, | and its | heart | has *stopped." },
+    { "text": "But it's going to be just fine." },
+    { "text": "Meet the wood frog." },
+    { "text": "When winter hits, ice starts forming under its skin." },
+    { "text": "Up to two thirds of its body water turns to ice.", "caps": "Up to | two thirds | of its | body water | turns to | *ice." },
+    { "text": "No heartbeat. No breathing." },
+    { "text": "So why does it survive?" },
+    { "text": "Because its liver floods every cell with sugar," },
+    { "text": "which works like antifreeze." },
+    { "text": "So the ice stays outside, and the cells stay safe." },
+    { "text": "It can stay like this for weeks, even months." },
+    { "text": "Then spring comes, and the ice melts." },
+    { "text": "First the heart restarts, then the legs start to twitch." },
+    { "text": "And the frog hops away like nothing happened." },
+    { "text": "So yes: frozen solid, no heartbeat, and totally fine.", "gap": 0.3 }
+  ]
+}
