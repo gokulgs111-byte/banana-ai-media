@@ -1,0 +1,75 @@
+{
+ "title": "Thirty years, one chess game, one move a year (Banana Tales)",
+ "voice": "elevenlabs-sandhosh",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bounce",
+ "hook": "ഈ രണ്ടു അപ്പൂപ്പന്മാർ മുപ്പതു വർഷമായി ഒരേ ചെസ്സ് കളിയാണ് കളിക്കുന്നത്!",
+ "cover": {
+  "text": "30 വർഷം|ഒരേ കളി!"
+ },
+ "sources": [
+  "Original fictional micro-story (Banana Tales lane B): characters, plot and jokes invented for this channel; no factual claim is made about real people.",
+  "Premise check: playing chess by post, one move per postcard or letter, is a real, long-established form of the game called correspondence chess (Wikipedia 'Correspondence chess'; Chess.com 'Correspondence Chess'; Sports Illustrated Vault 1980 'These chess games last a decade and all the moves are in the cards').",
+  "Cultural premise: posting New Year greeting cards was a common Indian habit before phones and WhatsApp took over (Deccan Herald / PTI, 'Digitalisation, cell phones prove too much for greetings cards': in the 1990s post offices set up special boxes for the greeting-card rush).",
+  "Board position in the story is a legal back-rank mate in one (White rook e1 to e8, Black king g8 shut in by its own pawns f7 g7 h7, no Black piece can capture or block); Malayalam chess words: kaalaal = pawn, thearu = rook.",
+  "Dated hook: 29 December 2026, two days before New Year's Eve, the last days of New Year card posting season."
+ ],
+ "lines": [
+  {
+   "text": "ഈ രണ്ടു അപ്പൂപ്പന്മാർ മുപ്പതു വർഷമായി ഒരേ ചെസ്സ് കളിയാണ് കളിക്കുന്നത്!"
+  },
+  {
+   "text": "വർഷത്തിൽ ഒരേ ഒരു നീക്കം!"
+  },
+  {
+   "text": "ഒരു ന്യൂ ഇയർ കാർഡിൽ നീക്കം എഴുതി, തപാലിൽ അയക്കും."
+  },
+  {
+   "text": "കോട്ടയത്തെ മാത്തച്ചൻ അടുത്ത വർഷം മറുനീക്കം തിരിച്ചയക്കും."
+  },
+  {
+   "text": "അങ്ങനെ മുപ്പതു വർഷം, മുപ്പതു നീക്കം."
+  },
+  {
+   "text": "ഈ ഡിസംബറിൽ ഉണ്ണി ബോർഡിലേക്ക് നോക്കി."
+  },
+  {
+   "text": "ഒരൊറ്റ നീക്കം മതി, അപ്പൂപ്പന് ജയിക്കാം!"
+  },
+  {
+   "text": "അപ്പൂപ്പാ, ഇതാ ആ നീക്കം!"
+  },
+  {
+   "text": "അപ്പൂപ്പൻ ചിരിച്ചു: മൂന്നു വർഷമായി എനിക്കത് അറിയാം."
+  },
+  {
+   "text": "കളി തീർന്നാൽ പിന്നെ കാർഡ് അയക്കാൻ ഒരു കാരണവുമില്ലല്ലോ."
+  },
+  {
+   "text": "ഉണ്ണി ഒന്നും മിണ്ടിയില്ല."
+  },
+  {
+   "text": "അപ്പൂപ്പൻ ഒരു കാലാളെ ഒരു കളം നീക്കി, കാർഡ് പോസ്റ്റ് ചെയ്തു."
+  },
+  {
+   "text": "ഒരു വർഷം കഴിഞ്ഞു. ഡിസംബറിൽ കാർഡ് തിരിച്ചെത്തി."
+  },
+  {
+   "text": "മാത്തച്ചൻ എഴുതിയ ഒരൊറ്റ വരി, അപ്പൂപ്പൻ ഉറക്കെ വായിച്ചു:"
+  },
+  {
+   "text": "ഞാൻ വെറുതെ തോറ്റുതന്നതാണെന്ന് നിനക്കറിയാം, അല്ലേ?"
+  },
+  {
+   "text": "ഉണ്ണിയും അപ്പൂപ്പനും പൊട്ടിച്ചിരിച്ചു."
+  },
+  {
+   "text": "അങ്ങനെ ആ കളി മുപ്പത്തിയൊന്നാം വർഷത്തിലേക്ക്!"
+  },
+  {
+   "text": "രണ്ടു അപ്പൂപ്പന്മാർ, ഒരു കളി, ഇപ്പോഴും തീർന്നിട്ടില്ല!"
+  }
+ ]
+}
