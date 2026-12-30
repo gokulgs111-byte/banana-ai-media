@@ -1,0 +1,67 @@
+{
+ "title": "An Astronomer Found A Planet On New Year's Day, Then Lost It",
+ "voice": "elevenlabs Roaming Parks (Hi6oWB3tMcfAzi309iAU)",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bed",
+ "hook": "On New Year's Day 1801, an astronomer found a planet.",
+ "cover": {
+  "t": 1.2,
+  "text": "PLANET FOUND|THEN LOST"
+ },
+ "sources": [
+  "MacTutor (St Andrews), 'The Missing Planet' (Giuseppe Piazzi found Ceres at the Palermo Observatory on 1 January 1801, first called it a comet, made nineteen observations over 42 days before it moved too close to the Sun on 12 February and was lost; Gauss used just three of Piazzi's observations, developed new methods and predicted its position; von Zach found Ceres on 7 December 1801 very close to the estimated position)",
+  "NASA/JPL, 'Ceres: keeping well-guarded secrets for 215 years' (discovered 1 January 1801 by Piazzi, director of the Palermo Observatory in Sicily; first reported as a comet; lost since February; Gauss calculated its orbit and von Zach saw it again on 7 December 1801; the IAU reclassified Ceres as a dwarf planet in 2006)",
+  "Rutgers, 'Gauss and Ceres' (Ceres lost to sight when its light vanished in the rays of the Sun; Gauss initially used 3 of Piazzi's observations; Zach on 7 December and Olbers on 31 December located Ceres very close to the positions predicted by Gauss)",
+  "That's Maths, 'Gauss predicts the orbit of Ceres' (Gauss, aged just 24; Ceres lost in the glare of the Sun in early February; found in December 1801 by Zach and Olbers using Gauss's predicted orbit; predictions spectacularly accurate)",
+  "EarthSky, 'Jan 1, 1801: Discovery of Ceres' (Piazzi first thought it a dim star not on his chart; next day it had moved; certain by 24 January it belonged to the solar system; now dwarf planet Ceres)"
+ ],
+ "lines": [
+  {
+   "text": "On New Year's Day 1801, an astronomer found a planet.",
+   "caps": "On New Year's | Day 1801, | an astronomer | found | a planet."
+  },
+  {
+   "text": "Giuseppe Piazzi was mapping stars in Sicily when one moved."
+  },
+  {
+   "text": "Stars don't move, so he guessed it was a comet."
+  },
+  {
+   "text": "For six weeks he followed it, night after night."
+  },
+  {
+   "text": "Then it slid toward the Sun and vanished in the glare."
+  },
+  {
+   "text": "Piazzi's planet was lost, and nobody knew where to look."
+  },
+  {
+   "text": "Then Carl Friedrich Gauss, aged 24, heard about it."
+  },
+  {
+   "text": "He had just three of Piazzi's sightings, and a lot of arithmetic."
+  },
+  {
+   "text": "So he worked out a new way to calculate an orbit."
+  },
+  {
+   "text": "Then he told astronomers where to point their telescopes."
+  },
+  {
+   "text": "In December, they did, and the planet was back."
+  },
+  {
+   "text": "It was shining almost exactly where his maths said."
+  },
+  {
+   "text": "Today we call it Ceres, a dwarf planet."
+  },
+  {
+   "text": "So the planet found on New Year's Day got found twice.",
+   "gap": 0.3
+  }
+ ]
+}
