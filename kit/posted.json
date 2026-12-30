@@ -3503,6 +3503,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:27 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 49,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 49,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3666,6 +3672,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:27 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 9,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 9,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3815,6 +3827,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:27 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 76,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 76,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3946,6 +3964,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:27 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
     }
    ]
   },
@@ -4062,6 +4086,12 @@
      "note": "likes/comments only from Instagram new_media read (about 20:27 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 53,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 53,
+     "instagram_comments": 0
     }
    ]
   },
@@ -4160,6 +4190,12 @@
     {
      "checked": "2026-12-29",
      "note": "likes/comments only from Instagram new_media read (about 20:27 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
     }
@@ -4266,7 +4302,15 @@
     "facebook": "accepted by Zapier page_video at the first call about 20:28 IST (id 2809623939457881)",
     "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call returned media id 17962730112310550"
    },
-   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted"
+   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted",
+   "stats": [
+    {
+     "checked": "2026-12-30",
+     "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
+    }
+   ]
   },
   {
    "date": "2026-12-30",
@@ -4317,6 +4361,52 @@
      "note": "about a minute after upload; API showed uploadStatus processed, duration 53 s, 0 views"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 46.9,
+   "voice": "elevenlabs",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation, word timings read straight from the generation words array via kit/voice_eleven.py, matched 75/75",
+   "generations": 1,
+   "characters": 685,
+   "credits_used": 343,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala yard and kitchen, with an original hen and chicks drawn in code), scheduled daily run; project 2026-12-30-hen-gold",
+   "topic": "Ponni the hen sat on the gold (original made-up story): three weeks before a wedding Ammoomma's gold bangle goes missing and gold is too dear to replace; the family searches the cupboard, the rice pot and every corner but nobody checks the broody hen Ponni, whom nobody dares to approach; she sits 21 days; on the eve of the wedding she stands up with four chicks and the bangle in the nest; Ammoomma wears it at the wedding; twist: she sat on the gold and got four 'golden' children. Loops back to the hook. Facts: hens incubate eggs about 21 days and a broody hen can peck whoever comes near (MSD Veterinary Manual); gold rate was the #1 trending search in India in Google Year in Search 2026 (Deccan Herald; also Business Today, Republic World, WION).",
+   "hook": "ഇരുപത്തിയൊന്ന് ദിവസം ഒരു കോഴി അടയിരുന്നത്, മുട്ടയ്ക്കല്ല, പൊന്നിനാണ്!",
+   "cover_text": "മുട്ടയ്ക്കല്ല, / പൊന്നിനാണ്!",
+   "candidate_hooks": [
+    "ഒരു കോഴി 21 ദിവസം അടയിരുന്നത്, സ്വർണ്ണവളയ്ക്ക് മുകളിൽ!",
+    "സ്വർണ്ണവില കൂടിയപ്പോൾ, ഒരു കോഴി സ്വർണ്ണത്തിന് അടയിരുന്നു!",
+    "ആ വീട്ടിലെ സ്വർണ്ണം കാത്തത് പൂട്ടല്ല, ഒരു പിടക്കോഴിയാണ്!",
+    "ഇരുപത്തിയൊന്ന് ദിവസം ഒരു കോഴി അടയിരുന്നത്, മുട്ടയ്ക്കല്ല, പൊന്നിനാണ്! (chosen; pun on Ponni / ponnu)"
+   ],
+   "timely": "Gold rate is the top theme of 2026 searches in India (Google Year in Search 2026: 'Gold rate today' was the #1 trending search, Deccan Herald 2026), and it is wedding season in Kerala. Google Trends India RSS could not be fetched (WebFetch PROVENANCE_REQUIRED); the Trends web page that loaded was a stored copy dated 2026-10-27, so it was not used as today's trend. Munnar cold wave (already used 12-10) and New Year resolutions (used 12-28) were skipped as repeats.",
+   "sources": [
+    "Original fiction (animal twist); no real person, deity or belief involved",
+    "MSD Veterinary Manual (incubation about 21 days; broody hens can be aggressive)",
+    "Deccan Herald Year in Search 2026 (Gold rate today #1 trending search in India)"
+   ],
+   "references": [
+    "Kerala Police AI crow reel, Onmanorama Aug 2026: 'viewed over one million times' (article text, not a platform counter); pattern taken: an animal doing a human thing with a comic twist ending, tied to local Malayalam flavour",
+    "'Dino Mukk' Malayalam AI mock-documentary, bizzbuzz/filmibeat/animationxpress: page text says 'surpassing 2.2 million organic views' (platform not named; the URL slug of one page says 22m so figures conflict, used the lower one); pattern taken: an absurd premise set in a real local Kerala place and told straight",
+    "AI pet comedy reel (animals arguing like humans over a trivial stake), vvideo.co case study: '35 million views across TikTok and Instagram Reels in 48 hours' as that page states (vendor blog, treated cautiously); pattern taken: a tiny human-like micro-story of about 45 s with one clear gag"
+   ],
+   "research_gaps": "Instagram, Facebook and TikTok reel pages need a sign-in, so all reference view counts come from article or blog text, not from a platform counter. vuela.ai channel total (14,496,375 views) is not one video, so it was not counted.",
+   "variety": "opens on a close-up of an angry broody hen on a gold bangle in a nest (earlier animal Reels opened on a mouse in a hole, a pigeon queue, a goat on a porch, a parrot in a kitchen); new original art: hen Ponni and chicks (src/shots.js henTex/chickTex), gold bangle, wicker nest, kolam, wedding yard; kitchen search, day counter, thought-bubble egg turning gold",
+   "structure": "hook (hen sat on gold, not eggs) > bangle goes missing 3 weeks before wedding > gold too dear to replace > search everywhere > nobody checks the hen's nest (she pecks) > 21 days counter > wedding eve she stands: four chicks and the bangle > she counts one extra 'egg' > wedding: bangle shines on Ammoomma's hand > twist: sat on gold, got four golden children",
+   "cast_note": "see cast['instagram-facebook-3d'] entries dated 2026-12-30 (Ponni the hen, chicks, bangle, bride)",
+   "build": "software-GL render 1127 frames at 24 fps, res 0.6, about 8 min; 31 shots; three rounds of framing fixes (tight cameras, badge size, Toon lean clipping, bangle position); share copy 19.3 MB with the cover on the first frames; ElevenLabs balance after: 15,694 of 33,732 left",
+   "instagram_media_id": "18138895000667049",
+   "facebook_video_id": "1828572761700949",
+   "posted": {
+    "facebook": "accepted by Zapier page_video at the first call about 19:49 IST (id 1828572761700949)",
+    "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call about 19:51 IST returned media id 18138895000667049"
+   },
+   "status": "posted to both; hosted files in videos/ to be removed about 10 minutes after both were accepted"
   }
  ],
  "look_test": {
@@ -4479,7 +4569,15 @@
    "Rival shopkeeper (Royal Tea)": "blue-jacketed shopkeeper in a dark hat and bow tie who pours a bigger heap of wheat from a sack",
    "Queue crowd": "8 flat cut-out people (man in a boater hat with glasses and moustache, yellow top; others in blue, teal, pink, hats) who join any queue they see",
    "Chinnu (2026-12-28)": "house mouse of Kuttan Chips, drawn in code (project 2026-12-28-mouse-resolution, src/critters.js drawMouse/Mouse): lavender-grey body #A9A3BA, cream belly, pink ears and tail, big round eyes, two front teeth; moods neutral/happy/proud/sly/shock/worry/determined/sad/wonder/cry; stuffs his cheeks with chips; golden halo when he turns good; hugs a packet of chips at the end",
-   "Kuttan the shopkeeper (2026-12-28)": "Kuttan Chips shop owner, Toon person: cream shirt, red apron, white cap, black moustache and round glasses, warm brown head #D9A57A"
+   "Kuttan the shopkeeper (2026-12-28)": "Kuttan Chips shop owner, Toon person: cream shirt, red apron, white cap, black moustache and round glasses, warm brown head #D9A57A",
+   "look (2026-12-30)": "3d; project 2026-12-30-hen-gold (work folder, not in kit/): src/shots.js with henTex/chickTex canvas drawings, makeCut() sprite maker, bangleObj, nestObj, palm, kolam; scenes YD (meadow yard with house, bunting, kolam) and KT (kitchen interior)",
+   "Ponni (2026-12-30)": "broody hen, original: chestnut body, golden hackle feathers, red comb and wattle, dark ink outline, big round eyes; moods neutral/glare/shock/proud/tired/blink/cluck; poses sit/stand/peck; stays on the nest 21 days and hatches four chicks",
+   "Chicks (2026-12-30)": "four fluffy yellow chicks with a dark tuft, orange beaks, round blush cheeks; they pop out from under Ponni and parade behind her",
+   "Gold bangle (2026-12-30)": "smooth gold torus (radius 0.17, tube 0.04) with a star glint; rolls into the nest, lies under the hen, shines on Ammoomma's raised hand",
+   "Ammoomma (2026-12-30)": "grandmother: cream blouse with gold apron-style panel, grey bun, glasses, blush; wears the gold bangle at the wedding",
+   "Appooppan (2026-12-30 look)": "cream striped shirt, blue scarf, glasses, moustache, bald (same as the earlier Appooppan); pecked at by Ponni",
+   "Meenu (2026-12-30 look)": "kid, teal body, red bow, pigtails, blush (same as earlier Meenu); searches the rice pot",
+   "Bride (2026-12-30)": "young woman in a red dress with flower in hair, seen in the wedding-eve yard"
   },
   "3d-banana-tales": {
    "look": "3d",
