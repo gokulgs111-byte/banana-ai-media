@@ -1,0 +1,70 @@
+{
+  "title": "The 2027 calendar Appooppan bought in 2021 (Banana Tales)",
+  "voice": "elevenlabs-sandhosh",
+  "lead": 0.3,
+  "outro": 1.2,
+  "gap": 0.18,
+  "music": "bounce",
+  "hook": "അപ്പൂപ്പന്റെ കയ്യിൽ അടുത്ത വർഷത്തെ കലണ്ടർ ഉണ്ട്, ആറു വർഷം പഴക്കമുള്ളത്!",
+  "cover": {
+    "text": "2027 കലണ്ടർ|6 വർഷം പഴയത്"
+  },
+  "sources": [
+    "Original fictional micro-story (Banana Tales lane B): characters (Appooppan, Unni, Shaji), plot and jokes invented for this channel; no factual claim is made about real people.",
+    "Fact check 1: timeanddate.com 'Years with Same Calendar as 2021' (repeating calendars page): 2027 has exactly the same calendar as 2021, 6 years after; the page notes that holidays will not match exactly.",
+    "Fact check 2: saturdaygift.com 'What Calendar Can I Reuse for 2027?': 2027 starts on a Friday and is not a leap year, so the 2021 calendar can be reused; both are common years starting on Friday (Wikipedia 'Common year starting on Friday' lists 2021 and 2027).",
+    "Fact check 3 (own computation, Python calendar module, 2026-12-31): 1 Jan 2021 and 1 Jan 2027 are both Fridays, neither year is a leap year, and the full calendar text of 2021 equals that of 2027 date for date.",
+    "Cultural premise: shops in India handing out free wall calendars to customers at New Year is a familiar custom; the shop, the photo gag and the 40-year customer are fiction.",
+    "Dated hook: 31 December 2026, the last day of the year; 1 January 2027 is a Friday."
+  ],
+  "lines": [
+    {
+      "text": "അപ്പൂപ്പന്റെ കയ്യിൽ അടുത്ത വർഷത്തെ കലണ്ടർ ഉണ്ട്, ആറു വർഷം പഴക്കമുള്ളത്!"
+    },
+    {
+      "text": "ഷാജിയുടെ കടയിൽ സൗജന്യ കലണ്ടർ എടുക്കാൻ വലിയ തിരക്ക്."
+    },
+    {
+      "text": "ഓരോ കലണ്ടറിലും ഷാജിയുടെ വലിയ ഫോട്ടോ!"
+    },
+    {
+      "text": "അപ്പൂപ്പൻ മാത്രം വരിയിൽ നിന്നില്ല."
+    },
+    {
+      "text": "ഉണ്ണി ചുമരിലെ കലണ്ടർ നോക്കി: ഇത് രണ്ടായിരത്തി ഇരുപത്തിയൊന്നിലേതല്ലേ?"
+    },
+    {
+      "text": "അപ്പൂപ്പൻ ചിരിച്ചു: രണ്ടു വർഷവും ജനുവരി ഒന്ന് വെള്ളിയാഴ്ച!"
+    },
+    {
+      "text": "രണ്ടും അധിവർഷമല്ല."
+    },
+    {
+      "text": "അതുകൊണ്ട് ഓരോ തീയതിയും ഒരേ ദിവസം വരും!"
+    },
+    {
+      "text": "ഉണ്ണി ഓരോ മാസവും നോക്കി, ഒരു തീയതിയും തെറ്റിയില്ല!"
+    },
+    {
+      "text": "വിശേഷദിവസങ്ങൾ മാത്രം പേന കൊണ്ട് തിരുത്തണം."
+    },
+    {
+      "text": "അപ്പോഴേക്കും ഷാജി ഓടി വന്നു."
+    },
+    {
+      "text": "അപ്പൂപ്പാ, ഈ വർഷത്തെ കലണ്ടറിൽ അപ്പൂപ്പന്റെ ഫോട്ടോയാണ്!"
+    },
+    {
+      "text": "നാല്പതു വർഷമായി എന്റെ കടയിലെ ഏറ്റവും പഴയ കസ്റ്റമർ!"
+    },
+    {
+      "text": "അപ്പൂപ്പൻ ഞെട്ടി: ഓരോ വീട്ടിലും ഞാൻ പന്ത്രണ്ടു മാസം തൂങ്ങുമല്ലോ!"
+    },
+    {
+      "text": "പിന്നെ പതുക്കെ ചോദിച്ചു: ഫ്രീ അല്ലേ? ഒരെണ്ണം എടുക്കട്ടെ?"
+    },
+    {
+      "text": "അടുത്ത വർഷത്തെ കലണ്ടർ ഇപ്പോൾ അപ്പൂപ്പന്റെ കയ്യിൽ രണ്ടെണ്ണം!"
+    }
+  ]
+}
