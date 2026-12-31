@@ -3818,6 +3818,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 9,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 9,
+     "instagram_comments": 0
     }
    ]
   },
@@ -3980,6 +3986,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 76,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 76,
+     "instagram_comments": 0
     }
    ]
   },
@@ -4124,6 +4136,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
     }
    ]
   },
@@ -4253,6 +4271,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 53,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 53,
+     "instagram_comments": 0
     }
    ]
   },
@@ -4364,6 +4388,12 @@
     {
      "checked": "2026-12-30",
      "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
     }
@@ -4484,6 +4514,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:48 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -4588,7 +4624,15 @@
     "facebook": "accepted by Zapier page_video at the first call about 19:49 IST (id 1828572761700949)",
     "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call about 19:51 IST returned media id 18138895000667049"
    },
-   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted"
+   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted",
+   "stats": [
+    {
+     "checked": "2026-12-31",
+     "note": "likes/comments only from Instagram new_media read (about 20:15 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 27,
+     "instagram_comments": 0
+    }
+   ]
   },
   {
    "date": "2026-12-31",
@@ -4637,6 +4681,52 @@
      "note": "minutes after upload; API showed uploadStatus uploaded, public, made_for_kids false, defaultLanguage ml"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "myth",
+   "look": "myth",
+   "duration_s": 58.0,
+   "voice": "elevenlabs-cast",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL); Rukmini = Namitha (YC7kIECPG5vM2RiP22Rd); Krishna = Jijo (gdIFXQafoBmNgijqNJbX); Starter plan, eleven_v4, one generation per block, no retries; blocks built with kit/voice_cast_eleven.py (word counts matched 87/87)",
+   "generations": 6,
+   "characters": 749,
+   "credits_used": 380,
+   "format": "Malayalam myth Reel (myth look: flat chibi cut-outs on 3D sets, multi-voice cast), scheduled daily run; project 2026-12-31-rukmini-letter",
+   "topic": "Rukmini's letter to Krishna (Rukmini Harana, Bhagavata Purana 10.52-10.53), told as 'the legend says': Rukmini of Vidarbha has chosen Krishna; her brother Rukmi decides to give her to Shishupala; she sends a trusted Brahmin to Dwaraka with a letter (her words: 'I will choose only You. Please come before the wedding!'); Krishna (his words: 'Like her, I cannot sleep either. I am coming!') reaches Vidarbha by chariot in one night; on the eve of the wedding Rukmini walks to the goddess temple and prays 'Mother, let Krishna be my husband!'; coming out she finds Krishna's chariot, he lifts her onto it and they speed away; wed at Dwaraka; Rukmini Ashtami (Krishna Ashtami of Pausha) is observed as her birthday; closes 'One single letter rewrote a whole story!'.",
+   "hook": "കല്യാണത്തിന് മുമ്പ് ഒരു രാജകുമാരി, ഭഗവാൻ കൃഷ്ണന് ഒരു കത്തയച്ചു!",
+   "cover_text": "രുക്മിണിയുടെ / കത്ത്!",
+   "candidate_hooks": [
+    "കല്യാണത്തിന് മുമ്പ് ഒരു രാജകുമാരി, ഭഗവാൻ കൃഷ്ണന് ഒരു കത്തയച്ചു!",
+    "കല്യാണത്തലേന്ന്, ഒരു രാജകുമാരി ഭഗവാൻ കൃഷ്ണന് ഒരു കത്തയച്ചു! (rejected: the letter was not sent on the eve)",
+    "ഒരു കത്ത് കിട്ടിയ ഉടനെ, ഭഗവാൻ ഒരു രാത്രികൊണ്ട് തേരിൽ പാഞ്ഞു!"
+   ],
+   "timely": "Rukmini Ashtami falls on 31 Dec 2026 (hindu-blog.com panchang pages; drikpanchang could not be fetched; that panchang shows the Ashtami tithi running until about 17:19 IST, so the caption says 'today' as the observance day) and New Year's Eve was the top Google Trends India topic (1M+, Trends web page; the RSS feed could not be fetched, WebFetch PROVENANCE_REQUIRED). Also noted: Jan 14 Sabarimala Makaravilakku, Jan 15 Makara Sankranti.",
+   "sources": [
+    "Srimad Bhagavatam (Bhagavata Purana) 10.52 and 10.53, vedabase.io: Rukmini of Vidarbha, daughter of King Bhishmaka; her brother Rukmi arranges her wedding to Shishupala; she sends a trusted brahmana to Dwaraka with a message; Krishna says he too cannot sleep at night, orders the chariot and reaches Vidarbha in one night (10.53.6); on the day before the wedding Rukmini walks to the goddess temple (Ambika / Girija) and prays that Krishna become her husband (10.53.46); Krishna lifts her onto his chariot and drives away (10.53.51-56).",
+    "Wikipedia, 'Rukmini': Bhagavata Purana account of the Rukmini Harana (letter carried by a Brahmin, the Ambika temple, Krishna carries her off in his chariot, Balarama's army, arrival and wedding at Dwaraka) and the note that Rukmini Ashtami, on the eighth day of the waning moon in the month of Pausha, celebrates Rukmini's birth anniversary.",
+    "krishnabhumi.in, 'How Krishna wed Rukmini' (retelling: letter via a Brahmin, Krishna's reply, the temple, the chariot, Dwaraka). Details differ between tellings; the script says 'the legend says'.",
+    "hindu-blog.com Hindu Panchang for 31 December 2026: Rukmini Ashtami listed for 31 December 2026."
+   ],
+   "references": [
+    "exchange4media on 'Bhagwan Ji in Car' AI reels (Instagram): Orry's reel 'crossed 3M views', Shubham Pal 1.4M views, as the article states (article text, not a platform counter); pattern taken: an AI deity image with one clear visual hook in the first second",
+    "bizzbuzz/filmibeat on 'Dino Mukk', a Malayalam AI short: 'surpassing 2.2 million organic views' per the page text (no platform counter); pattern taken: a local Kerala setting plus a premise told straight, in Malayalam",
+    "SCMP on Chinese AI pet dramas: a 59-second ginger-cat underdog clip with 'almost 150 million views' (headline says 100 million, so the figures conflict; lower one noted); pattern taken: a single clear reversal in under a minute"
+   ],
+   "research_gaps": "Instagram, Facebook and TikTok reel pages need a sign-in, so reference view counts come from article text only. A thinkingpsychologist account page showed 1.36M reel views across 30 days at account level and 337,336 for its top reel, so it was not counted as a million-view reference.",
+   "variety": "opens on Rukmini holding up a letter in a sunburst (earlier myth Reels opened on a temple, a river, a deity portrait); first two-voice romance story with a chariot chase; new original art: Rukmini with a speaking voice, Krishna's chariot with galloping horses (src/chariot.js), Brahmin messenger, Rukmi, goddess idol; sets: dusk hills, gopuram palace, festival bunting forest, night hills",
+   "structure": "hook (princess sends Krishna a letter) > legend: Rukmini has chosen Krishna > brother Rukmi gives her to Shishupala > Brahmin carries the letter > Rukmini's plea (own voice) > Krishna's reply (own voice) > night chariot to Vidarbha > eve of wedding: goddess temple > prayer (own voice) > chariot waiting outside > lifted onto the chariot, off to Dwaraka > wedding > Rukmini Ashtami > loops back: one letter rewrote a whole story",
+   "cast_note": "see cast['instagram-facebook-myth'] entries dated 2026-12-31",
+   "build": "software-GL render 1391 frames at 24 fps, res 0.6, about 11 min per render, two renders (the first was discarded after cut-off props were found: raised hands, flute, garland and reins ran past the 512 px sprite edge, so arms were redrawn in poses that stay inside it); 31 shots; two rounds of framing fixes (chariot size and bloom, rider spacing); share copy 21.2 MB at a 2.8 Mbps cap with the cover on the first frames; ElevenLabs balance after: 14,918 of 33,732 left",
+   "instagram_media_id": "18121683620274984",
+   "facebook_video_id": "2990851427983039",
+   "posted": {
+    "facebook": "accepted by Zapier page_video at the first call about 20:15 IST (id 2990851427983039)",
+    "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call returned media id 18121683620274984"
+   },
+   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted"
   }
  ],
  "look_test": {
@@ -4696,7 +4786,7 @@
    "code": "project 2026-12-11-kuchela-aval: src/core/myth.js patched (work folder, not in kit/): MYTH_LOOKS krishna, kidol, kuchela, wife, rukmini; look flags plain, patches, topknot, goatee, peacock (drawPeacock), flute; props bundle, aval",
    "Kuchela": "poor Brahmin, brown skin, topknot, short grey goatee, patched striped dhoti, white sash, sweat-drop when worried; voice Pranav JIvJh3EXj64IfmuvX7gI",
    "Krishna": "blue skin, gold crown with peacock feather, yellow dhoti, flute, garlands; voice Jijo gdIFXQafoBmNgijqNJbX (same as Balaji); Guruvayur murti drawn as a dark idol in a gold halo (kidol)",
-   "Rukmini": "red and pink sari, gold crown, garland; no spoken lines",
+   "Rukmini": "red-pink sari with a gold border, gold tiara with a red gem, bead garlands, nose ring, bindi, long black hair, blush; first spoken lines on 2026-12-31 (letter, temple prayer); voice Namitha YC7kIECPG5vM2RiP22Rd",
    "Kuchela's wife": "yellow sari, red bindi, points him toward Dwarka; no spoken lines",
    "Narrator": "Sandhosh 9QYngOhb1CDYGQEqW2vL",
    "Ganesha (2026-12-13)": "orange elephant-headed child: big round ears with pink insides, curled trunk that wiggles when he talks plus a small white tusk, tall gold kiritam crown with red and green gems, red dhoti with gold hem, no mouth drawn; voice Jijo gdIFXQafoBmNgijqNJbX",
@@ -4752,7 +4842,13 @@
    "Shiva (2026-12-29)": "pale blue-grey skin, dark jata topknot with a crescent moon, red third-eye mark, orange dhoti; no own voice (new look 'shiva' in the project's src/core/myth.js, not in kit/)",
    "Padmavati (2026-12-29)": "red sari with a gold diamond pattern and gold crown, namaste pose; no spoken lines (base look 'padmavati')",
    "Hundi (2026-12-29)": "red offering chest with gold bands and a coin slot, built as mkHundi() in src/shots.js (project 2026-12-29-balaji-loan); a devotee seen from behind drops a coin",
-   "code (2026-12-29)": "project 2026-12-29-balaji-loan: src/core/myth.js patched with looks brahma and shiva (beard, jata, moon, third eye); src/core/fx.js font stack 'Inter, NotoML, sans-serif' so Malayalam stamps render; src/shots.js has the full 25-shot set (work folder, not in kit/)"
+   "code (2026-12-29)": "project 2026-12-29-balaji-loan: src/core/myth.js patched with looks brahma and shiva (beard, jata, moon, third eye); src/core/fx.js font stack 'Inter, NotoML, sans-serif' so Malayalam stamps render; src/shots.js has the full 25-shot set (work folder, not in kit/)",
+   "Krishna (2026-12-31)": "blue skin, gold crown with a peacock feather, yellow dhoti, bead garlands, orange sash; speaks one line; voice Jijo gdIFXQafoBmNgijqNJbX; rides a red-and-gold chariot with a white horse and a brown horse (drawChariot in src/chariot.js, saffron flag with a sun)",
+   "Brahmin messenger (2026-12-31)": "brown skin, black topknot (kudumi), white dhoti with a red hem and a white sash; carries the letter; no spoken lines",
+   "Rukmi (2026-12-31)": "Rukmini's brother: royal crown, moustache, red sash, blue dhoti; angry; no spoken lines",
+   "Devi idol (2026-12-31)": "goddess idol drawn as a stone figure in a gold halo, magenta sari, tiara; the goddess temple (Ambika/Girija) is the gopuram set",
+   "Maids (2026-12-31)": "two companions in plain saris (pink and gold) who walk with Rukmini to the temple; no spoken lines",
+   "code (2026-12-31)": "project 2026-12-31-rukmini-letter: src/core/myth.js patched (MYTH_LOOKS krishna, rukmini, brahmin, rukmi, devi, maid; peacock feather and kudumi in drawCrown), src/core/mythcaps.js (Malayalam caption matching), src/core/fx.js (NotoML font), new src/chariot.js (work folder, not in kit/). Lesson: a hand pose must keep the hand inside the 512 px sprite (hand about 150 px or less from the shoulder), otherwise arm and held prop are sliced; arms [168, 6] raised, 'abhaya' and 'namaste' are safe."
   },
   "instagram-facebook-3d": {
    "look": "3d",
