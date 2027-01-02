@@ -4617,6 +4617,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 53,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2027-01-02",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 53,
+     "instagram_comments": 0
     }
    ]
   },
@@ -4754,6 +4760,12 @@
     {
      "checked": "2027-01-01",
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
+     "instagram_likes": 36,
+     "instagram_comments": 0
+    },
+    {
+     "checked": "2027-01-02",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 6 posts only); Zapier cannot read views",
      "instagram_likes": 36,
      "instagram_comments": 0
     }
@@ -4900,6 +4912,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 87,
      "instagram_comments": 2
+    },
+    {
+     "checked": "2027-01-02",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 87,
+     "instagram_comments": 2
     }
    ]
   },
@@ -5031,6 +5049,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 27,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2027-01-02",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 27,
+     "instagram_comments": 0
     }
    ]
   },
@@ -5147,6 +5171,12 @@
      "note": "likes/comments only from Instagram new_media read (about 19:45 IST, newest 7 posts only); Zapier cannot read views",
      "instagram_likes": 40,
      "instagram_comments": 0
+    },
+    {
+     "checked": "2027-01-02",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 40,
+     "instagram_comments": 0
     }
    ]
   },
@@ -5244,7 +5274,15 @@
    "instagram_media_id": "18137438305768676",
    "facebook_video_id": "1902268887487264",
    "posted": "2027-01-01 about 19:45-19:50 IST",
-   "status": "posted to both; Instagram answered 'Video is still processing' on the first call, after about 2 min and a new_media check (no new post) the second call published it; hosted files in videos/ removed about 10 minutes after both were accepted"
+   "status": "posted to both; Instagram answered 'Video is still processing' on the first call, after about 2 min and a new_media check (no new post) the second call published it; hosted files in videos/ removed about 10 minutes after both were accepted",
+   "stats": [
+    {
+     "checked": "2027-01-02",
+     "note": "likes/comments only from Instagram new_media read (about 20:00 IST, newest 6 posts only); Zapier cannot read views",
+     "instagram_likes": 63,
+     "instagram_comments": 1
+    }
+   ]
   },
   {
    "date": "2027-01-02",
@@ -5293,6 +5331,52 @@
      "note": "minutes after upload; API showed uploadStatus uploaded, public, made_for_kids false"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "track": "instagram-facebook",
+   "lang": "ml",
+   "content": "animal",
+   "look": "3d",
+   "duration_s": 45.1,
+   "voice": "elevenlabs",
+   "voices": "narrator Sandhosh (9QYngOhb1CDYGQEqW2vL), Starter plan, eleven_v4; one generation, word timings read straight from the generation words array via kit/voice_eleven.py, matched 81/81",
+   "generations": 1,
+   "characters": 651,
+   "credits_used": 651,
+   "format": "Malayalam animal-twist Reel (3D look: flat cut-outs in a 3D Kerala junction, with an original buffalo, open jeep and scooter drawn in code), scheduled daily run; project 2027-01-02-buffalo-zebra",
+   "topic": "Kariyan the buffalo crosses the junction only on the zebra crossing, so the whole town waits for him (original made-up story): vehicles honk and race, people stand scared at the kerb; Kariyan walks slowly over the zebra bars, every vehicle brakes and the crowd follows him across; this repeats daily until one day he does not come and nobody can cross; kid Meenu makes cardboard horns, puts them on her head and walks out, and every vehicle brakes; the drivers are sheepish because a zebra line alone should stop them; Kariyan naps with a marigold garland; twist/loop: nobody needs to wait for a buffalo now, vehicles stop even without horns (end card: 'സീബ്ര വര കണ്ടാൽ വണ്ടി നിർത്തുക!'). Facts behind the moral: Kerala motorists must slow down and stop at least 3 m before a zebra crossing when a pedestrian is waiting, with a penalty under Section 184 MV Act (Onmanorama, 27 Nov 2025); Kerala Police 'Whiteline - Lifeline' drive on 20-25 Aug 2026 fined 1,038 of 55,207 vehicles inspected at zebra crossings (Onmanorama, 3 Sep 2026). The story never mentions injuries or deaths.",
+   "hook": "ഈ ജംഗ്ഷനിൽ റോഡ് കടക്കാൻ എല്ലാവരും കാത്തുനിൽക്കുന്നത്, ഒരു പോത്തിനെയാണ്!",
+   "cover_text": "എല്ലാവരും കാത്തത് / ഒരു പോത്തിനെ!",
+   "candidate_hooks": [
+    "ഈ ജംഗ്ഷനിൽ റോഡ് കടക്കാൻ എല്ലാവരും കാത്തുനിൽക്കുന്നത്, ഒരു പോത്തിനെയാണ്! (chosen)",
+    "സീബ്ര വരയിൽ വണ്ടി നിർത്തിയത് പോത്തിനെ കണ്ടിട്ടാണ്, കൊമ്പ് വെച്ച കുട്ടിയെ കണ്ടിട്ടും!",
+    "ഈ നാട്ടിൽ ഏറ്റവും നല്ല സീബ്ര ക്രോസ്സിങ് ഉപയോഗിക്കുന്നത് ഒരു പോത്താണ്!"
+   ],
+   "timely": "Weak, said honestly: there was no dated hook for 2 Jan. Zebra-crossing enforcement is an ongoing Kerala topic (Onmanorama 27 Nov 2025 rule explainer; 3 Sep 2026 Kerala Police drive result). Skipped: Quadrantids meteor shower (about 3-4 Jan; a meteor story was already done on 12-14), Mannam Jayanthi (2 Jan, a holiday), school reopening date (not verified). National Road Safety Month 2027 dates could not be verified, so no dated claim is made. An earlier idea (squirrel-bitten fruit is sweeter) was dropped because it would promote eating animal-bitten fruit, against Kerala hygiene guidance.",
+   "sources": [
+    "Original fiction (animal twist); no real person, deity or belief involved",
+    "Onmanorama, 27 Nov 2025: Kerala motorists must slow down and stop at least 3 m before a zebra crossing if a pedestrian is waiting; penalty under Section 184 of the Motor Vehicles Act",
+    "Onmanorama, 3 Sep 2026: Kerala Police 'Whiteline - Lifeline' drive, 20-25 Aug 2026, fined 1,038 of 55,207 vehicles inspected at zebra crossings"
+   ],
+   "references": [
+    "AI pet comedy (Corgi vs Siamese cat arguing over imaginary sushi, 47 s, Pixar-style 3D), vvideo.co case study: page states '35 million views across TikTok and Instagram Reels in 48 hours' (vendor marketing blog, treated cautiously); pattern taken: animals act like humans over a trivial stake with one clear gag",
+    "AI French-bulldog clips of about 15 s, note.com (shuntam60s): page says 'over 1 million times in total' (its Japanese text says 900,000+ in 3 days, so the two versions differ); pattern taken: a puzzling opening, a mid gag and a final exaggerated reaction face as the payoff",
+    "Kerala Police AI crow reel, Onmanorama 6 Aug 2026: 'viewed over one million times' (article text, no exact figure); pattern taken: an animal does a human thing and the reel ends on a simple moral twist"
+   ],
+   "research_gaps": "Google Trends RSS could not be fetched (WebFetch PROVENANCE_REQUIRED); the Trends web page that loaded showed only the Business and Finance top 25 (football, cricket, Iran, Salman Khan and so on), nothing usable for a Kerala story. The MoRTH road-safety PDF returned only metadata, so Road Safety Month 2027 dates are unverified. Instagram, Facebook and TikTok reel pages need a sign-in, so all reference view counts come from article or blog text, not from a platform counter.",
+   "variety": "opens low on the zebra bars with a big buffalo and a crowd waiting at the kerb (earlier animal Reels opened on a hen on a gold bangle, a mouse in a hole, a pigeon queue at a shop, a goat on a porch, a parrot in a kitchen); new original art: buffalo Kariyan (src/critters.js), open jeep, scooter, zebra-crossing road markings and blue signs, cardboard horns hat (toon.js 'horns'), Kerala junction with English shop signs; vehicle braking with screech and honk sounds, 'ഹോൺ!' and 'ബ്രേക്ക്!' word pops, end sign card",
+   "structure": "hook (everyone waits for a buffalo to cross) > vehicles honk and race, people scared at the kerb > Kariyan walks slowly over the zebra bars > jeep honks and brakes > all vehicles stop and the crowd follows him across > daily waiting > one day he does not come, nobody can cross > Meenu makes cardboard horns and wears them > she steps out and every vehicle brakes > drivers sheepish > Kariyan naps with a garland > Appooppan crosses with no horns and the vehicles stop > end card: stop when you see the zebra lines",
+   "cast_note": "see cast['instagram-facebook-3d'] entries dated 2027-01-02 (Kariyan the buffalo, Meenu, Shaji, Anil; Appooppan, Chechi and Raman reused from earlier looks)",
+   "build": "software-GL render 1082 frames at 24 fps, res 0.6, 527 s; 22 shots; two rounds of framing fixes (buffalo scaled 3.7 m to 3.0 m, hook and braking cameras, driver close-ups raised, cardboard-horn shape and colour, garland, end-card width); share copy 18.1 MB with the cover on the first 2 frames; ElevenLabs balance after: 12,415 of 33,732 left (resets 2027-01-10)",
+   "instagram_media_id": "18117073943523189",
+   "facebook_video_id": "1152593004482938",
+   "posted": {
+    "facebook": "accepted by Zapier page_video at the first call about 19:57 IST (id 1152593004482938)",
+    "instagram": "first publish_video call answered 'Video is still processing'; after about 2 minutes new_media showed no new post; the second call about 20:00 IST returned media id 18117073943523189"
+   },
+   "status": "posted to both; hosted files in videos/ removed about 10 minutes after both were accepted",
+   "stats": null
   }
  ],
  "look_test": {
@@ -5474,7 +5558,12 @@
    "Ammoomma (2026-12-30)": "grandmother: cream blouse with gold apron-style panel, grey bun, glasses, blush; wears the gold bangle at the wedding",
    "Appooppan (2026-12-30 look)": "cream striped shirt, blue scarf, glasses, moustache, bald (same as the earlier Appooppan); pecked at by Ponni",
    "Meenu (2026-12-30 look)": "kid, teal body, red bow, pigtails, blush (same as earlier Meenu); searches the rice pot",
-   "Bride (2026-12-30)": "young woman in a red dress with flower in hair, seen in the wedding-eve yard"
+   "Bride (2026-12-30)": "young woman in a red dress with flower in hair, seen in the wedding-eve yard",
+   "Kariyan": "village water buffalo (2027-01-02 buffalo-zebra): dark blue-grey body, cream crescent horns, pink muzzle and ear, brass bell on a red cord, sleepy half-lidded eyes, chews; marigold garland when resting; only walks on the zebra crossing",
+   "Meenu": "small girl (2027-01-02): navy dress with white collar, red bow, dark hair with side puffs, warm brown skin, blush; wears cardboard horns on a red headband in the twist",
+   "Shaji": "jeep driver (2027-01-02): orange shirt, dark cap, moustache, warm brown skin; drives a red open jeep",
+   "Anil": "scooter rider (2027-01-02): teal shirt, red beanie, yellow tie, freckles; rides a blue scooter",
+   "code_buffalo": "project 2027-01-02-buffalo-zebra (work folder, not in kit/): src/critters.js (drawBuffalo, Buffalo class, jeep, scooter, roadMarkings, signZebra) + toon.js patched with hat 'horns' and a head-clipped hair cap + captions.js keeps Malayalam letters + mix.py sounds honk/peep/screech/cowbell/cheer"
   },
   "3d-banana-tales": {
    "look": "3d",
